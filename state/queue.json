@@ -2,39 +2,6 @@
   "items": [
     {
       "channel": "releases",
-      "queuedAt": "2026-11-23T11:01:20+00:00",
-      "score": 7.0,
-      "itemId": "hf:tencent/WeMM-Ecom-35B-A3B",
-      "title": "tencent/WeMM-Ecom-35B-A3B",
-      "url": "https://huggingface.co/tencent/WeMM-Ecom-35B-A3B",
-      "source": "HF org — Tencent (Hunyuan)",
-      "tier": "primary",
-      "entity": "tencent/WeMM-Ecom/35B-A3B/new_model",
-      "eventType": "new_model",
-      "vendor": "tencent",
-      "family": "WeMM-Ecom",
-      "version": "35B-A3B",
-      "openWeights": false,
-      "modality": [
-        "text"
-      ],
-      "classifier": "model",
-      "scoreReasons": [
-        "primary_source +3",
-        "event_new_model +4"
-      ],
-      "corroborators": [],
-      "materialFacts": [],
-      "qualityScore": 25.0,
-      "relevanceScore": 21.2,
-      "whyRelevant": "This model's architecture and training methods provide insights into LLM behavior, relevant for understanding mechanistic interpretability and enhancing inference efficiency.",
-      "candidateId": "r6df1cc97850abad",
-      "topics": [
-        "llms"
-      ]
-    },
-    {
-      "channel": "releases",
       "queuedAt": "2026-11-23T17:01:24+00:00",
       "score": 7.0,
       "itemId": "hf:tencent/WeMM-Ecom-9B",
@@ -448,6 +415,112 @@
         "llms"
       ],
       "attempts": 1
+    },
+    {
+      "channel": "releases",
+      "queuedAt": "2026-11-30T17:01:40+00:00",
+      "score": 8.0,
+      "itemId": "8efe45ae0946b40a",
+      "title": "Introducing Mistral Multimodal Embed",
+      "url": "https://mistral.ai/news/mistral-multimodal-embed/",
+      "source": "Mistral — News",
+      "tier": "primary",
+      "entity": "mistral/Mistral Multimodal Embed/-/new_model",
+      "eventType": "new_model",
+      "vendor": "mistral",
+      "family": "Mistral Multimodal Embed",
+      "version": "",
+      "openWeights": false,
+      "modality": [
+        "text"
+      ],
+      "classifier": "model",
+      "scoreReasons": [
+        "primary_source +3",
+        "event_new_model +4",
+        "tier1_vendor +1"
+      ],
+      "corroborators": [],
+      "materialFacts": [],
+      "qualityScore": 25.0,
+      "relevanceScore": 37.1,
+      "whyRelevant": "Mistral Multimodal Embed offers insights into LLM architecture and multimodal integration, relevant for understanding internal workings and enhancing inference efficiency.",
+      "candidateId": "r09bd3b0c4b55053",
+      "topics": [
+        "llms",
+        "multimodal"
+      ]
+    },
+    {
+      "channel": "releases",
+      "queuedAt": "2026-11-30T17:01:43+00:00",
+      "score": 10.0,
+      "itemId": "hf:mistralai/Mistral-Multimodal-Embed-1B",
+      "title": "mistralai/Mistral-Multimodal-Embed-1B",
+      "url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B",
+      "source": "HF org — Mistral",
+      "tier": "primary",
+      "entity": "mistral/Mistral-Multimodal-Embed/1B/new_model",
+      "eventType": "new_model",
+      "vendor": "mistral",
+      "family": "Mistral-Multimodal-Embed",
+      "version": "1B",
+      "openWeights": true,
+      "modality": [
+        "text"
+      ],
+      "classifier": "model",
+      "scoreReasons": [
+        "primary_source +3",
+        "event_new_model +4",
+        "open_weights +2",
+        "tier1_vendor +1"
+      ],
+      "corroborators": [],
+      "materialFacts": [
+        "open_weights"
+      ],
+      "qualityScore": 25.0,
+      "relevanceScore": 37.1,
+      "whyRelevant": "This model's multimodal capabilities may provide insights into LLM interpretability and efficiency in reasoning, relevant for understanding internal mechanisms and deployment.",
+      "candidateId": "r40c2ac3f93c1427",
+      "topics": [
+        "llms",
+        "multimodal"
+      ]
+    },
+    {
+      "channel": "releases",
+      "queuedAt": "2026-11-30T17:01:45+00:00",
+      "score": 7.0,
+      "itemId": "hf:ibm-granite/granite-docling-v2-2b",
+      "title": "ibm-granite/granite-docling-v2-2b",
+      "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
+      "source": "HF org — IBM Granite",
+      "tier": "primary",
+      "entity": "ibm/Granite/v2-2b/new_model",
+      "eventType": "new_model",
+      "vendor": "ibm",
+      "family": "Granite",
+      "version": "v2-2b",
+      "openWeights": false,
+      "modality": [
+        "text"
+      ],
+      "classifier": "model",
+      "scoreReasons": [
+        "primary_source +3",
+        "event_new_model +4"
+      ],
+      "corroborators": [],
+      "materialFacts": [],
+      "qualityScore": 25.0,
+      "relevanceScore": 21.2,
+      "whyRelevant": "This model's open weights and architecture provide insights into LLM internals, aiding research in mechanistic interpretability and efficient reasoning.",
+      "candidateId": "r15f7ae1fa1a4657",
+      "topics": [
+        "llms"
+      ]
     }
   ]
 }

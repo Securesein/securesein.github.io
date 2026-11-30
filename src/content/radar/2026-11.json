@@ -978,6 +978,53 @@
       "whyRelevant": "This model may provide insights into LLM architecture and deployment strategies, relevant for understanding mechanistic interpretability and production serving.",
       "seenAt": "2026-11-27T11:01:30+00:00",
       "status": "radar"
+    },
+    {
+      "id": "r09bd3b0c4b55053",
+      "url": "https://mistral.ai/news/mistral-multimodal-embed/",
+      "title": "Introducing Mistral Multimodal Embed",
+      "source": "Mistral — News",
+      "section": "release",
+      "topics": [
+        "llms",
+        "multimodal"
+      ],
+      "qualityScore": 25.0,
+      "relevanceScore": 37.1,
+      "whyRelevant": "Mistral Multimodal Embed offers insights into LLM architecture and multimodal integration, relevant for understanding internal workings and enhancing inference efficiency.",
+      "seenAt": "2026-11-30T17:01:40+00:00",
+      "status": "radar"
+    },
+    {
+      "id": "r40c2ac3f93c1427",
+      "url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B",
+      "title": "mistralai/Mistral-Multimodal-Embed-1B",
+      "source": "HF org — Mistral",
+      "section": "release",
+      "topics": [
+        "llms",
+        "multimodal"
+      ],
+      "qualityScore": 25.0,
+      "relevanceScore": 37.1,
+      "whyRelevant": "This model's multimodal capabilities may provide insights into LLM interpretability and efficiency in reasoning, relevant for understanding internal mechanisms and deployment.",
+      "seenAt": "2026-11-30T17:01:43+00:00",
+      "status": "radar"
+    },
+    {
+      "id": "r15f7ae1fa1a4657",
+      "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
+      "title": "ibm-granite/granite-docling-v2-2b",
+      "source": "HF org — IBM Granite",
+      "section": "release",
+      "topics": [
+        "llms"
+      ],
+      "qualityScore": 25.0,
+      "relevanceScore": 21.2,
+      "whyRelevant": "This model's open weights and architecture provide insights into LLM internals, aiding research in mechanistic interpretability and efficient reasoning.",
+      "seenAt": "2026-11-30T17:01:45+00:00",
+      "status": "radar"
     }
   ]
 }
