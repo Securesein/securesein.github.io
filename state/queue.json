@@ -2,39 +2,6 @@
   "items": [
     {
       "channel": "releases",
-      "queuedAt": "2026-11-23T17:01:24+00:00",
-      "score": 7.0,
-      "itemId": "hf:tencent/WeMM-Ecom-9B",
-      "title": "tencent/WeMM-Ecom-9B",
-      "url": "https://huggingface.co/tencent/WeMM-Ecom-9B",
-      "source": "HF org — Tencent (Hunyuan)",
-      "tier": "primary",
-      "entity": "tencent/WeMM-Ecom/9B/new_model",
-      "eventType": "new_model",
-      "vendor": "tencent",
-      "family": "WeMM-Ecom",
-      "version": "9B",
-      "openWeights": false,
-      "modality": [
-        "text"
-      ],
-      "classifier": "model",
-      "scoreReasons": [
-        "primary_source +3",
-        "event_new_model +4"
-      ],
-      "corroborators": [],
-      "materialFacts": [],
-      "qualityScore": 25.0,
-      "relevanceScore": 21.2,
-      "whyRelevant": "This model provides insights into LLM architecture and deployment, relevant for understanding mechanistic interpretability and enhancing inference efficiency in production settings.",
-      "candidateId": "r64895d076e3636e",
-      "topics": [
-        "llms"
-      ]
-    },
-    {
-      "channel": "releases",
       "queuedAt": "2026-11-23T23:01:36+00:00",
       "score": 6.0,
       "itemId": "baedb3cf478ed259",
@@ -518,6 +485,181 @@
       "relevanceScore": 21.2,
       "whyRelevant": "This model's open weights and architecture provide insights into LLM internals, aiding research in mechanistic interpretability and efficient reasoning.",
       "candidateId": "r15f7ae1fa1a4657",
+      "topics": [
+        "llms"
+      ]
+    },
+    {
+      "channel": "releases",
+      "queuedAt": "2026-11-30T23:02:00+00:00",
+      "score": 7.0,
+      "itemId": "d5d2bb2cfd45dedf",
+      "title": "We’ve retired the Claude Sonnet 4.5 model ( claude-sonnet-4-5-20250929 and claude-sonnet-4-5 ) on the Claude API. All requests to this model on the Claude API will now return an er",
+      "url": "https://docs.claude.com/en/release-notes/overview#november-30-2026",
+      "source": "Anthropic — Claude docs release notes",
+      "tier": "primary",
+      "entity": "anthropic/Claude Sonnet/4.5/deprecation",
+      "eventType": "deprecation",
+      "vendor": "anthropic",
+      "family": "Claude Sonnet",
+      "version": "4.5",
+      "openWeights": false,
+      "modality": [
+        "text"
+      ],
+      "classifier": "model",
+      "scoreReasons": [
+        "primary_source +3",
+        "event_deprecation +2",
+        "tier1_vendor +1"
+      ],
+      "corroborators": [],
+      "materialFacts": [
+        "deprecation"
+      ],
+      "qualityScore": 25.0,
+      "relevanceScore": 21.2,
+      "whyRelevant": "This retirement impacts deployment strategies and model selection for production, relevant to those focused on LLM security and efficiency.",
+      "candidateId": "r4f120c1eefcbc4a",
+      "topics": [
+        "llms"
+      ]
+    },
+    {
+      "channel": "releases",
+      "queuedAt": "2026-11-30T23:02:14+00:00",
+      "score": 10.0,
+      "itemId": "hf:microsoft/vermeer-L-esm6B-multiscale",
+      "title": "microsoft/vermeer-L-esm6B-multiscale",
+      "url": "https://huggingface.co/microsoft/vermeer-L-esm6B-multiscale",
+      "source": "HF org — Microsoft (Phi)",
+      "tier": "primary",
+      "entity": "microsoft/vermeer/L-esm6B-multiscale/new_model",
+      "eventType": "new_model",
+      "vendor": "microsoft",
+      "family": "vermeer",
+      "version": "L-esm6B-multiscale",
+      "openWeights": true,
+      "modality": [
+        "text"
+      ],
+      "classifier": "model",
+      "scoreReasons": [
+        "primary_source +3",
+        "event_new_model +4",
+        "open_weights +2",
+        "tier1_vendor +1"
+      ],
+      "corroborators": [],
+      "materialFacts": [
+        "open_weights"
+      ],
+      "qualityScore": 25.0,
+      "relevanceScore": 21.2,
+      "whyRelevant": "This model provides insights into LLM architecture and performance, relevant for understanding mechanistic interpretability and deploying efficient inference in production.",
+      "candidateId": "r9518290ed171e6b",
+      "topics": [
+        "llms"
+      ]
+    },
+    {
+      "channel": "releases",
+      "queuedAt": "2026-11-30T23:02:18+00:00",
+      "score": 8.0,
+      "itemId": "hf:microsoft/vermeer-L-CA",
+      "title": "microsoft/vermeer-L-CA",
+      "url": "https://huggingface.co/microsoft/vermeer-L-CA",
+      "source": "HF org — Microsoft (Phi)",
+      "tier": "primary",
+      "entity": "microsoft/vermeer/L-CA/new_model",
+      "eventType": "new_model",
+      "vendor": "microsoft",
+      "family": "vermeer",
+      "version": "L-CA",
+      "openWeights": false,
+      "modality": [
+        "text"
+      ],
+      "classifier": "model",
+      "scoreReasons": [
+        "primary_source +3",
+        "event_new_model +4",
+        "tier1_vendor +1"
+      ],
+      "corroborators": [],
+      "materialFacts": [],
+      "qualityScore": 25.0,
+      "relevanceScore": 21.2,
+      "whyRelevant": "This model provides insights into LLM architecture and performance, relevant for understanding mechanistic interpretability and enhancing inference efficiency in production environments.",
+      "candidateId": "re675f62c06c6b9e",
+      "topics": [
+        "llms"
+      ]
+    },
+    {
+      "channel": "releases",
+      "queuedAt": "2026-11-30T23:02:21+00:00",
+      "score": 8.0,
+      "itemId": "hf:nvidia/CodonFM-Encodon-5B-CDWT-v1",
+      "title": "nvidia/CodonFM-Encodon-5B-CDWT-v1",
+      "url": "https://huggingface.co/nvidia/CodonFM-Encodon-5B-CDWT-v1",
+      "source": "HF org — NVIDIA (Nemotron)",
+      "tier": "primary",
+      "entity": "nvidia/CodonFM/Encodon-5B-CDWT-v1/new_model",
+      "eventType": "new_model",
+      "vendor": "nvidia",
+      "family": "CodonFM",
+      "version": "Encodon-5B-CDWT-v1",
+      "openWeights": false,
+      "modality": [
+        "text"
+      ],
+      "classifier": "model",
+      "scoreReasons": [
+        "primary_source +3",
+        "event_new_model +4",
+        "tier1_vendor +1"
+      ],
+      "corroborators": [],
+      "materialFacts": [],
+      "qualityScore": 25.0,
+      "relevanceScore": 21.2,
+      "whyRelevant": "This model provides insights into LLM architecture and performance, relevant for understanding mechanistic interpretability and deploying models effectively in production.",
+      "candidateId": "r1dadef830fe56c9",
+      "topics": [
+        "llms"
+      ]
+    },
+    {
+      "channel": "releases",
+      "queuedAt": "2026-11-30T23:02:25+00:00",
+      "score": 8.0,
+      "itemId": "hf:nvidia/CodonFM-Encodon-5B-v1",
+      "title": "nvidia/CodonFM-Encodon-5B-v1",
+      "url": "https://huggingface.co/nvidia/CodonFM-Encodon-5B-v1",
+      "source": "HF org — NVIDIA (Nemotron)",
+      "tier": "primary",
+      "entity": "nvidia/CodonFM/Encodon-5B-v1/new_model",
+      "eventType": "new_model",
+      "vendor": "nvidia",
+      "family": "CodonFM",
+      "version": "Encodon-5B-v1",
+      "openWeights": false,
+      "modality": [
+        "text"
+      ],
+      "classifier": "model",
+      "scoreReasons": [
+        "primary_source +3",
+        "event_new_model +4",
+        "tier1_vendor +1"
+      ],
+      "corroborators": [],
+      "materialFacts": [],
+      "qualityScore": 25.0,
+      "relevanceScore": 21.2,
+      "whyRelevant": "This model provides insights into LLM architecture and performance, relevant for understanding mechanistic interpretability and enhancing inference efficiency in production environments.",
+      "candidateId": "r3af356d521ba2b7",
       "topics": [
         "llms"
       ]
