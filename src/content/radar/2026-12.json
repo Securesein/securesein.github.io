@@ -1,0 +1,35 @@
+{
+  "month": "2026-12",
+  "items": [
+    {
+      "id": "rfd4238bc5b72124",
+      "url": "https://huggingface.co/nvidia/Nemotron-3.5-Rerank-1B-NVFP4",
+      "title": "nvidia/Nemotron-3.5-Rerank-1B-NVFP4",
+      "source": "HF org — NVIDIA (Nemotron)",
+      "section": "release",
+      "topics": [
+        "llms"
+      ],
+      "qualityScore": 25.0,
+      "relevanceScore": 21.2,
+      "whyRelevant": "This model's open weights and architecture provide insights into LLM internals, aiding research in mechanistic interpretability and efficient reasoning.",
+      "seenAt": "2026-12-01T17:01:49+00:00",
+      "status": "radar"
+    },
+    {
+      "id": "r78e96bea920a7e6",
+      "url": "https://huggingface.co/allenai/DR-Tulu2-4B",
+      "title": "allenai/DR-Tulu2-4B",
+      "source": "HF org — Ai2",
+      "section": "release",
+      "topics": [
+        "llms"
+      ],
+      "qualityScore": 25.0,
+      "relevanceScore": 21.2,
+      "whyRelevant": "This model provides insights into LLM architecture and performance, relevant for understanding mechanistic interpretability and deploying models effectively in production.",
+      "seenAt": "2026-12-01T17:01:51+00:00",
+      "status": "radar"
+    }
+  ]
+}

@@ -457,6 +457,76 @@
       "topics": [
         "llms"
       ]
+    },
+    {
+      "channel": "releases",
+      "queuedAt": "2026-12-01T17:01:49+00:00",
+      "score": 8.0,
+      "itemId": "hf:nvidia/Nemotron-3.5-Rerank-1B-NVFP4",
+      "title": "nvidia/Nemotron-3.5-Rerank-1B-NVFP4",
+      "url": "https://huggingface.co/nvidia/Nemotron-3.5-Rerank-1B-NVFP4",
+      "source": "HF org — NVIDIA (Nemotron)",
+      "tier": "primary",
+      "entity": "nvidia/Nemotron/3.5-Rerank-1B-NVFP4/new_model",
+      "eventType": "new_model",
+      "vendor": "nvidia",
+      "family": "Nemotron",
+      "version": "3.5-Rerank-1B-NVFP4",
+      "openWeights": false,
+      "modality": [
+        "text"
+      ],
+      "classifier": "model",
+      "scoreReasons": [
+        "primary_source +3",
+        "event_new_model +4",
+        "tier1_vendor +1"
+      ],
+      "corroborators": [],
+      "materialFacts": [],
+      "qualityScore": 25.0,
+      "relevanceScore": 21.2,
+      "whyRelevant": "This model's open weights and architecture provide insights into LLM internals, aiding research in mechanistic interpretability and efficient reasoning.",
+      "candidateId": "rfd4238bc5b72124",
+      "topics": [
+        "llms"
+      ]
+    },
+    {
+      "channel": "releases",
+      "queuedAt": "2026-12-01T17:01:51+00:00",
+      "score": 9.0,
+      "itemId": "hf:allenai/DR-Tulu2-4B",
+      "title": "allenai/DR-Tulu2-4B",
+      "url": "https://huggingface.co/allenai/DR-Tulu2-4B",
+      "source": "HF org — Ai2",
+      "tier": "primary",
+      "entity": "ai2/DR-Tulu/2-4B/new_model",
+      "eventType": "new_model",
+      "vendor": "ai2",
+      "family": "DR-Tulu",
+      "version": "2-4B",
+      "openWeights": true,
+      "modality": [
+        "text"
+      ],
+      "classifier": "model",
+      "scoreReasons": [
+        "primary_source +3",
+        "event_new_model +4",
+        "open_weights +2"
+      ],
+      "corroborators": [],
+      "materialFacts": [
+        "open_weights"
+      ],
+      "qualityScore": 25.0,
+      "relevanceScore": 21.2,
+      "whyRelevant": "This model provides insights into LLM architecture and performance, relevant for understanding mechanistic interpretability and deploying models effectively in production.",
+      "candidateId": "r78e96bea920a7e6",
+      "topics": [
+        "llms"
+      ]
     }
   ]
 }
