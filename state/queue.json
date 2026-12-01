@@ -527,6 +527,47 @@
       "topics": [
         "llms"
       ]
+    },
+    {
+      "channel": "releases",
+      "queuedAt": "2026-12-01T23:01:34+00:00",
+      "score": 7.0,
+      "itemId": "43918637c45be14418a3f45f66758e6dfda20553",
+      "title": "Amazon Ergo open weight foundation model is now available on Amazon Bedrock",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/",
+      "source": "AWS — What's New",
+      "tier": "primary",
+      "entity": "amazon/Ergo/1.0/availability",
+      "eventType": "availability",
+      "vendor": "amazon",
+      "family": "Ergo",
+      "version": "1.0",
+      "openWeights": true,
+      "modality": [
+        "text"
+      ],
+      "classifier": "model",
+      "scoreReasons": [
+        "primary_source +3",
+        "event_availability +1",
+        "open_weights +2",
+        "corroborated_48h +1"
+      ],
+      "corroborators": [
+        "AWS — What's New: Amazon Bedrock AgentCore harness now supports Amazon Ergo"
+      ],
+      "materialFacts": [
+        "ga_date",
+        "open_weights"
+      ],
+      "qualityScore": 70.0,
+      "relevanceScore": 58.1,
+      "whyRelevant": "The Amazon Ergo model's open weights facilitate local inference and exploration of LLM mechanisms, relevant for understanding security and efficiency in deployment.",
+      "candidateId": "r5b9d2076e10515a",
+      "topics": [
+        "inference",
+        "agents"
+      ]
     }
   ]
 }

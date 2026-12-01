@@ -30,6 +30,22 @@
       "whyRelevant": "This model provides insights into LLM architecture and performance, relevant for understanding mechanistic interpretability and deploying models effectively in production.",
       "seenAt": "2026-12-01T17:01:51+00:00",
       "status": "radar"
+    },
+    {
+      "id": "r5b9d2076e10515a",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/",
+      "title": "Amazon Ergo open weight foundation model is now available on Amazon Bedrock",
+      "source": "AWS — What's New",
+      "section": "release",
+      "topics": [
+        "inference",
+        "agents"
+      ],
+      "qualityScore": 70.0,
+      "relevanceScore": 58.1,
+      "whyRelevant": "The Amazon Ergo model's open weights facilitate local inference and exploration of LLM mechanisms, relevant for understanding security and efficiency in deployment.",
+      "seenAt": "2026-12-01T23:01:34+00:00",
+      "status": "radar"
     }
   ]
 }
