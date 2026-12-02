@@ -812,6 +812,40 @@
       "topics": [
         "llms"
       ]
+    },
+    {
+      "channel": "releases",
+      "queuedAt": "2026-12-02T23:01:25+00:00",
+      "score": 8.0,
+      "itemId": "hf:nvidia/asenavln-4b",
+      "title": "nvidia/asenavln-4b",
+      "url": "https://huggingface.co/nvidia/asenavln-4b",
+      "source": "HF org — NVIDIA (Nemotron)",
+      "tier": "primary",
+      "entity": "nvidia/asenavln/4b/new_model",
+      "eventType": "new_model",
+      "vendor": "nvidia",
+      "family": "asenavln",
+      "version": "4b",
+      "openWeights": false,
+      "modality": [
+        "text"
+      ],
+      "classifier": "model",
+      "scoreReasons": [
+        "primary_source +3",
+        "event_new_model +4",
+        "tier1_vendor +1"
+      ],
+      "corroborators": [],
+      "materialFacts": [],
+      "qualityScore": 25.0,
+      "relevanceScore": 21.2,
+      "whyRelevant": "This model provides insights into LLM architecture and performance, relevant for understanding mechanistic interpretability and deploying efficient inference in production.",
+      "candidateId": "r1869631e1f1901e",
+      "topics": [
+        "llms"
+      ]
     }
   ]
 }

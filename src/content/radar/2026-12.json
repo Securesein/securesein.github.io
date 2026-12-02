@@ -228,6 +228,21 @@
       "whyRelevant": "This model provides insights into LLM architecture and performance, relevant for understanding mechanistic interpretability and enhancing inference efficiency in production environments.",
       "seenAt": "2026-12-02T17:02:01+00:00",
       "status": "radar"
+    },
+    {
+      "id": "r1869631e1f1901e",
+      "url": "https://huggingface.co/nvidia/asenavln-4b",
+      "title": "nvidia/asenavln-4b",
+      "source": "HF org — NVIDIA (Nemotron)",
+      "section": "release",
+      "topics": [
+        "llms"
+      ],
+      "qualityScore": 25.0,
+      "relevanceScore": 21.2,
+      "whyRelevant": "This model provides insights into LLM architecture and performance, relevant for understanding mechanistic interpretability and deploying efficient inference in production.",
+      "seenAt": "2026-12-02T23:01:25+00:00",
+      "status": "radar"
     }
   ]
 }
