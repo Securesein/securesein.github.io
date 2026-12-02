@@ -273,6 +273,13 @@
       "slug": "tencent-releases-wemm-video-2b-for-bilingual-audio-visual-understanding",
       "coveredAt": "2026-11-27T11:01:39+00:00",
       "facts": []
+    },
+    "mistral/Mistral-Multimodal-Embed/1B/new_model": {
+      "slug": "mistral-releases-clipstral-a-1-24b-parameter-multimodal-embedding-model",
+      "coveredAt": "2026-12-02T11:01:24+00:00",
+      "facts": [
+        "open_weights"
+      ]
     }
   }
 }

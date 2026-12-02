@@ -214,44 +214,6 @@
     },
     {
       "channel": "releases",
-      "queuedAt": "2026-11-30T17:01:43+00:00",
-      "score": 10.0,
-      "itemId": "hf:mistralai/Mistral-Multimodal-Embed-1B",
-      "title": "mistralai/Mistral-Multimodal-Embed-1B",
-      "url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B",
-      "source": "HF org — Mistral",
-      "tier": "primary",
-      "entity": "mistral/Mistral-Multimodal-Embed/1B/new_model",
-      "eventType": "new_model",
-      "vendor": "mistral",
-      "family": "Mistral-Multimodal-Embed",
-      "version": "1B",
-      "openWeights": true,
-      "modality": [
-        "text"
-      ],
-      "classifier": "model",
-      "scoreReasons": [
-        "primary_source +3",
-        "event_new_model +4",
-        "open_weights +2",
-        "tier1_vendor +1"
-      ],
-      "corroborators": [],
-      "materialFacts": [
-        "open_weights"
-      ],
-      "qualityScore": 25.0,
-      "relevanceScore": 37.1,
-      "whyRelevant": "This model's multimodal capabilities may provide insights into LLM interpretability and efficiency in reasoning, relevant for understanding internal mechanisms and deployment.",
-      "candidateId": "r40c2ac3f93c1427",
-      "topics": [
-        "llms",
-        "multimodal"
-      ]
-    },
-    {
-      "channel": "releases",
       "queuedAt": "2026-11-30T17:01:45+00:00",
       "score": 7.0,
       "itemId": "hf:ibm-granite/granite-docling-v2-2b",
@@ -567,6 +529,42 @@
       "topics": [
         "inference",
         "agents"
+      ]
+    },
+    {
+      "channel": "releases",
+      "queuedAt": "2026-12-02T11:01:20+00:00",
+      "score": 7.0,
+      "itemId": "hf:tencent/Tencent-Yuanbao-Reranker-v1.5-2B",
+      "title": "tencent/Tencent-Yuanbao-Reranker-v1.5-2B",
+      "url": "https://huggingface.co/tencent/Tencent-Yuanbao-Reranker-v1.5-2B",
+      "source": "HF org — Tencent (Hunyuan)",
+      "tier": "primary",
+      "entity": "tencent/Yuanbao-Reranker/v1.5/version_bump",
+      "eventType": "version_bump",
+      "vendor": "tencent",
+      "family": "Yuanbao-Reranker",
+      "version": "v1.5",
+      "openWeights": false,
+      "modality": [
+        "text"
+      ],
+      "classifier": "model",
+      "scoreReasons": [
+        "primary_source +3",
+        "event_version_bump_major +3",
+        "corroborated_48h +1"
+      ],
+      "corroborators": [
+        "HF org — Tencent (Hunyuan): tencent/Tencent-Yuanbao-Reranker-v1.5-0.4B"
+      ],
+      "materialFacts": [],
+      "qualityScore": 25.0,
+      "relevanceScore": 21.2,
+      "whyRelevant": "This model provides insights into LLM ranking mechanisms, relevant for understanding internal workings and enhancing inference efficiency in production environments.",
+      "candidateId": "r4fd374c08b72568",
+      "topics": [
+        "llms"
       ]
     }
   ]

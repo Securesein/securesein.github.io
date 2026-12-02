@@ -1009,7 +1009,8 @@
       "relevanceScore": 37.1,
       "whyRelevant": "This model's multimodal capabilities may provide insights into LLM interpretability and efficiency in reasoning, relevant for understanding internal mechanisms and deployment.",
       "seenAt": "2026-11-30T17:01:43+00:00",
-      "status": "radar"
+      "status": "promoted",
+      "promotedTo": "mistral-releases-clipstral-a-1-24b-parameter-multimodal-embedding-model"
     },
     {
       "id": "r15f7ae1fa1a4657",
