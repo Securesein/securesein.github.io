@@ -142,43 +142,6 @@
     },
     {
       "channel": "releases",
-      "queuedAt": "2026-11-27T11:01:30+00:00",
-      "score": 9.0,
-      "itemId": "hf:tencent/Hy-Embodied-Apexio-1.0",
-      "title": "tencent/Hy-Embodied-Apexio-1.0",
-      "url": "https://huggingface.co/tencent/Hy-Embodied-Apexio-1.0",
-      "source": "HF org — Tencent (Hunyuan)",
-      "tier": "primary",
-      "entity": "tencent/Hy-Embodied-Apexio/1.0/new_model",
-      "eventType": "new_model",
-      "vendor": "tencent",
-      "family": "Hy-Embodied-Apexio",
-      "version": "1.0",
-      "openWeights": true,
-      "modality": [
-        "text"
-      ],
-      "classifier": "model",
-      "scoreReasons": [
-        "primary_source +3",
-        "event_new_model +4",
-        "open_weights +2"
-      ],
-      "corroborators": [],
-      "materialFacts": [
-        "open_weights"
-      ],
-      "qualityScore": 25.0,
-      "relevanceScore": 21.2,
-      "whyRelevant": "This model may provide insights into LLM architecture and deployment strategies, relevant for understanding mechanistic interpretability and production serving.",
-      "candidateId": "r5543f509b1c3ad7",
-      "topics": [
-        "llms"
-      ],
-      "attempts": 1
-    },
-    {
-      "channel": "releases",
       "queuedAt": "2026-11-30T17:01:40+00:00",
       "score": 8.0,
       "itemId": "8efe45ae0946b40a",
@@ -277,43 +240,6 @@
       "relevanceScore": 21.2,
       "whyRelevant": "This retirement impacts deployment strategies and model selection for production, relevant to those focused on LLM security and efficiency.",
       "candidateId": "r4f120c1eefcbc4a",
-      "topics": [
-        "llms"
-      ]
-    },
-    {
-      "channel": "releases",
-      "queuedAt": "2026-11-30T23:02:14+00:00",
-      "score": 10.0,
-      "itemId": "hf:microsoft/vermeer-L-esm6B-multiscale",
-      "title": "microsoft/vermeer-L-esm6B-multiscale",
-      "url": "https://huggingface.co/microsoft/vermeer-L-esm6B-multiscale",
-      "source": "HF org — Microsoft (Phi)",
-      "tier": "primary",
-      "entity": "microsoft/vermeer/L-esm6B-multiscale/new_model",
-      "eventType": "new_model",
-      "vendor": "microsoft",
-      "family": "vermeer",
-      "version": "L-esm6B-multiscale",
-      "openWeights": true,
-      "modality": [
-        "text"
-      ],
-      "classifier": "model",
-      "scoreReasons": [
-        "primary_source +3",
-        "event_new_model +4",
-        "open_weights +2",
-        "tier1_vendor +1"
-      ],
-      "corroborators": [],
-      "materialFacts": [
-        "open_weights"
-      ],
-      "qualityScore": 25.0,
-      "relevanceScore": 21.2,
-      "whyRelevant": "This model provides insights into LLM architecture and performance, relevant for understanding mechanistic interpretability and deploying efficient inference in production.",
-      "candidateId": "r9518290ed171e6b",
       "topics": [
         "llms"
       ]
@@ -456,42 +382,6 @@
     },
     {
       "channel": "releases",
-      "queuedAt": "2026-12-01T17:01:51+00:00",
-      "score": 9.0,
-      "itemId": "hf:allenai/DR-Tulu2-4B",
-      "title": "allenai/DR-Tulu2-4B",
-      "url": "https://huggingface.co/allenai/DR-Tulu2-4B",
-      "source": "HF org — Ai2",
-      "tier": "primary",
-      "entity": "ai2/DR-Tulu/2-4B/new_model",
-      "eventType": "new_model",
-      "vendor": "ai2",
-      "family": "DR-Tulu",
-      "version": "2-4B",
-      "openWeights": true,
-      "modality": [
-        "text"
-      ],
-      "classifier": "model",
-      "scoreReasons": [
-        "primary_source +3",
-        "event_new_model +4",
-        "open_weights +2"
-      ],
-      "corroborators": [],
-      "materialFacts": [
-        "open_weights"
-      ],
-      "qualityScore": 25.0,
-      "relevanceScore": 21.2,
-      "whyRelevant": "This model provides insights into LLM architecture and performance, relevant for understanding mechanistic interpretability and deploying models effectively in production.",
-      "candidateId": "r78e96bea920a7e6",
-      "topics": [
-        "llms"
-      ]
-    },
-    {
-      "channel": "releases",
       "queuedAt": "2026-12-01T23:01:34+00:00",
       "score": 7.0,
       "itemId": "43918637c45be14418a3f45f66758e6dfda20553",
@@ -563,6 +453,362 @@
       "relevanceScore": 21.2,
       "whyRelevant": "This model provides insights into LLM ranking mechanisms, relevant for understanding internal workings and enhancing inference efficiency in production environments.",
       "candidateId": "r4fd374c08b72568",
+      "topics": [
+        "llms"
+      ]
+    },
+    {
+      "channel": "releases",
+      "queuedAt": "2026-12-02T17:01:39+00:00",
+      "score": 8.0,
+      "itemId": "hf:nvidia/Ising-Decoder-SurfaceCode-Experimental-Ultra",
+      "title": "nvidia/Ising-Decoder-SurfaceCode-Experimental-Ultra",
+      "url": "https://huggingface.co/nvidia/Ising-Decoder-SurfaceCode-Experimental-Ultra",
+      "source": "HF org — NVIDIA (Nemotron)",
+      "tier": "primary",
+      "entity": "nvidia/Ising Decoder/Experimental-Ultra/new_model",
+      "eventType": "new_model",
+      "vendor": "nvidia",
+      "family": "Ising Decoder",
+      "version": "Experimental-Ultra",
+      "openWeights": false,
+      "modality": [
+        "text"
+      ],
+      "classifier": "model",
+      "scoreReasons": [
+        "primary_source +3",
+        "event_new_model +4",
+        "tier1_vendor +1"
+      ],
+      "corroborators": [],
+      "materialFacts": [],
+      "qualityScore": 25.0,
+      "relevanceScore": 21.2,
+      "whyRelevant": "This item may provide insights into experimental models that could enhance understanding of LLM mechanisms and improve inference efficiency in production settings.",
+      "candidateId": "r99a5e48fba9d8da",
+      "topics": [
+        "llms"
+      ]
+    },
+    {
+      "channel": "releases",
+      "queuedAt": "2026-12-02T17:01:41+00:00",
+      "score": 8.0,
+      "itemId": "hf:nvidia/Ising-Decoder-ColorCode-Experimental-Ultra",
+      "title": "nvidia/Ising-Decoder-ColorCode-Experimental-Ultra",
+      "url": "https://huggingface.co/nvidia/Ising-Decoder-ColorCode-Experimental-Ultra",
+      "source": "HF org — NVIDIA (Nemotron)",
+      "tier": "primary",
+      "entity": "nvidia/Ising-Decoder/Experimental-Ultra/new_model",
+      "eventType": "new_model",
+      "vendor": "nvidia",
+      "family": "Ising-Decoder",
+      "version": "Experimental-Ultra",
+      "openWeights": false,
+      "modality": [
+        "text"
+      ],
+      "classifier": "model",
+      "scoreReasons": [
+        "primary_source +3",
+        "event_new_model +4",
+        "tier1_vendor +1"
+      ],
+      "corroborators": [],
+      "materialFacts": [],
+      "qualityScore": 25.0,
+      "relevanceScore": 21.2,
+      "whyRelevant": "This item may provide insights into experimental model architectures that could influence mechanistic interpretability and efficiency in reasoning for LLMs.",
+      "candidateId": "rab10dfcc8258671",
+      "topics": [
+        "llms"
+      ]
+    },
+    {
+      "channel": "releases",
+      "queuedAt": "2026-12-02T17:01:45+00:00",
+      "score": 9.0,
+      "itemId": "hf:allenai/molmoweb2_9B",
+      "title": "allenai/molmoweb2_9B",
+      "url": "https://huggingface.co/allenai/molmoweb2_9B",
+      "source": "HF org — Ai2",
+      "tier": "primary",
+      "entity": "ai2/molmoweb/2_9B/new_model",
+      "eventType": "new_model",
+      "vendor": "ai2",
+      "family": "molmoweb",
+      "version": "2_9B",
+      "openWeights": true,
+      "modality": [
+        "text"
+      ],
+      "classifier": "model",
+      "scoreReasons": [
+        "primary_source +3",
+        "event_new_model +4",
+        "open_weights +2"
+      ],
+      "corroborators": [],
+      "materialFacts": [
+        "open_weights"
+      ],
+      "qualityScore": 25.0,
+      "relevanceScore": 21.2,
+      "whyRelevant": "This model provides insights into LLM architecture and performance, relevant for understanding mechanistic interpretability and enhancing inference efficiency in production environments.",
+      "candidateId": "r5ab3e7398434bb6",
+      "topics": [
+        "llms"
+      ]
+    },
+    {
+      "channel": "releases",
+      "queuedAt": "2026-12-02T17:01:47+00:00",
+      "score": 9.0,
+      "itemId": "hf:allenai/molmoweb2_9B_stage2",
+      "title": "allenai/molmoweb2_9B_stage2",
+      "url": "https://huggingface.co/allenai/molmoweb2_9B_stage2",
+      "source": "HF org — Ai2",
+      "tier": "primary",
+      "entity": "ai2/molmoweb/2_9B_stage2/new_model",
+      "eventType": "new_model",
+      "vendor": "ai2",
+      "family": "molmoweb",
+      "version": "2_9B_stage2",
+      "openWeights": true,
+      "modality": [
+        "text"
+      ],
+      "classifier": "model",
+      "scoreReasons": [
+        "primary_source +3",
+        "event_new_model +4",
+        "open_weights +2"
+      ],
+      "corroborators": [],
+      "materialFacts": [
+        "open_weights"
+      ],
+      "qualityScore": 25.0,
+      "relevanceScore": 21.2,
+      "whyRelevant": "This model provides insights into LLM architecture and performance, relevant for understanding mechanistic interpretability and enhancing inference efficiency in production environments.",
+      "candidateId": "r4880d2ea6584898",
+      "topics": [
+        "llms"
+      ]
+    },
+    {
+      "channel": "releases",
+      "queuedAt": "2026-12-02T17:01:50+00:00",
+      "score": 9.0,
+      "itemId": "hf:allenai/molmoweb2_9B_stage1",
+      "title": "allenai/molmoweb2_9B_stage1",
+      "url": "https://huggingface.co/allenai/molmoweb2_9B_stage1",
+      "source": "HF org — Ai2",
+      "tier": "primary",
+      "entity": "ai2/molmoweb/2_9B_stage1/new_model",
+      "eventType": "new_model",
+      "vendor": "ai2",
+      "family": "molmoweb",
+      "version": "2_9B_stage1",
+      "openWeights": true,
+      "modality": [
+        "text"
+      ],
+      "classifier": "model",
+      "scoreReasons": [
+        "primary_source +3",
+        "event_new_model +4",
+        "open_weights +2"
+      ],
+      "corroborators": [],
+      "materialFacts": [
+        "open_weights"
+      ],
+      "qualityScore": 25.0,
+      "relevanceScore": 21.2,
+      "whyRelevant": "This model provides insights into LLM architecture and performance, relevant for understanding mechanistic interpretability and enhancing inference efficiency in production settings.",
+      "candidateId": "rc153880fffb998e",
+      "topics": [
+        "llms"
+      ]
+    },
+    {
+      "channel": "releases",
+      "queuedAt": "2026-12-02T17:01:52+00:00",
+      "score": 9.0,
+      "itemId": "hf:allenai/molmoweb2_4B_stage2",
+      "title": "allenai/molmoweb2_4B_stage2",
+      "url": "https://huggingface.co/allenai/molmoweb2_4B_stage2",
+      "source": "HF org — Ai2",
+      "tier": "primary",
+      "entity": "ai2/molmoweb/2_4B_stage2/new_model",
+      "eventType": "new_model",
+      "vendor": "ai2",
+      "family": "molmoweb",
+      "version": "2_4B_stage2",
+      "openWeights": true,
+      "modality": [
+        "text"
+      ],
+      "classifier": "model",
+      "scoreReasons": [
+        "primary_source +3",
+        "event_new_model +4",
+        "open_weights +2"
+      ],
+      "corroborators": [],
+      "materialFacts": [
+        "open_weights"
+      ],
+      "qualityScore": 25.0,
+      "relevanceScore": 21.2,
+      "whyRelevant": "This model provides insights into LLM architecture and performance, relevant for understanding mechanistic interpretability and enhancing inference efficiency in production environments.",
+      "candidateId": "re04359ff5a2dd7d",
+      "topics": [
+        "llms"
+      ]
+    },
+    {
+      "channel": "releases",
+      "queuedAt": "2026-12-02T17:01:54+00:00",
+      "score": 9.0,
+      "itemId": "hf:allenai/molmoweb2_4B_stage1",
+      "title": "allenai/molmoweb2_4B_stage1",
+      "url": "https://huggingface.co/allenai/molmoweb2_4B_stage1",
+      "source": "HF org — Ai2",
+      "tier": "primary",
+      "entity": "ai2/molmoweb/2_4B_stage1/new_model",
+      "eventType": "new_model",
+      "vendor": "ai2",
+      "family": "molmoweb",
+      "version": "2_4B_stage1",
+      "openWeights": true,
+      "modality": [
+        "text"
+      ],
+      "classifier": "model",
+      "scoreReasons": [
+        "primary_source +3",
+        "event_new_model +4",
+        "open_weights +2"
+      ],
+      "corroborators": [],
+      "materialFacts": [
+        "open_weights"
+      ],
+      "qualityScore": 25.0,
+      "relevanceScore": 21.2,
+      "whyRelevant": "This model provides insights into LLM architecture and performance, relevant for understanding mechanistic interpretability and enhancing inference efficiency in production environments.",
+      "candidateId": "r5a45ca16e0d3844",
+      "topics": [
+        "llms"
+      ]
+    },
+    {
+      "channel": "releases",
+      "queuedAt": "2026-12-02T17:01:56+00:00",
+      "score": 9.0,
+      "itemId": "hf:allenai/molmoweb2_27B_stage2",
+      "title": "allenai/molmoweb2_27B_stage2",
+      "url": "https://huggingface.co/allenai/molmoweb2_27B_stage2",
+      "source": "HF org — Ai2",
+      "tier": "primary",
+      "entity": "ai2/molmoweb/2_27B_stage2/new_model",
+      "eventType": "new_model",
+      "vendor": "ai2",
+      "family": "molmoweb",
+      "version": "2_27B_stage2",
+      "openWeights": true,
+      "modality": [
+        "text"
+      ],
+      "classifier": "model",
+      "scoreReasons": [
+        "primary_source +3",
+        "event_new_model +4",
+        "open_weights +2"
+      ],
+      "corroborators": [],
+      "materialFacts": [
+        "open_weights"
+      ],
+      "qualityScore": 25.0,
+      "relevanceScore": 21.2,
+      "whyRelevant": "This model provides insights into LLM architecture and performance, relevant for understanding mechanistic interpretability and enhancing inference efficiency in production environments.",
+      "candidateId": "r965c0fe7b1ee68e",
+      "topics": [
+        "llms"
+      ]
+    },
+    {
+      "channel": "releases",
+      "queuedAt": "2026-12-02T17:01:59+00:00",
+      "score": 9.0,
+      "itemId": "hf:allenai/molmoweb2_27B_stage1",
+      "title": "allenai/molmoweb2_27B_stage1",
+      "url": "https://huggingface.co/allenai/molmoweb2_27B_stage1",
+      "source": "HF org — Ai2",
+      "tier": "primary",
+      "entity": "ai2/molmoweb/2_27B_stage1/new_model",
+      "eventType": "new_model",
+      "vendor": "ai2",
+      "family": "molmoweb",
+      "version": "2_27B_stage1",
+      "openWeights": true,
+      "modality": [
+        "text"
+      ],
+      "classifier": "model",
+      "scoreReasons": [
+        "primary_source +3",
+        "event_new_model +4",
+        "open_weights +2"
+      ],
+      "corroborators": [],
+      "materialFacts": [
+        "open_weights"
+      ],
+      "qualityScore": 25.0,
+      "relevanceScore": 21.2,
+      "whyRelevant": "This model provides insights into LLM architecture and performance, relevant for understanding mechanistic interpretability and enhancing inference efficiency in production environments.",
+      "candidateId": "rb96fc346de3db15",
+      "topics": [
+        "llms"
+      ]
+    },
+    {
+      "channel": "releases",
+      "queuedAt": "2026-12-02T17:02:01+00:00",
+      "score": 9.0,
+      "itemId": "hf:allenai/molmoweb2_27B",
+      "title": "allenai/molmoweb2_27B",
+      "url": "https://huggingface.co/allenai/molmoweb2_27B",
+      "source": "HF org — Ai2",
+      "tier": "primary",
+      "entity": "ai2/molmoweb/2_27B/new_model",
+      "eventType": "new_model",
+      "vendor": "ai2",
+      "family": "molmoweb",
+      "version": "2_27B",
+      "openWeights": true,
+      "modality": [
+        "text"
+      ],
+      "classifier": "model",
+      "scoreReasons": [
+        "primary_source +3",
+        "event_new_model +4",
+        "open_weights +2"
+      ],
+      "corroborators": [],
+      "materialFacts": [
+        "open_weights"
+      ],
+      "qualityScore": 25.0,
+      "relevanceScore": 21.2,
+      "whyRelevant": "This model provides insights into LLM architecture and performance, relevant for understanding mechanistic interpretability and enhancing inference efficiency in production environments.",
+      "candidateId": "r9a57571e03b9503",
       "topics": [
         "llms"
       ]

@@ -280,6 +280,20 @@
       "facts": [
         "open_weights"
       ]
+    },
+    "ai2/DR-Tulu/2-4B/new_model": {
+      "slug": "allen-institute-releases-dr-tulu2-4b-for-deep-research",
+      "coveredAt": "2026-12-02T17:02:09+00:00",
+      "facts": [
+        "open_weights"
+      ]
+    },
+    "ai2/molmoweb/2_4B/new_model": {
+      "slug": "introducing-molmoweb2-4b-a-new-multimodal-web-agent-from-ai2",
+      "coveredAt": "2026-12-02T17:02:13+00:00",
+      "facts": [
+        "open_weights"
+      ]
     }
   }
 }

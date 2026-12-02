@@ -29,7 +29,8 @@
       "relevanceScore": 21.2,
       "whyRelevant": "This model provides insights into LLM architecture and performance, relevant for understanding mechanistic interpretability and deploying models effectively in production.",
       "seenAt": "2026-12-01T17:01:51+00:00",
-      "status": "radar"
+      "status": "promoted",
+      "promotedTo": "allen-institute-releases-dr-tulu2-4b-for-deep-research"
     },
     {
       "id": "r5b9d2076e10515a",
@@ -60,6 +61,172 @@
       "relevanceScore": 21.2,
       "whyRelevant": "This model provides insights into LLM ranking mechanisms, relevant for understanding internal workings and enhancing inference efficiency in production environments.",
       "seenAt": "2026-12-02T11:01:20+00:00",
+      "status": "radar"
+    },
+    {
+      "id": "r99a5e48fba9d8da",
+      "url": "https://huggingface.co/nvidia/Ising-Decoder-SurfaceCode-Experimental-Ultra",
+      "title": "nvidia/Ising-Decoder-SurfaceCode-Experimental-Ultra",
+      "source": "HF org — NVIDIA (Nemotron)",
+      "section": "release",
+      "topics": [
+        "llms"
+      ],
+      "qualityScore": 25.0,
+      "relevanceScore": 21.2,
+      "whyRelevant": "This item may provide insights into experimental models that could enhance understanding of LLM mechanisms and improve inference efficiency in production settings.",
+      "seenAt": "2026-12-02T17:01:39+00:00",
+      "status": "radar"
+    },
+    {
+      "id": "rab10dfcc8258671",
+      "url": "https://huggingface.co/nvidia/Ising-Decoder-ColorCode-Experimental-Ultra",
+      "title": "nvidia/Ising-Decoder-ColorCode-Experimental-Ultra",
+      "source": "HF org — NVIDIA (Nemotron)",
+      "section": "release",
+      "topics": [
+        "llms"
+      ],
+      "qualityScore": 25.0,
+      "relevanceScore": 21.2,
+      "whyRelevant": "This item may provide insights into experimental model architectures that could influence mechanistic interpretability and efficiency in reasoning for LLMs.",
+      "seenAt": "2026-12-02T17:01:41+00:00",
+      "status": "radar"
+    },
+    {
+      "id": "r1a43b492f1dc712",
+      "url": "https://huggingface.co/allenai/molmoweb2_4B",
+      "title": "allenai/molmoweb2_4B",
+      "source": "HF org — Ai2",
+      "section": "release",
+      "topics": [
+        "llms"
+      ],
+      "qualityScore": 25.0,
+      "relevanceScore": 21.2,
+      "whyRelevant": "This model provides insights into LLM architecture and performance, relevant for understanding mechanistic interpretability and deploying models effectively in production.",
+      "seenAt": "2026-12-02T17:01:43+00:00",
+      "status": "promoted",
+      "promotedTo": "introducing-molmoweb2-4b-a-new-multimodal-web-agent-from-ai2"
+    },
+    {
+      "id": "r5ab3e7398434bb6",
+      "url": "https://huggingface.co/allenai/molmoweb2_9B",
+      "title": "allenai/molmoweb2_9B",
+      "source": "HF org — Ai2",
+      "section": "release",
+      "topics": [
+        "llms"
+      ],
+      "qualityScore": 25.0,
+      "relevanceScore": 21.2,
+      "whyRelevant": "This model provides insights into LLM architecture and performance, relevant for understanding mechanistic interpretability and enhancing inference efficiency in production environments.",
+      "seenAt": "2026-12-02T17:01:45+00:00",
+      "status": "radar"
+    },
+    {
+      "id": "r4880d2ea6584898",
+      "url": "https://huggingface.co/allenai/molmoweb2_9B_stage2",
+      "title": "allenai/molmoweb2_9B_stage2",
+      "source": "HF org — Ai2",
+      "section": "release",
+      "topics": [
+        "llms"
+      ],
+      "qualityScore": 25.0,
+      "relevanceScore": 21.2,
+      "whyRelevant": "This model provides insights into LLM architecture and performance, relevant for understanding mechanistic interpretability and enhancing inference efficiency in production environments.",
+      "seenAt": "2026-12-02T17:01:47+00:00",
+      "status": "radar"
+    },
+    {
+      "id": "rc153880fffb998e",
+      "url": "https://huggingface.co/allenai/molmoweb2_9B_stage1",
+      "title": "allenai/molmoweb2_9B_stage1",
+      "source": "HF org — Ai2",
+      "section": "release",
+      "topics": [
+        "llms"
+      ],
+      "qualityScore": 25.0,
+      "relevanceScore": 21.2,
+      "whyRelevant": "This model provides insights into LLM architecture and performance, relevant for understanding mechanistic interpretability and enhancing inference efficiency in production settings.",
+      "seenAt": "2026-12-02T17:01:50+00:00",
+      "status": "radar"
+    },
+    {
+      "id": "re04359ff5a2dd7d",
+      "url": "https://huggingface.co/allenai/molmoweb2_4B_stage2",
+      "title": "allenai/molmoweb2_4B_stage2",
+      "source": "HF org — Ai2",
+      "section": "release",
+      "topics": [
+        "llms"
+      ],
+      "qualityScore": 25.0,
+      "relevanceScore": 21.2,
+      "whyRelevant": "This model provides insights into LLM architecture and performance, relevant for understanding mechanistic interpretability and enhancing inference efficiency in production environments.",
+      "seenAt": "2026-12-02T17:01:52+00:00",
+      "status": "radar"
+    },
+    {
+      "id": "r5a45ca16e0d3844",
+      "url": "https://huggingface.co/allenai/molmoweb2_4B_stage1",
+      "title": "allenai/molmoweb2_4B_stage1",
+      "source": "HF org — Ai2",
+      "section": "release",
+      "topics": [
+        "llms"
+      ],
+      "qualityScore": 25.0,
+      "relevanceScore": 21.2,
+      "whyRelevant": "This model provides insights into LLM architecture and performance, relevant for understanding mechanistic interpretability and enhancing inference efficiency in production environments.",
+      "seenAt": "2026-12-02T17:01:54+00:00",
+      "status": "radar"
+    },
+    {
+      "id": "r965c0fe7b1ee68e",
+      "url": "https://huggingface.co/allenai/molmoweb2_27B_stage2",
+      "title": "allenai/molmoweb2_27B_stage2",
+      "source": "HF org — Ai2",
+      "section": "release",
+      "topics": [
+        "llms"
+      ],
+      "qualityScore": 25.0,
+      "relevanceScore": 21.2,
+      "whyRelevant": "This model provides insights into LLM architecture and performance, relevant for understanding mechanistic interpretability and enhancing inference efficiency in production environments.",
+      "seenAt": "2026-12-02T17:01:56+00:00",
+      "status": "radar"
+    },
+    {
+      "id": "rb96fc346de3db15",
+      "url": "https://huggingface.co/allenai/molmoweb2_27B_stage1",
+      "title": "allenai/molmoweb2_27B_stage1",
+      "source": "HF org — Ai2",
+      "section": "release",
+      "topics": [
+        "llms"
+      ],
+      "qualityScore": 25.0,
+      "relevanceScore": 21.2,
+      "whyRelevant": "This model provides insights into LLM architecture and performance, relevant for understanding mechanistic interpretability and enhancing inference efficiency in production environments.",
+      "seenAt": "2026-12-02T17:01:59+00:00",
+      "status": "radar"
+    },
+    {
+      "id": "r9a57571e03b9503",
+      "url": "https://huggingface.co/allenai/molmoweb2_27B",
+      "title": "allenai/molmoweb2_27B",
+      "source": "HF org — Ai2",
+      "section": "release",
+      "topics": [
+        "llms"
+      ],
+      "qualityScore": 25.0,
+      "relevanceScore": 21.2,
+      "whyRelevant": "This model provides insights into LLM architecture and performance, relevant for understanding mechanistic interpretability and enhancing inference efficiency in production environments.",
+      "seenAt": "2026-12-02T17:02:01+00:00",
       "status": "radar"
     }
   ]

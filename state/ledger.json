@@ -495,6 +495,22 @@
       "publishedAt": "2026-12-02T11:01:24+00:00",
       "qualityScore": 25.0,
       "relevanceScore": 37.1
+    },
+    {
+      "slug": "allen-institute-releases-dr-tulu2-4b-for-deep-research",
+      "section": "release",
+      "channel": "releases",
+      "publishedAt": "2026-12-02T17:02:09+00:00",
+      "qualityScore": 25.0,
+      "relevanceScore": 21.2
+    },
+    {
+      "slug": "introducing-molmoweb2-4b-a-new-multimodal-web-agent-from-ai2",
+      "section": "release",
+      "channel": "releases",
+      "publishedAt": "2026-12-02T17:02:13+00:00",
+      "qualityScore": 25.0,
+      "relevanceScore": 21.2
     }
   ]
 }
