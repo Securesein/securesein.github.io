@@ -275,6 +275,66 @@
       "whyRelevant": "This model's open-weight architecture allows for local inference, which is crucial for understanding LLM internals and enhancing security and efficiency in deployment.",
       "seenAt": "2026-12-03T05:01:51+00:00",
       "status": "radar"
+    },
+    {
+      "id": "r5d9779791f9731e",
+      "url": "https://huggingface.co/tencent/Hy-Embodied-Apexio-1.0-s-umt5",
+      "title": "tencent/Hy-Embodied-Apexio-1.0-s-umt5",
+      "source": "HF org — Tencent (Hunyuan)",
+      "section": "release",
+      "topics": [
+        "llms"
+      ],
+      "qualityScore": 25.0,
+      "relevanceScore": 21.2,
+      "whyRelevant": "This model's open-weight architecture allows for exploration of LLM interpretability and efficiency in reasoning, relevant for deploying secure and effective ML solutions.",
+      "seenAt": "2026-12-03T11:01:28+00:00",
+      "status": "radar"
+    },
+    {
+      "id": "r2c98d97d2110579",
+      "url": "https://huggingface.co/tencent/Hy-Embodied-Apexio-1.0-s-rynn1.1",
+      "title": "tencent/Hy-Embodied-Apexio-1.0-s-rynn1.1",
+      "source": "HF org — Tencent (Hunyuan)",
+      "section": "release",
+      "topics": [
+        "llms"
+      ],
+      "qualityScore": 25.0,
+      "relevanceScore": 21.2,
+      "whyRelevant": "This model may provide insights into LLM architecture and deployment strategies, relevant for understanding mechanistic interpretability and production serving.",
+      "seenAt": "2026-12-03T11:01:30+00:00",
+      "status": "radar"
+    },
+    {
+      "id": "r47202544a7892e4",
+      "url": "https://huggingface.co/tencent/Hy-Embodied-Apexio-1.0-nano-hy05",
+      "title": "tencent/Hy-Embodied-Apexio-1.0-nano-hy05",
+      "source": "HF org — Tencent (Hunyuan)",
+      "section": "release",
+      "topics": [
+        "llms"
+      ],
+      "qualityScore": 0.0,
+      "relevanceScore": 21.2,
+      "whyRelevant": "This model may provide insights into LLM architecture and deployment strategies, relevant for understanding mechanistic interpretability and production serving.",
+      "seenAt": "2026-12-03T11:01:31+00:00",
+      "status": "radar"
+    },
+    {
+      "id": "re1e24315ef5e6b5",
+      "url": "https://huggingface.co/tencent/Hy-Embodied-Apexio-1.0-nano-umt5",
+      "title": "tencent/Hy-Embodied-Apexio-1.0-nano-umt5",
+      "source": "HF org — Tencent (Hunyuan)",
+      "section": "release",
+      "topics": [
+        "llms"
+      ],
+      "qualityScore": 25.0,
+      "relevanceScore": 21.2,
+      "whyRelevant": "This model provides insights into LLM architecture and performance, relevant for understanding mechanistic interpretability and deploying efficient inference in production.",
+      "seenAt": "2026-12-03T11:01:34+00:00",
+      "status": "radar"
     }
   ]
 }
