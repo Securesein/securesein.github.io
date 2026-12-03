@@ -511,6 +511,22 @@
       "publishedAt": "2026-12-02T17:02:13+00:00",
       "qualityScore": 25.0,
       "relevanceScore": 21.2
+    },
+    {
+      "slug": "ai2-releases-molmoweb2-9b-a-new-multimodal-web-agent",
+      "section": "release",
+      "channel": "releases",
+      "publishedAt": "2026-12-03T05:01:54+00:00",
+      "qualityScore": 25.0,
+      "relevanceScore": 21.2
+    },
+    {
+      "slug": "molmoweb2-9b-stage-2-sft-released-by-ai2",
+      "section": "release",
+      "channel": "releases",
+      "publishedAt": "2026-12-03T05:01:58+00:00",
+      "qualityScore": 25.0,
+      "relevanceScore": 21.2
     }
   ]
 }

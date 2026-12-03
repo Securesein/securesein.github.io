@@ -527,78 +527,6 @@
     },
     {
       "channel": "releases",
-      "queuedAt": "2026-12-02T17:01:45+00:00",
-      "score": 9.0,
-      "itemId": "hf:allenai/molmoweb2_9B",
-      "title": "allenai/molmoweb2_9B",
-      "url": "https://huggingface.co/allenai/molmoweb2_9B",
-      "source": "HF org — Ai2",
-      "tier": "primary",
-      "entity": "ai2/molmoweb/2_9B/new_model",
-      "eventType": "new_model",
-      "vendor": "ai2",
-      "family": "molmoweb",
-      "version": "2_9B",
-      "openWeights": true,
-      "modality": [
-        "text"
-      ],
-      "classifier": "model",
-      "scoreReasons": [
-        "primary_source +3",
-        "event_new_model +4",
-        "open_weights +2"
-      ],
-      "corroborators": [],
-      "materialFacts": [
-        "open_weights"
-      ],
-      "qualityScore": 25.0,
-      "relevanceScore": 21.2,
-      "whyRelevant": "This model provides insights into LLM architecture and performance, relevant for understanding mechanistic interpretability and enhancing inference efficiency in production environments.",
-      "candidateId": "r5ab3e7398434bb6",
-      "topics": [
-        "llms"
-      ]
-    },
-    {
-      "channel": "releases",
-      "queuedAt": "2026-12-02T17:01:47+00:00",
-      "score": 9.0,
-      "itemId": "hf:allenai/molmoweb2_9B_stage2",
-      "title": "allenai/molmoweb2_9B_stage2",
-      "url": "https://huggingface.co/allenai/molmoweb2_9B_stage2",
-      "source": "HF org — Ai2",
-      "tier": "primary",
-      "entity": "ai2/molmoweb/2_9B_stage2/new_model",
-      "eventType": "new_model",
-      "vendor": "ai2",
-      "family": "molmoweb",
-      "version": "2_9B_stage2",
-      "openWeights": true,
-      "modality": [
-        "text"
-      ],
-      "classifier": "model",
-      "scoreReasons": [
-        "primary_source +3",
-        "event_new_model +4",
-        "open_weights +2"
-      ],
-      "corroborators": [],
-      "materialFacts": [
-        "open_weights"
-      ],
-      "qualityScore": 25.0,
-      "relevanceScore": 21.2,
-      "whyRelevant": "This model provides insights into LLM architecture and performance, relevant for understanding mechanistic interpretability and enhancing inference efficiency in production environments.",
-      "candidateId": "r4880d2ea6584898",
-      "topics": [
-        "llms"
-      ]
-    },
-    {
-      "channel": "releases",
       "queuedAt": "2026-12-02T17:01:50+00:00",
       "score": 9.0,
       "itemId": "hf:allenai/molmoweb2_9B_stage1",
@@ -843,6 +771,74 @@
       "relevanceScore": 21.2,
       "whyRelevant": "This model provides insights into LLM architecture and performance, relevant for understanding mechanistic interpretability and deploying efficient inference in production.",
       "candidateId": "r1869631e1f1901e",
+      "topics": [
+        "llms"
+      ]
+    },
+    {
+      "channel": "releases",
+      "queuedAt": "2026-12-03T05:01:49+00:00",
+      "score": 8.0,
+      "itemId": "hf:nvidia/Alpamayo2-Edge-Robotics",
+      "title": "nvidia/Alpamayo2-Edge-Robotics",
+      "url": "https://huggingface.co/nvidia/Alpamayo2-Edge-Robotics",
+      "source": "HF org — NVIDIA (Nemotron)",
+      "tier": "primary",
+      "entity": "nvidia/Alpamayo2/Edge-Robotics/new_model",
+      "eventType": "new_model",
+      "vendor": "nvidia",
+      "family": "Alpamayo2",
+      "version": "Edge-Robotics",
+      "openWeights": false,
+      "modality": [
+        "text"
+      ],
+      "classifier": "model",
+      "scoreReasons": [
+        "primary_source +3",
+        "event_new_model +4",
+        "tier1_vendor +1"
+      ],
+      "corroborators": [],
+      "materialFacts": [],
+      "qualityScore": 25.0,
+      "relevanceScore": 31.2,
+      "whyRelevant": "This release provides insights into deploying and serving models in edge robotics, relevant for understanding LLM inference efficiency and security in production environments.",
+      "candidateId": "rc9004175e611aec",
+      "topics": [
+        "inference"
+      ]
+    },
+    {
+      "channel": "releases",
+      "queuedAt": "2026-12-03T05:01:51+00:00",
+      "score": 8.0,
+      "itemId": "hf:nvidia/MiniMax-H3-NVFP4",
+      "title": "nvidia/MiniMax-H3-NVFP4",
+      "url": "https://huggingface.co/nvidia/MiniMax-H3-NVFP4",
+      "source": "HF org — NVIDIA (Nemotron)",
+      "tier": "primary",
+      "entity": "nvidia/MiniMax/H3-NVFP4/new_model",
+      "eventType": "new_model",
+      "vendor": "nvidia",
+      "family": "MiniMax",
+      "version": "H3-NVFP4",
+      "openWeights": false,
+      "modality": [
+        "text"
+      ],
+      "classifier": "model",
+      "scoreReasons": [
+        "primary_source +3",
+        "event_new_model +4",
+        "tier1_vendor +1"
+      ],
+      "corroborators": [],
+      "materialFacts": [],
+      "qualityScore": 25.0,
+      "relevanceScore": 21.2,
+      "whyRelevant": "This model's open-weight architecture allows for local inference, which is crucial for understanding LLM internals and enhancing security and efficiency in deployment.",
+      "candidateId": "rf8020d5b701519d",
       "topics": [
         "llms"
       ]
