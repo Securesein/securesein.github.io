@@ -335,6 +335,51 @@
       "whyRelevant": "This model provides insights into LLM architecture and performance, relevant for understanding mechanistic interpretability and deploying efficient inference in production.",
       "seenAt": "2026-12-03T11:01:34+00:00",
       "status": "radar"
+    },
+    {
+      "id": "r5594ecef1d45da4",
+      "url": "https://mistral.ai/news/mistral-crash-dynamics/",
+      "title": "Introducing Mistral Crash Dynamics.",
+      "source": "Mistral — News",
+      "section": "release",
+      "topics": [
+        "llms"
+      ],
+      "qualityScore": 0.0,
+      "relevanceScore": 21.2,
+      "whyRelevant": "Mistral Crash Dynamics may provide insights into LLM behavior under stress, relevant for understanding internal mechanisms and improving model robustness in production.",
+      "seenAt": "2026-12-03T17:01:25+00:00",
+      "status": "radar"
+    },
+    {
+      "id": "r13accc38e3715ca",
+      "url": "https://huggingface.co/allenai/Molmo3-8B",
+      "title": "allenai/Molmo3-8B",
+      "source": "HF org — Ai2",
+      "section": "release",
+      "topics": [
+        "llms"
+      ],
+      "qualityScore": 25.0,
+      "relevanceScore": 21.2,
+      "whyRelevant": "Molmo3-8B's open-weight model facilitates local inference and exploration of LLM mechanisms, relevant for understanding internal workings and enhancing security.",
+      "seenAt": "2026-12-03T17:01:28+00:00",
+      "status": "radar"
+    },
+    {
+      "id": "rd0c075d99458178",
+      "url": "https://huggingface.co/allenai/Molmo3-4B",
+      "title": "allenai/Molmo3-4B",
+      "source": "HF org — Ai2",
+      "section": "release",
+      "topics": [
+        "llms"
+      ],
+      "qualityScore": 0.0,
+      "relevanceScore": 21.2,
+      "whyRelevant": "Molmo3-4B's open-weight model provides insights into LLM internals and mechanistic interpretability, relevant for understanding security and inference efficiency in production.",
+      "seenAt": "2026-12-03T17:01:31+00:00",
+      "status": "radar"
     }
   ]
 }
