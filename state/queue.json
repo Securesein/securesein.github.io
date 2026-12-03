@@ -2,41 +2,6 @@
   "items": [
     {
       "channel": "releases",
-      "queuedAt": "2026-11-26T17:01:13+00:00",
-      "score": 8.0,
-      "itemId": "hf:microsoft/CogACT2-LIBERO",
-      "title": "microsoft/CogACT2-LIBERO",
-      "url": "https://huggingface.co/microsoft/CogACT2-LIBERO",
-      "source": "HF org — Microsoft (Phi)",
-      "tier": "primary",
-      "entity": "microsoft/CogACT/2-LIBERO/new_model",
-      "eventType": "new_model",
-      "vendor": "microsoft",
-      "family": "CogACT",
-      "version": "2-LIBERO",
-      "openWeights": false,
-      "modality": [
-        "text"
-      ],
-      "classifier": "model",
-      "scoreReasons": [
-        "primary_source +3",
-        "event_new_model +4",
-        "tier1_vendor +1"
-      ],
-      "corroborators": [],
-      "materialFacts": [],
-      "qualityScore": 25.0,
-      "relevanceScore": 21.2,
-      "whyRelevant": "CogACT2-LIBERO provides insights into LLM architectures and mechanisms, relevant for understanding internal workings and enhancing model security and inference efficiency.",
-      "candidateId": "r08de10e840e7484",
-      "topics": [
-        "llms"
-      ],
-      "attempts": 1
-    },
-    {
-      "channel": "releases",
       "queuedAt": "2026-11-26T23:01:19+00:00",
       "score": 8.0,
       "itemId": "hf:microsoft/CogACT2-RoboDojo",
@@ -1088,6 +1053,74 @@
       "relevanceScore": 21.2,
       "whyRelevant": "Molmo3-4B's open-weight model provides insights into LLM internals and mechanistic interpretability, relevant for understanding security and inference efficiency in production.",
       "candidateId": "rd0c075d99458178",
+      "topics": [
+        "llms"
+      ]
+    },
+    {
+      "channel": "releases",
+      "queuedAt": "2026-12-03T23:01:28+00:00",
+      "score": 8.0,
+      "itemId": "hf:google/medgemma-2-26B-A4B-it",
+      "title": "google/medgemma-2-26B-A4B-it",
+      "url": "https://huggingface.co/google/medgemma-2-26B-A4B-it",
+      "source": "HF org — Google (Gemma)",
+      "tier": "primary",
+      "entity": "google/Gemma/2-26B-A4B-it/new_model",
+      "eventType": "new_model",
+      "vendor": "google",
+      "family": "Gemma",
+      "version": "2-26B-A4B-it",
+      "openWeights": false,
+      "modality": [
+        "text"
+      ],
+      "classifier": "model",
+      "scoreReasons": [
+        "primary_source +3",
+        "event_new_model +4",
+        "tier1_vendor +1"
+      ],
+      "corroborators": [],
+      "materialFacts": [],
+      "qualityScore": 25.0,
+      "relevanceScore": 52.7,
+      "whyRelevant": "This model provides insights into LLM architecture and performance, relevant for understanding mechanistic interpretability and enhancing inference efficiency in production settings.",
+      "candidateId": "r4ae7edbe2fd116c",
+      "topics": [
+        "llms"
+      ]
+    },
+    {
+      "channel": "releases",
+      "queuedAt": "2026-12-03T23:01:31+00:00",
+      "score": 8.0,
+      "itemId": "hf:google/medgemma-2-E4B-it",
+      "title": "google/medgemma-2-E4B-it",
+      "url": "https://huggingface.co/google/medgemma-2-E4B-it",
+      "source": "HF org — Google (Gemma)",
+      "tier": "primary",
+      "entity": "google/Gemma/2-E4B-it/new_model",
+      "eventType": "new_model",
+      "vendor": "google",
+      "family": "Gemma",
+      "version": "2-E4B-it",
+      "openWeights": false,
+      "modality": [
+        "text"
+      ],
+      "classifier": "model",
+      "scoreReasons": [
+        "primary_source +3",
+        "event_new_model +4",
+        "tier1_vendor +1"
+      ],
+      "corroborators": [],
+      "materialFacts": [],
+      "qualityScore": 25.0,
+      "relevanceScore": 52.7,
+      "whyRelevant": "This model provides insights into LLM architecture and inference efficiency, relevant for understanding mechanistic interpretability and deploying models securely in production.",
+      "candidateId": "r6914b1c00bfaac7",
       "topics": [
         "llms"
       ]
