@@ -456,6 +456,21 @@
       "whyRelevant": "This item provides a GUI for interacting with LLMs, which can aid in understanding their internal mechanisms and facilitate local inference and deployment.",
       "seenAt": "2026-12-04T11:01:32+00:00",
       "status": "radar"
+    },
+    {
+      "id": "rcf0d3ce01be8b2a",
+      "url": "https://huggingface.co/nvidia/failure-gen-yam-bimanual-inference",
+      "title": "nvidia/failure-gen-yam-bimanual-inference",
+      "source": "HF org — NVIDIA (Nemotron)",
+      "section": "release",
+      "topics": [
+        "inference"
+      ],
+      "qualityScore": 25.0,
+      "relevanceScore": 56.2,
+      "whyRelevant": "This item provides insights into inference mechanisms that could enhance understanding of LLM internal workings and improve reasoning efficiency in production environments.",
+      "seenAt": "2026-12-04T23:01:23+00:00",
+      "status": "radar"
     }
   ]
 }

@@ -1084,6 +1084,40 @@
       "topics": [
         "llms"
       ]
+    },
+    {
+      "channel": "releases",
+      "queuedAt": "2026-12-04T23:01:23+00:00",
+      "score": 8.0,
+      "itemId": "hf:nvidia/failure-gen-yam-bimanual-inference",
+      "title": "nvidia/failure-gen-yam-bimanual-inference",
+      "url": "https://huggingface.co/nvidia/failure-gen-yam-bimanual-inference",
+      "source": "HF org — NVIDIA (Nemotron)",
+      "tier": "primary",
+      "entity": "nvidia/failure-gen/1.0/new_model",
+      "eventType": "new_model",
+      "vendor": "nvidia",
+      "family": "failure-gen",
+      "version": "1.0",
+      "openWeights": false,
+      "modality": [
+        "text"
+      ],
+      "classifier": "model",
+      "scoreReasons": [
+        "primary_source +3",
+        "event_new_model +4",
+        "tier1_vendor +1"
+      ],
+      "corroborators": [],
+      "materialFacts": [],
+      "qualityScore": 25.0,
+      "relevanceScore": 56.2,
+      "whyRelevant": "This item provides insights into inference mechanisms that could enhance understanding of LLM internal workings and improve reasoning efficiency in production environments.",
+      "candidateId": "rcf0d3ce01be8b2a",
+      "topics": [
+        "inference"
+      ]
     }
   ]
 }
