@@ -154,7 +154,8 @@
       "relevanceScore": 21.2,
       "whyRelevant": "This model provides insights into LLM architecture and performance, relevant for understanding mechanistic interpretability and enhancing inference efficiency in production settings.",
       "seenAt": "2026-12-02T17:01:50+00:00",
-      "status": "radar"
+      "status": "promoted",
+      "promotedTo": "ai2-releases-molmoweb2-9b-stage-1-sft-for-research"
     },
     {
       "id": "re04359ff5a2dd7d",

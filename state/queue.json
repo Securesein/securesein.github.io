@@ -387,42 +387,6 @@
     },
     {
       "channel": "releases",
-      "queuedAt": "2026-12-02T17:01:50+00:00",
-      "score": 9.0,
-      "itemId": "hf:allenai/molmoweb2_9B_stage1",
-      "title": "allenai/molmoweb2_9B_stage1",
-      "url": "https://huggingface.co/allenai/molmoweb2_9B_stage1",
-      "source": "HF org — Ai2",
-      "tier": "primary",
-      "entity": "ai2/molmoweb/2_9B_stage1/new_model",
-      "eventType": "new_model",
-      "vendor": "ai2",
-      "family": "molmoweb",
-      "version": "2_9B_stage1",
-      "openWeights": true,
-      "modality": [
-        "text"
-      ],
-      "classifier": "model",
-      "scoreReasons": [
-        "primary_source +3",
-        "event_new_model +4",
-        "open_weights +2"
-      ],
-      "corroborators": [],
-      "materialFacts": [
-        "open_weights"
-      ],
-      "qualityScore": 25.0,
-      "relevanceScore": 21.2,
-      "whyRelevant": "This model provides insights into LLM architecture and performance, relevant for understanding mechanistic interpretability and enhancing inference efficiency in production settings.",
-      "candidateId": "rc153880fffb998e",
-      "topics": [
-        "llms"
-      ]
-    },
-    {
-      "channel": "releases",
       "queuedAt": "2026-12-02T17:01:52+00:00",
       "score": 9.0,
       "itemId": "hf:allenai/molmoweb2_4B_stage2",

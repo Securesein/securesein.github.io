@@ -308,6 +308,13 @@
       "facts": [
         "open_weights"
       ]
+    },
+    "ai2/molmoweb/2_9B_stage1/new_model": {
+      "slug": "ai2-releases-molmoweb2-9b-stage-1-sft-for-research",
+      "coveredAt": "2026-12-04T17:01:16+00:00",
+      "facts": [
+        "open_weights"
+      ]
     }
   }
 }

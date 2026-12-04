@@ -527,6 +527,14 @@
       "publishedAt": "2026-12-03T05:01:58+00:00",
       "qualityScore": 25.0,
       "relevanceScore": 21.2
+    },
+    {
+      "slug": "ai2-releases-molmoweb2-9b-stage-1-sft-for-research",
+      "section": "release",
+      "channel": "releases",
+      "publishedAt": "2026-12-04T17:01:16+00:00",
+      "qualityScore": 25.0,
+      "relevanceScore": 21.2
     }
   ]
 }
