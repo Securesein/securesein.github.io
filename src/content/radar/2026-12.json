@@ -425,6 +425,36 @@
       "whyRelevant": "This release provides insights into LLM architecture and performance, relevant for understanding mechanistic interpretability and deploying models effectively in production.",
       "seenAt": "2026-12-04T05:01:40+00:00",
       "status": "radar"
+    },
+    {
+      "id": "r402a47fd5ff51e0",
+      "url": "https://huggingface.co/microsoft/Sico-GUI-2B",
+      "title": "microsoft/Sico-GUI-2B",
+      "source": "HF org — Microsoft (Phi)",
+      "section": "release",
+      "topics": [
+        "llms"
+      ],
+      "qualityScore": 25.0,
+      "relevanceScore": 21.2,
+      "whyRelevant": "This item provides a graphical interface for exploring LLMs, which can aid in understanding their internal mechanisms and improving deployment efficiency.",
+      "seenAt": "2026-12-04T11:01:30+00:00",
+      "status": "radar"
+    },
+    {
+      "id": "r26be751ce2d1ba9",
+      "url": "https://huggingface.co/microsoft/Sico-GUI-0.8B",
+      "title": "microsoft/Sico-GUI-0.8B",
+      "source": "HF org — Microsoft (Phi)",
+      "section": "release",
+      "topics": [
+        "llms"
+      ],
+      "qualityScore": 25.0,
+      "relevanceScore": 21.2,
+      "whyRelevant": "This item provides a GUI for interacting with LLMs, which can aid in understanding their internal mechanisms and facilitate local inference and deployment.",
+      "seenAt": "2026-12-04T11:01:32+00:00",
+      "status": "radar"
     }
   ]
 }
