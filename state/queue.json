@@ -1118,6 +1118,72 @@
       "topics": [
         "inference"
       ]
+    },
+    {
+      "channel": "releases",
+      "queuedAt": "2026-12-07T17:01:28+00:00",
+      "score": 7.0,
+      "itemId": "hf:CohereLabs/cohere-transcribe-2.0-nano",
+      "title": "CohereLabs/cohere-transcribe-2.0-nano",
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano",
+      "source": "HF org — Cohere",
+      "tier": "primary",
+      "entity": "cohere/cohere-transcribe/2.0-nano/new_model",
+      "eventType": "new_model",
+      "vendor": "cohere",
+      "family": "cohere-transcribe",
+      "version": "2.0-nano",
+      "openWeights": false,
+      "modality": [
+        "text"
+      ],
+      "classifier": "model",
+      "scoreReasons": [
+        "primary_source +3",
+        "event_new_model +4"
+      ],
+      "corroborators": [],
+      "materialFacts": [],
+      "qualityScore": 25.0,
+      "relevanceScore": 21.2,
+      "whyRelevant": "This item provides insights into LLM capabilities and performance, relevant for understanding model behavior and improving inference efficiency in production settings.",
+      "candidateId": "rb639f35bd5b6c13",
+      "topics": [
+        "llms"
+      ]
+    },
+    {
+      "channel": "releases",
+      "queuedAt": "2026-12-07T17:01:30+00:00",
+      "score": 6.0,
+      "itemId": "hf:CohereLabs/cohere-transcribe-2.0",
+      "title": "CohereLabs/cohere-transcribe-2.0",
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+      "source": "HF org — Cohere",
+      "tier": "primary",
+      "entity": "cohere/cohere-transcribe/2.0/version_bump",
+      "eventType": "version_bump",
+      "vendor": "cohere",
+      "family": "cohere-transcribe",
+      "version": "2.0",
+      "openWeights": false,
+      "modality": [
+        "text"
+      ],
+      "classifier": "model",
+      "scoreReasons": [
+        "primary_source +3",
+        "event_version_bump_major +3"
+      ],
+      "corroborators": [],
+      "materialFacts": [],
+      "qualityScore": 25.0,
+      "relevanceScore": 21.2,
+      "whyRelevant": "This item provides insights into LLM capabilities and performance, relevant for understanding model behavior and improving inference efficiency in production settings.",
+      "candidateId": "r40b81a6326e2025",
+      "topics": [
+        "llms"
+      ]
     }
   ]
 }
