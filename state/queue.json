@@ -1012,6 +1012,43 @@
       "topics": [
         "ai-safety"
       ]
+    },
+    {
+      "channel": "releases",
+      "queuedAt": "2026-12-08T17:01:16+00:00",
+      "score": 10.0,
+      "itemId": "hf:google/magenta-realtime-3",
+      "title": "google/magenta-realtime-3",
+      "url": "https://huggingface.co/google/magenta-realtime-3",
+      "source": "HF org — Google (Gemma)",
+      "tier": "primary",
+      "entity": "google/magenta/3/new_model",
+      "eventType": "new_model",
+      "vendor": "google",
+      "family": "magenta",
+      "version": "3",
+      "openWeights": true,
+      "modality": [
+        "text"
+      ],
+      "classifier": "model",
+      "scoreReasons": [
+        "primary_source +3",
+        "event_new_model +4",
+        "open_weights +2",
+        "tier1_vendor +1"
+      ],
+      "corroborators": [],
+      "materialFacts": [
+        "open_weights"
+      ],
+      "qualityScore": 25.0,
+      "relevanceScore": 21.2,
+      "whyRelevant": "This item provides insights into real-time applications of LLMs, relevant for understanding deployment and inference efficiency in production environments.",
+      "candidateId": "r4a6a1d649104971",
+      "topics": [
+        "llms"
+      ]
     }
   ]
 }
