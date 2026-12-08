@@ -2,40 +2,6 @@
   "items": [
     {
       "channel": "releases",
-      "queuedAt": "2026-12-01T17:01:49+00:00",
-      "score": 8.0,
-      "itemId": "hf:nvidia/Nemotron-3.5-Rerank-1B-NVFP4",
-      "title": "nvidia/Nemotron-3.5-Rerank-1B-NVFP4",
-      "url": "https://huggingface.co/nvidia/Nemotron-3.5-Rerank-1B-NVFP4",
-      "source": "HF org — NVIDIA (Nemotron)",
-      "tier": "primary",
-      "entity": "nvidia/Nemotron/3.5-Rerank-1B-NVFP4/new_model",
-      "eventType": "new_model",
-      "vendor": "nvidia",
-      "family": "Nemotron",
-      "version": "3.5-Rerank-1B-NVFP4",
-      "openWeights": false,
-      "modality": [
-        "text"
-      ],
-      "classifier": "model",
-      "scoreReasons": [
-        "primary_source +3",
-        "event_new_model +4",
-        "tier1_vendor +1"
-      ],
-      "corroborators": [],
-      "materialFacts": [],
-      "qualityScore": 25.0,
-      "relevanceScore": 21.2,
-      "whyRelevant": "This model's open weights and architecture provide insights into LLM internals, aiding research in mechanistic interpretability and efficient reasoning.",
-      "candidateId": "rfd4238bc5b72124",
-      "topics": [
-        "llms"
-      ]
-    },
-    {
-      "channel": "releases",
       "queuedAt": "2026-12-01T23:01:34+00:00",
       "score": 7.0,
       "itemId": "43918637c45be14418a3f45f66758e6dfda20553",
@@ -1046,6 +1012,214 @@
       "relevanceScore": 21.2,
       "whyRelevant": "This item provides insights into real-time applications of LLMs, relevant for understanding deployment and inference efficiency in production environments.",
       "candidateId": "r4a6a1d649104971",
+      "topics": [
+        "llms"
+      ]
+    },
+    {
+      "channel": "releases",
+      "queuedAt": "2026-12-08T23:01:34+00:00",
+      "score": 8.0,
+      "itemId": "hf:nvidia/EgoHand-v2-EA",
+      "title": "nvidia/EgoHand-v2-EA",
+      "url": "https://huggingface.co/nvidia/EgoHand-v2-EA",
+      "source": "HF org — NVIDIA (Nemotron)",
+      "tier": "primary",
+      "entity": "nvidia/EgoHand/v2-EA/new_model",
+      "eventType": "new_model",
+      "vendor": "nvidia",
+      "family": "EgoHand",
+      "version": "v2-EA",
+      "openWeights": false,
+      "modality": [
+        "text"
+      ],
+      "classifier": "model",
+      "scoreReasons": [
+        "primary_source +3",
+        "event_new_model +4",
+        "tier1_vendor +1"
+      ],
+      "corroborators": [],
+      "materialFacts": [],
+      "qualityScore": 25.0,
+      "relevanceScore": 21.2,
+      "whyRelevant": "This item provides insights into model architecture and performance, which can inform mechanistic interpretability and efficiency in deploying LLMs.",
+      "candidateId": "r76a430455b3a044",
+      "topics": [
+        "llms"
+      ]
+    },
+    {
+      "channel": "releases",
+      "queuedAt": "2026-12-08T23:01:36+00:00",
+      "score": 9.0,
+      "itemId": "hf:allenai/false-negative-filter",
+      "title": "allenai/false-negative-filter",
+      "url": "https://huggingface.co/allenai/false-negative-filter",
+      "source": "HF org — Ai2",
+      "tier": "primary",
+      "entity": "ai2/false-negative-filter/1.0/new_model",
+      "eventType": "new_model",
+      "vendor": "ai2",
+      "family": "false-negative-filter",
+      "version": "1.0",
+      "openWeights": true,
+      "modality": [
+        "text"
+      ],
+      "classifier": "model",
+      "scoreReasons": [
+        "primary_source +3",
+        "event_new_model +4",
+        "open_weights +2"
+      ],
+      "corroborators": [],
+      "materialFacts": [
+        "open_weights"
+      ],
+      "qualityScore": 25.0,
+      "relevanceScore": 21.2,
+      "whyRelevant": "This item provides insights into filtering mechanisms that can enhance the interpretability and security of LLMs, relevant for deploying models effectively.",
+      "candidateId": "re8b62c6321a6aa7",
+      "topics": [
+        "llms"
+      ]
+    },
+    {
+      "channel": "releases",
+      "queuedAt": "2026-12-08T23:01:37+00:00",
+      "score": 7.0,
+      "itemId": "hf:allenai/specter3-late",
+      "title": "allenai/specter3-late",
+      "url": "https://huggingface.co/allenai/specter3-late",
+      "source": "HF org — Ai2",
+      "tier": "primary",
+      "entity": "ai2/specter3/late/new_model",
+      "eventType": "new_model",
+      "vendor": "ai2",
+      "family": "specter3",
+      "version": "late",
+      "openWeights": false,
+      "modality": [
+        "text"
+      ],
+      "classifier": "model",
+      "scoreReasons": [
+        "primary_source +3",
+        "event_new_model +4"
+      ],
+      "corroborators": [],
+      "materialFacts": [],
+      "qualityScore": 25.0,
+      "relevanceScore": 21.2,
+      "whyRelevant": "This model's open weights and focus on mechanistic interpretability can enhance understanding of LLM internals and improve inference efficiency in production settings.",
+      "candidateId": "rfa3a4b900847a8d",
+      "topics": [
+        "llms"
+      ]
+    },
+    {
+      "channel": "releases",
+      "queuedAt": "2026-12-08T23:01:39+00:00",
+      "score": 7.0,
+      "itemId": "hf:allenai/specter3-large",
+      "title": "allenai/specter3-large",
+      "url": "https://huggingface.co/allenai/specter3-large",
+      "source": "HF org — Ai2",
+      "tier": "primary",
+      "entity": "ai2/specter3/large/new_model",
+      "eventType": "new_model",
+      "vendor": "ai2",
+      "family": "specter3",
+      "version": "large",
+      "openWeights": false,
+      "modality": [
+        "text"
+      ],
+      "classifier": "model",
+      "scoreReasons": [
+        "primary_source +3",
+        "event_new_model +4"
+      ],
+      "corroborators": [],
+      "materialFacts": [],
+      "qualityScore": 25.0,
+      "relevanceScore": 21.2,
+      "whyRelevant": "This model provides insights into LLM architecture and performance, relevant for understanding mechanistic interpretability and enhancing inference efficiency in production settings.",
+      "candidateId": "rf87b4e5dd9a4081",
+      "topics": [
+        "llms"
+      ]
+    },
+    {
+      "channel": "releases",
+      "queuedAt": "2026-12-08T23:01:41+00:00",
+      "score": 9.0,
+      "itemId": "hf:allenai/specter3-small",
+      "title": "allenai/specter3-small",
+      "url": "https://huggingface.co/allenai/specter3-small",
+      "source": "HF org — Ai2",
+      "tier": "primary",
+      "entity": "ai2/specter/3-small/new_model",
+      "eventType": "new_model",
+      "vendor": "ai2",
+      "family": "specter",
+      "version": "3-small",
+      "openWeights": true,
+      "modality": [
+        "text"
+      ],
+      "classifier": "model",
+      "scoreReasons": [
+        "primary_source +3",
+        "event_new_model +4",
+        "open_weights +2"
+      ],
+      "corroborators": [],
+      "materialFacts": [
+        "open_weights"
+      ],
+      "qualityScore": 25.0,
+      "relevanceScore": 21.2,
+      "whyRelevant": "This model provides insights into LLM architecture and performance, relevant for understanding mechanistic interpretability and deploying efficient inference in production.",
+      "candidateId": "r669a1c43d621bcb",
+      "topics": [
+        "llms"
+      ]
+    },
+    {
+      "channel": "releases",
+      "queuedAt": "2026-12-08T23:01:43+00:00",
+      "score": 9.0,
+      "itemId": "hf:allenai/specter3-base",
+      "title": "allenai/specter3-base",
+      "url": "https://huggingface.co/allenai/specter3-base",
+      "source": "HF org — Ai2",
+      "tier": "primary",
+      "entity": "ai2/specter3/base/new_model",
+      "eventType": "new_model",
+      "vendor": "ai2",
+      "family": "specter3",
+      "version": "base",
+      "openWeights": true,
+      "modality": [
+        "text"
+      ],
+      "classifier": "model",
+      "scoreReasons": [
+        "primary_source +3",
+        "event_new_model +4",
+        "open_weights +2"
+      ],
+      "corroborators": [],
+      "materialFacts": [
+        "open_weights"
+      ],
+      "qualityScore": 25.0,
+      "relevanceScore": 21.2,
+      "whyRelevant": "This model provides insights into LLM architecture and performance, relevant for understanding mechanistic interpretability and enhancing inference efficiency in production settings.",
+      "candidateId": "reabfeaceb9184cd",
       "topics": [
         "llms"
       ]
