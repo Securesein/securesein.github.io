@@ -320,7 +320,8 @@
       "relevanceScore": 21.2,
       "whyRelevant": "This model may provide insights into LLM architecture and deployment strategies, relevant for understanding mechanistic interpretability and production serving.",
       "seenAt": "2026-12-03T11:01:31+00:00",
-      "status": "radar"
+      "status": "promoted",
+      "promotedTo": "tencent-s-hy-embodied-apexio-1-0-nano-hy05-a-new-era-in-robotics-ai"
     },
     {
       "id": "re1e24315ef5e6b5",
@@ -335,7 +336,8 @@
       "relevanceScore": 21.2,
       "whyRelevant": "This model provides insights into LLM architecture and performance, relevant for understanding mechanistic interpretability and deploying efficient inference in production.",
       "seenAt": "2026-12-03T11:01:34+00:00",
-      "status": "radar"
+      "status": "promoted",
+      "promotedTo": "tencent-releases-hy-embodied-apexio-1-0-nano-umt5"
     },
     {
       "id": "r5594ecef1d45da4",
@@ -621,6 +623,21 @@
       "relevanceScore": 21.2,
       "whyRelevant": "This model provides insights into LLM architecture and performance, relevant for understanding mechanistic interpretability and enhancing inference efficiency in production settings.",
       "seenAt": "2026-12-08T23:01:43+00:00",
+      "status": "radar"
+    },
+    {
+      "id": "r05f522584523ebb",
+      "url": "https://huggingface.co/allenai/LitAgent-Single-SFT-9B-lgb6a0-2n-12-04-2026",
+      "title": "allenai/LitAgent-Single-SFT-9B-lgb6a0-2n-12-04-2026",
+      "source": "HF org — Ai2",
+      "section": "release",
+      "topics": [
+        "llms"
+      ],
+      "qualityScore": 0.0,
+      "relevanceScore": 21.2,
+      "whyRelevant": "This model's open-weight architecture allows for local inference and exploration of LLM mechanisms, relevant for understanding internal workings and enhancing security.",
+      "seenAt": "2026-12-09T23:01:28+00:00",
       "status": "radar"
     }
   ]

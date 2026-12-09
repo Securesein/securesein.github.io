@@ -322,6 +322,20 @@
       "facts": [
         "open_weights"
       ]
+    },
+    "tencent/Hy-Embodied-Apexio/1.0-nano-hy05/new_model": {
+      "slug": "tencent-s-hy-embodied-apexio-1-0-nano-hy05-a-new-era-in-robotics-ai",
+      "coveredAt": "2026-12-09T23:01:31+00:00",
+      "facts": [
+        "open_weights"
+      ]
+    },
+    "tencent/Hy-Embodied-Apexio/1.0-nano-umt5/new_model": {
+      "slug": "tencent-releases-hy-embodied-apexio-1-0-nano-umt5",
+      "coveredAt": "2026-12-09T23:01:36+00:00",
+      "facts": [
+        "open_weights"
+      ]
     }
   }
 }
