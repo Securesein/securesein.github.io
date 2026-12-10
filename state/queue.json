@@ -2,40 +2,6 @@
   "items": [
     {
       "channel": "releases",
-      "queuedAt": "2026-12-03T17:01:25+00:00",
-      "score": 8.0,
-      "itemId": "3ef0d2de3ff1d84b",
-      "title": "Introducing Mistral Crash Dynamics.",
-      "url": "https://mistral.ai/news/mistral-crash-dynamics/",
-      "source": "Mistral — News",
-      "tier": "primary",
-      "entity": "mistral/Mistral Crash Dynamics/-/new_model",
-      "eventType": "new_model",
-      "vendor": "mistral",
-      "family": "Mistral Crash Dynamics",
-      "version": "",
-      "openWeights": false,
-      "modality": [
-        "text"
-      ],
-      "classifier": "model",
-      "scoreReasons": [
-        "primary_source +3",
-        "event_new_model +4",
-        "tier1_vendor +1"
-      ],
-      "corroborators": [],
-      "materialFacts": [],
-      "qualityScore": 0.0,
-      "relevanceScore": 21.2,
-      "whyRelevant": "Mistral Crash Dynamics may provide insights into LLM behavior under stress, relevant for understanding internal mechanisms and improving model robustness in production.",
-      "candidateId": "r5594ecef1d45da4",
-      "topics": [
-        "llms"
-      ]
-    },
-    {
-      "channel": "releases",
       "queuedAt": "2026-12-03T23:01:28+00:00",
       "score": 8.0,
       "itemId": "hf:google/medgemma-2-26B-A4B-it",
