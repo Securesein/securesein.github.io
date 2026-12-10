@@ -2,40 +2,6 @@
   "items": [
     {
       "channel": "releases",
-      "queuedAt": "2026-12-02T23:01:25+00:00",
-      "score": 8.0,
-      "itemId": "hf:nvidia/asenavln-4b",
-      "title": "nvidia/asenavln-4b",
-      "url": "https://huggingface.co/nvidia/asenavln-4b",
-      "source": "HF org — NVIDIA (Nemotron)",
-      "tier": "primary",
-      "entity": "nvidia/asenavln/4b/new_model",
-      "eventType": "new_model",
-      "vendor": "nvidia",
-      "family": "asenavln",
-      "version": "4b",
-      "openWeights": false,
-      "modality": [
-        "text"
-      ],
-      "classifier": "model",
-      "scoreReasons": [
-        "primary_source +3",
-        "event_new_model +4",
-        "tier1_vendor +1"
-      ],
-      "corroborators": [],
-      "materialFacts": [],
-      "qualityScore": 25.0,
-      "relevanceScore": 21.2,
-      "whyRelevant": "This model provides insights into LLM architecture and performance, relevant for understanding mechanistic interpretability and deploying efficient inference in production.",
-      "candidateId": "r1869631e1f1901e",
-      "topics": [
-        "llms"
-      ]
-    },
-    {
-      "channel": "releases",
       "queuedAt": "2026-12-03T05:01:49+00:00",
       "score": 8.0,
       "itemId": "hf:nvidia/Alpamayo2-Edge-Robotics",
@@ -203,78 +169,6 @@
       "relevanceScore": 21.2,
       "whyRelevant": "Mistral Crash Dynamics may provide insights into LLM behavior under stress, relevant for understanding internal mechanisms and improving model robustness in production.",
       "candidateId": "r5594ecef1d45da4",
-      "topics": [
-        "llms"
-      ]
-    },
-    {
-      "channel": "releases",
-      "queuedAt": "2026-12-03T17:01:28+00:00",
-      "score": 9.0,
-      "itemId": "hf:allenai/Molmo3-8B",
-      "title": "allenai/Molmo3-8B",
-      "url": "https://huggingface.co/allenai/Molmo3-8B",
-      "source": "HF org — Ai2",
-      "tier": "primary",
-      "entity": "ai2/Molmo/3-8B/new_model",
-      "eventType": "new_model",
-      "vendor": "ai2",
-      "family": "Molmo",
-      "version": "3-8B",
-      "openWeights": true,
-      "modality": [
-        "text"
-      ],
-      "classifier": "model",
-      "scoreReasons": [
-        "primary_source +3",
-        "event_new_model +4",
-        "open_weights +2"
-      ],
-      "corroborators": [],
-      "materialFacts": [
-        "open_weights"
-      ],
-      "qualityScore": 25.0,
-      "relevanceScore": 21.2,
-      "whyRelevant": "Molmo3-8B's open-weight model facilitates local inference and exploration of LLM mechanisms, relevant for understanding internal workings and enhancing security.",
-      "candidateId": "r13accc38e3715ca",
-      "topics": [
-        "llms"
-      ]
-    },
-    {
-      "channel": "releases",
-      "queuedAt": "2026-12-03T17:01:31+00:00",
-      "score": 9.0,
-      "itemId": "hf:allenai/Molmo3-4B",
-      "title": "allenai/Molmo3-4B",
-      "url": "https://huggingface.co/allenai/Molmo3-4B",
-      "source": "HF org — Ai2",
-      "tier": "primary",
-      "entity": "ai2/Molmo/3-4B/new_model",
-      "eventType": "new_model",
-      "vendor": "ai2",
-      "family": "Molmo",
-      "version": "3-4B",
-      "openWeights": true,
-      "modality": [
-        "text"
-      ],
-      "classifier": "model",
-      "scoreReasons": [
-        "primary_source +3",
-        "event_new_model +4",
-        "open_weights +2"
-      ],
-      "corroborators": [],
-      "materialFacts": [
-        "open_weights"
-      ],
-      "qualityScore": 0.0,
-      "relevanceScore": 21.2,
-      "whyRelevant": "Molmo3-4B's open-weight model provides insights into LLM internals and mechanistic interpretability, relevant for understanding security and inference efficiency in production.",
-      "candidateId": "rd0c075d99458178",
       "topics": [
         "llms"
       ]

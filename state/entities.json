@@ -336,6 +336,20 @@
       "facts": [
         "open_weights"
       ]
+    },
+    "ai2/Molmo/3-8B/new_model": {
+      "slug": "allen-institute-for-ai-launches-molmo3-8b-for-advanced-vision-language-tasks",
+      "coveredAt": "2026-12-10T05:02:00+00:00",
+      "facts": [
+        "open_weights"
+      ]
+    },
+    "ai2/Molmo/3-4B/new_model": {
+      "slug": "allen-institute-for-ai-releases-molmo3-4b-vision-language-model",
+      "coveredAt": "2026-12-10T05:02:04+00:00",
+      "facts": [
+        "open_weights"
+      ]
     }
   }
 }

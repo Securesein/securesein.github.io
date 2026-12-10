@@ -367,7 +367,8 @@
       "relevanceScore": 21.2,
       "whyRelevant": "Molmo3-8B's open-weight model facilitates local inference and exploration of LLM mechanisms, relevant for understanding internal workings and enhancing security.",
       "seenAt": "2026-12-03T17:01:28+00:00",
-      "status": "radar"
+      "status": "promoted",
+      "promotedTo": "allen-institute-for-ai-launches-molmo3-8b-for-advanced-vision-language-tasks"
     },
     {
       "id": "rd0c075d99458178",
@@ -382,7 +383,8 @@
       "relevanceScore": 21.2,
       "whyRelevant": "Molmo3-4B's open-weight model provides insights into LLM internals and mechanistic interpretability, relevant for understanding security and inference efficiency in production.",
       "seenAt": "2026-12-03T17:01:31+00:00",
-      "status": "radar"
+      "status": "promoted",
+      "promotedTo": "allen-institute-for-ai-releases-molmo3-4b-vision-language-model"
     },
     {
       "id": "r4ae7edbe2fd116c",
