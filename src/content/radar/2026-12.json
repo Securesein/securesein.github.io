@@ -641,6 +641,21 @@
       "whyRelevant": "This model's open-weight architecture allows for local inference and exploration of LLM mechanisms, relevant for understanding internal workings and enhancing security.",
       "seenAt": "2026-12-09T23:01:28+00:00",
       "status": "radar"
+    },
+    {
+      "id": "r03daebddb3627fd",
+      "url": "https://huggingface.co/tencent/WeMM-Embedding-Omni-35B-A3B",
+      "title": "tencent/WeMM-Embedding-Omni-35B-A3B",
+      "source": "HF org — Tencent (Hunyuan)",
+      "section": "release",
+      "topics": [
+        "llms"
+      ],
+      "qualityScore": 25.0,
+      "relevanceScore": 21.2,
+      "whyRelevant": "This model provides insights into embedding techniques and architecture that can enhance understanding of LLM internals and improve inference efficiency.",
+      "seenAt": "2026-12-10T11:01:15+00:00",
+      "status": "radar"
     }
   ]
 }
