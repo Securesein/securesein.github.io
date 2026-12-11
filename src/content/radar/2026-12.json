@@ -685,7 +685,8 @@
       "relevanceScore": 21.2,
       "whyRelevant": "This model provides insights into LLM architecture and inference efficiency, relevant for understanding mechanistic interpretability and deploying models securely in production.",
       "seenAt": "2026-12-11T05:01:32+00:00",
-      "status": "radar"
+      "status": "promoted",
+      "promotedTo": "microsoft-releases-moge-2-vits-normal-model"
     },
     {
       "id": "r205280b3150839b",
@@ -745,6 +746,51 @@
       "relevanceScore": 21.2,
       "whyRelevant": "This model provides insights into LLM architecture and performance, relevant for understanding mechanistic interpretability and enhancing inference efficiency in production settings.",
       "seenAt": "2026-12-11T05:01:41+00:00",
+      "status": "radar"
+    },
+    {
+      "id": "rc530ccf1893932c",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "title": "Introducing GPT‑6.3 Astra",
+      "source": "OpenAI — News",
+      "section": "release",
+      "topics": [
+        "llms"
+      ],
+      "qualityScore": 25.0,
+      "relevanceScore": 21.2,
+      "whyRelevant": "GPT-6.3 Astra's advancements in LLM architecture may provide insights into mechanistic interpretability and enhance reasoning efficiency for deploying models in production.",
+      "seenAt": "2026-12-11T23:01:25+00:00",
+      "status": "radar"
+    },
+    {
+      "id": "r876d17ff25c9632",
+      "url": "https://huggingface.co/nvidia/NV-KERMT-70M-v2-1",
+      "title": "nvidia/NV-KERMT-70M-v2-1",
+      "source": "HF org — NVIDIA (Nemotron)",
+      "section": "release",
+      "topics": [
+        "llms"
+      ],
+      "qualityScore": 25.0,
+      "relevanceScore": 21.2,
+      "whyRelevant": "This model provides insights into LLM architecture and performance, relevant for understanding mechanistic interpretability and optimizing inference efficiency in production settings.",
+      "seenAt": "2026-12-11T23:01:27+00:00",
+      "status": "radar"
+    },
+    {
+      "id": "r14ec6156a00823c",
+      "url": "https://huggingface.co/CohereLabs/North-Mini-Code-1.0-dspark",
+      "title": "CohereLabs/North-Mini-Code-1.0-dspark",
+      "source": "HF org — Cohere",
+      "section": "release",
+      "topics": [
+        "llms"
+      ],
+      "qualityScore": 25.0,
+      "relevanceScore": 21.2,
+      "whyRelevant": "This release provides insights into LLM architecture and performance, relevant for understanding mechanistic interpretability and deploying models effectively.",
+      "seenAt": "2026-12-11T23:01:29+00:00",
       "status": "radar"
     }
   ]

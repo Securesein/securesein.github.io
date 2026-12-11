@@ -575,6 +575,14 @@
       "publishedAt": "2026-12-10T05:02:04+00:00",
       "qualityScore": 0.0,
       "relevanceScore": 21.2
+    },
+    {
+      "slug": "microsoft-releases-moge-2-vits-normal-model",
+      "section": "release",
+      "channel": "releases",
+      "publishedAt": "2026-12-11T23:01:32+00:00",
+      "qualityScore": 25.0,
+      "relevanceScore": 21.2
     }
   ]
 }

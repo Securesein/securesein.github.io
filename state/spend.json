@@ -5210,6 +5210,29 @@
           "estimated_calls": 0
         }
       }
+    },
+    {
+      "at": "2026-12-11T23:01:32+00:00",
+      "channel": "releases",
+      "calls": 17,
+      "usd": 0.006422,
+      "aborted": false,
+      "by_model": {
+        "gpt-4o-mini": {
+          "calls": 16,
+          "usd": 0.00116,
+          "prompt_tokens": 4968,
+          "completion_tokens": 691,
+          "estimated_calls": 0
+        },
+        "gpt-4o": {
+          "calls": 1,
+          "usd": 0.005262,
+          "prompt_tokens": 1169,
+          "completion_tokens": 234,
+          "estimated_calls": 0
+        }
+      }
     }
   ]
 }
