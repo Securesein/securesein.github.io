@@ -2,39 +2,6 @@
   "items": [
     {
       "channel": "releases",
-      "queuedAt": "2026-12-04T05:01:40+00:00",
-      "score": 7.0,
-      "itemId": "hf:Qwen/Qwen4-35B-A3B",
-      "title": "Qwen/Qwen4-35B-A3B",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "source": "HF org — Qwen (Alibaba)",
-      "tier": "primary",
-      "entity": "alibaba/Qwen/4-35B-A3B/new_model",
-      "eventType": "new_model",
-      "vendor": "alibaba",
-      "family": "Qwen",
-      "version": "4-35B-A3B",
-      "openWeights": false,
-      "modality": [
-        "text"
-      ],
-      "classifier": "model",
-      "scoreReasons": [
-        "primary_source +3",
-        "event_new_model +4"
-      ],
-      "corroborators": [],
-      "materialFacts": [],
-      "qualityScore": 25.0,
-      "relevanceScore": 21.2,
-      "whyRelevant": "This release provides insights into LLM architecture and performance, relevant for understanding mechanistic interpretability and deploying models effectively in production.",
-      "candidateId": "rdde71b2b998076d",
-      "topics": [
-        "llms"
-      ]
-    },
-    {
-      "channel": "releases",
       "queuedAt": "2026-12-04T11:01:30+00:00",
       "score": 8.0,
       "itemId": "hf:microsoft/Sico-GUI-2B",
