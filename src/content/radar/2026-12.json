@@ -656,6 +656,96 @@
       "whyRelevant": "This model provides insights into embedding techniques and architecture that can enhance understanding of LLM internals and improve inference efficiency.",
       "seenAt": "2026-12-10T11:01:15+00:00",
       "status": "radar"
+    },
+    {
+      "id": "ra813e656f3154fc",
+      "url": "https://huggingface.co/microsoft/moge-2-vitb-normal",
+      "title": "microsoft/moge-2-vitb-normal",
+      "source": "HF org — Microsoft (Phi)",
+      "section": "release",
+      "topics": [
+        "llms"
+      ],
+      "qualityScore": 25.0,
+      "relevanceScore": 21.2,
+      "whyRelevant": "This model provides insights into LLM architecture and performance, relevant for understanding mechanistic interpretability and enhancing inference efficiency in production settings.",
+      "seenAt": "2026-12-11T05:01:30+00:00",
+      "status": "radar"
+    },
+    {
+      "id": "r6a1addbc4cc5eb5",
+      "url": "https://huggingface.co/microsoft/moge-2-vits-normal",
+      "title": "microsoft/moge-2-vits-normal",
+      "source": "HF org — Microsoft (Phi)",
+      "section": "release",
+      "topics": [
+        "llms"
+      ],
+      "qualityScore": 25.0,
+      "relevanceScore": 21.2,
+      "whyRelevant": "This model provides insights into LLM architecture and inference efficiency, relevant for understanding mechanistic interpretability and deploying models securely in production.",
+      "seenAt": "2026-12-11T05:01:32+00:00",
+      "status": "radar"
+    },
+    {
+      "id": "r205280b3150839b",
+      "url": "https://huggingface.co/microsoft/moge-2-vitl-normal",
+      "title": "microsoft/moge-2-vitl-normal",
+      "source": "HF org — Microsoft (Phi)",
+      "section": "release",
+      "topics": [
+        "llms"
+      ],
+      "qualityScore": 25.0,
+      "relevanceScore": 21.2,
+      "whyRelevant": "This model's open-weight architecture allows for local inference and exploration of LLM mechanisms, relevant for understanding internal workings and enhancing security.",
+      "seenAt": "2026-12-11T05:01:34+00:00",
+      "status": "radar"
+    },
+    {
+      "id": "r87e162773f8b48a",
+      "url": "https://huggingface.co/microsoft/moge-2-vitl",
+      "title": "microsoft/moge-2-vitl",
+      "source": "HF org — Microsoft (Phi)",
+      "section": "release",
+      "topics": [
+        "llms"
+      ],
+      "qualityScore": 25.0,
+      "relevanceScore": 21.2,
+      "whyRelevant": "This model provides insights into LLM architecture and deployment, relevant for understanding mechanistic interpretability and enhancing inference efficiency in production settings.",
+      "seenAt": "2026-12-11T05:01:37+00:00",
+      "status": "radar"
+    },
+    {
+      "id": "r2ee3849061e3d7e",
+      "url": "https://huggingface.co/microsoft/moge-3-vitg",
+      "title": "microsoft/moge-3-vitg",
+      "source": "HF org — Microsoft (Phi)",
+      "section": "release",
+      "topics": [
+        "llms"
+      ],
+      "qualityScore": 25.0,
+      "relevanceScore": 21.2,
+      "whyRelevant": "This model provides insights into LLM architecture and performance, relevant for understanding mechanistic interpretability and enhancing inference efficiency in production settings.",
+      "seenAt": "2026-12-11T05:01:39+00:00",
+      "status": "radar"
+    },
+    {
+      "id": "r4cf0470229e1e88",
+      "url": "https://huggingface.co/microsoft/moge-3-vitl",
+      "title": "microsoft/moge-3-vitl",
+      "source": "HF org — Microsoft (Phi)",
+      "section": "release",
+      "topics": [
+        "llms"
+      ],
+      "qualityScore": 25.0,
+      "relevanceScore": 21.2,
+      "whyRelevant": "This model provides insights into LLM architecture and performance, relevant for understanding mechanistic interpretability and enhancing inference efficiency in production settings.",
+      "seenAt": "2026-12-11T05:01:41+00:00",
+      "status": "radar"
     }
   ]
 }
