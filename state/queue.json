@@ -650,6 +650,76 @@
       "topics": [
         "llms"
       ]
+    },
+    {
+      "channel": "releases",
+      "queuedAt": "2026-12-14T17:01:30+00:00",
+      "score": 8.0,
+      "itemId": "91010b31ad4c9414",
+      "title": "GPT-6.3 Astra in ChatGPT, Codex, and the API",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "source": "OpenAI — Release notes",
+      "tier": "primary",
+      "entity": "openai/GPT/6.3/version_bump",
+      "eventType": "version_bump",
+      "vendor": "openai",
+      "family": "GPT",
+      "version": "6.3",
+      "openWeights": false,
+      "modality": [
+        "text"
+      ],
+      "classifier": "model",
+      "scoreReasons": [
+        "primary_source +3",
+        "event_version_bump_major +3",
+        "tier1_vendor +1",
+        "corroborated_48h +1"
+      ],
+      "corroborators": [
+        "OpenAI — Release notes: Video understanding for GPT-6.3 Astra"
+      ],
+      "materialFacts": [],
+      "qualityScore": 25.0,
+      "relevanceScore": 23.2,
+      "whyRelevant": "This release provides insights into LLM architecture and performance, relevant for understanding mechanistic interpretability and deploying models effectively.",
+      "candidateId": "r3930e8dede7666d",
+      "topics": [
+        "llms"
+      ]
+    },
+    {
+      "channel": "releases",
+      "queuedAt": "2026-12-14T17:01:33+00:00",
+      "score": 6.0,
+      "itemId": "hf:deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "source": "HF org — DeepSeek",
+      "tier": "primary",
+      "entity": "deepseek/DeepSeek/V4.1/version_bump",
+      "eventType": "version_bump",
+      "vendor": "deepseek",
+      "family": "DeepSeek",
+      "version": "V4.1",
+      "openWeights": false,
+      "modality": [
+        "text"
+      ],
+      "classifier": "model",
+      "scoreReasons": [
+        "primary_source +3",
+        "event_version_bump_major +3"
+      ],
+      "corroborators": [],
+      "materialFacts": [],
+      "qualityScore": 25.0,
+      "relevanceScore": 23.2,
+      "whyRelevant": "DeepSeek-V4.1 offers insights into LLM architecture and performance, relevant for understanding mechanistic interpretability and optimizing inference efficiency in production.",
+      "candidateId": "rfac197cf6b37c63",
+      "topics": [
+        "llms"
+      ]
     }
   ]
 }

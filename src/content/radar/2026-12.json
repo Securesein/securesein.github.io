@@ -792,6 +792,36 @@
       "whyRelevant": "This release provides insights into LLM architecture and performance, relevant for understanding mechanistic interpretability and deploying models effectively.",
       "seenAt": "2026-12-11T23:01:29+00:00",
       "status": "radar"
+    },
+    {
+      "id": "r3930e8dede7666d",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "title": "GPT-6.3 Astra in ChatGPT, Codex, and the API",
+      "source": "OpenAI — Release notes",
+      "section": "release",
+      "topics": [
+        "llms"
+      ],
+      "qualityScore": 25.0,
+      "relevanceScore": 23.2,
+      "whyRelevant": "This release provides insights into LLM architecture and performance, relevant for understanding mechanistic interpretability and deploying models effectively.",
+      "seenAt": "2026-12-14T17:01:30+00:00",
+      "status": "radar"
+    },
+    {
+      "id": "rfac197cf6b37c63",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "source": "HF org — DeepSeek",
+      "section": "release",
+      "topics": [
+        "llms"
+      ],
+      "qualityScore": 25.0,
+      "relevanceScore": 23.2,
+      "whyRelevant": "DeepSeek-V4.1 offers insights into LLM architecture and performance, relevant for understanding mechanistic interpretability and optimizing inference efficiency in production.",
+      "seenAt": "2026-12-14T17:01:33+00:00",
+      "status": "radar"
     }
   ]
 }
