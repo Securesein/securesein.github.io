@@ -837,6 +837,21 @@
       "whyRelevant": "This model provides insights into LLM architecture and deployment, relevant for understanding mechanistic interpretability and enhancing inference efficiency in production settings.",
       "seenAt": "2026-12-15T11:01:21+00:00",
       "status": "radar"
+    },
+    {
+      "id": "rb3a58723aef02f7",
+      "url": "https://huggingface.co/nvidia/Qwen4-35B-NVFP4",
+      "title": "nvidia/Qwen4-35B-NVFP4",
+      "source": "HF org — NVIDIA (Nemotron)",
+      "section": "release",
+      "topics": [
+        "llms"
+      ],
+      "qualityScore": 25.0,
+      "relevanceScore": 24.2,
+      "whyRelevant": "This model's open weights and architecture provide insights into LLM internals, aiding research in mechanistic interpretability and efficient reasoning.",
+      "seenAt": "2026-12-15T17:01:38+00:00",
+      "status": "radar"
     }
   ]
 }

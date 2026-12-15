@@ -653,6 +653,40 @@
       "topics": [
         "llms"
       ]
+    },
+    {
+      "channel": "releases",
+      "queuedAt": "2026-12-15T17:01:38+00:00",
+      "score": 8.0,
+      "itemId": "hf:nvidia/Qwen4-35B-NVFP4",
+      "title": "nvidia/Qwen4-35B-NVFP4",
+      "url": "https://huggingface.co/nvidia/Qwen4-35B-NVFP4",
+      "source": "HF org — NVIDIA (Nemotron)",
+      "tier": "primary",
+      "entity": "nvidia/Qwen/4-35B-NVFP4/new_model",
+      "eventType": "new_model",
+      "vendor": "nvidia",
+      "family": "Qwen",
+      "version": "4-35B-NVFP4",
+      "openWeights": false,
+      "modality": [
+        "text"
+      ],
+      "classifier": "model",
+      "scoreReasons": [
+        "primary_source +3",
+        "event_new_model +4",
+        "tier1_vendor +1"
+      ],
+      "corroborators": [],
+      "materialFacts": [],
+      "qualityScore": 25.0,
+      "relevanceScore": 24.2,
+      "whyRelevant": "This model's open weights and architecture provide insights into LLM internals, aiding research in mechanistic interpretability and efficient reasoning.",
+      "candidateId": "rb3a58723aef02f7",
+      "topics": [
+        "llms"
+      ]
     }
   ]
 }
