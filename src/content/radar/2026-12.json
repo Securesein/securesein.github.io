@@ -822,6 +822,21 @@
       "whyRelevant": "DeepSeek-V4.1 offers insights into LLM architecture and performance, relevant for understanding mechanistic interpretability and optimizing inference efficiency in production.",
       "seenAt": "2026-12-14T17:01:33+00:00",
       "status": "radar"
+    },
+    {
+      "id": "rd4d3ae752ba5282",
+      "url": "https://huggingface.co/tencent/LIVoice-Simul-4B",
+      "title": "tencent/LIVoice-Simul-4B",
+      "source": "HF org — Tencent (Hunyuan)",
+      "section": "release",
+      "topics": [
+        "llms"
+      ],
+      "qualityScore": 25.0,
+      "relevanceScore": 24.2,
+      "whyRelevant": "This model provides insights into LLM architecture and deployment, relevant for understanding mechanistic interpretability and enhancing inference efficiency in production settings.",
+      "seenAt": "2026-12-15T11:01:21+00:00",
+      "status": "radar"
     }
   ]
 }
