@@ -2,40 +2,6 @@
   "items": [
     {
       "channel": "releases",
-      "queuedAt": "2026-12-07T23:01:23+00:00",
-      "score": 8.0,
-      "itemId": "hf:nvidia/Halos-Safety-Reasoner",
-      "title": "nvidia/Halos-Safety-Reasoner",
-      "url": "https://huggingface.co/nvidia/Halos-Safety-Reasoner",
-      "source": "HF org — NVIDIA (Nemotron)",
-      "tier": "primary",
-      "entity": "nvidia/Halos/1.0/new_model",
-      "eventType": "new_model",
-      "vendor": "nvidia",
-      "family": "Halos",
-      "version": "1.0",
-      "openWeights": false,
-      "modality": [
-        "text"
-      ],
-      "classifier": "model",
-      "scoreReasons": [
-        "primary_source +3",
-        "event_new_model +4",
-        "tier1_vendor +1"
-      ],
-      "corroborators": [],
-      "materialFacts": [],
-      "qualityScore": 25.0,
-      "relevanceScore": 18.2,
-      "whyRelevant": "This item addresses AI safety, which is crucial for ensuring secure deployment and inference of LLMs in production environments.",
-      "candidateId": "r6896312738526fa",
-      "topics": [
-        "ai-safety"
-      ]
-    },
-    {
-      "channel": "releases",
       "queuedAt": "2026-12-08T23:01:34+00:00",
       "score": 8.0,
       "itemId": "hf:nvidia/EgoHand-v2-EA",
