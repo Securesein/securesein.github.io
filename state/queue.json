@@ -687,6 +687,40 @@
       "topics": [
         "llms"
       ]
+    },
+    {
+      "channel": "releases",
+      "queuedAt": "2026-12-15T23:01:36+00:00",
+      "score": 8.0,
+      "itemId": "hf:nvidia/Amazon-FMR-Ergo-NVFP4",
+      "title": "nvidia/Amazon-FMR-Ergo-NVFP4",
+      "url": "https://huggingface.co/nvidia/Amazon-FMR-Ergo-NVFP4",
+      "source": "HF org — NVIDIA (Nemotron)",
+      "tier": "primary",
+      "entity": "nvidia/FMR/Ergo-NVFP4/new_model",
+      "eventType": "new_model",
+      "vendor": "nvidia",
+      "family": "FMR",
+      "version": "Ergo-NVFP4",
+      "openWeights": false,
+      "modality": [
+        "text"
+      ],
+      "classifier": "model",
+      "scoreReasons": [
+        "primary_source +3",
+        "event_new_model +4",
+        "tier1_vendor +1"
+      ],
+      "corroborators": [],
+      "materialFacts": [],
+      "qualityScore": 25.0,
+      "relevanceScore": 24.2,
+      "whyRelevant": "This item provides insights into model architectures and deployment strategies relevant for understanding LLM internals and enhancing inference efficiency in production.",
+      "candidateId": "r02fa5838e8907fd",
+      "topics": [
+        "llms"
+      ]
     }
   ]
 }
