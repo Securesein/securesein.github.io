@@ -357,6 +357,13 @@
       "facts": [
         "open_weights"
       ]
+    },
+    "microsoft/moge/2-vitl-normal/new_model": {
+      "slug": "microsoft-releases-moge-2-vitl-normal-model",
+      "coveredAt": "2026-12-16T17:02:13+00:00",
+      "facts": [
+        "open_weights"
+      ]
     }
   }
 }

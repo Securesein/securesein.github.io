@@ -102,43 +102,6 @@
     },
     {
       "channel": "releases",
-      "queuedAt": "2026-12-11T05:01:34+00:00",
-      "score": 10.0,
-      "itemId": "hf:microsoft/moge-2-vitl-normal",
-      "title": "microsoft/moge-2-vitl-normal",
-      "url": "https://huggingface.co/microsoft/moge-2-vitl-normal",
-      "source": "HF org — Microsoft (Phi)",
-      "tier": "primary",
-      "entity": "microsoft/moge/2-vitl-normal/new_model",
-      "eventType": "new_model",
-      "vendor": "microsoft",
-      "family": "moge",
-      "version": "2-vitl-normal",
-      "openWeights": true,
-      "modality": [
-        "text"
-      ],
-      "classifier": "model",
-      "scoreReasons": [
-        "primary_source +3",
-        "event_new_model +4",
-        "open_weights +2",
-        "tier1_vendor +1"
-      ],
-      "corroborators": [],
-      "materialFacts": [
-        "open_weights"
-      ],
-      "qualityScore": 25.0,
-      "relevanceScore": 21.2,
-      "whyRelevant": "This model's open-weight architecture allows for local inference and exploration of LLM mechanisms, relevant for understanding internal workings and enhancing security.",
-      "candidateId": "r205280b3150839b",
-      "topics": [
-        "llms"
-      ]
-    },
-    {
-      "channel": "releases",
       "queuedAt": "2026-12-11T05:01:37+00:00",
       "score": 8.0,
       "itemId": "hf:microsoft/moge-2-vitl",
@@ -544,6 +507,78 @@
       "relevanceScore": 25.2,
       "whyRelevant": "This model's open weights and architecture provide insights into LLM internals, aiding research on mechanistic interpretability and efficient reasoning in production environments.",
       "candidateId": "r237a9ead893e200",
+      "topics": [
+        "llms"
+      ]
+    },
+    {
+      "channel": "releases",
+      "queuedAt": "2026-12-16T17:02:07+00:00",
+      "score": 9.0,
+      "itemId": "hf:allenai/molmoweb2_2B_stage1",
+      "title": "allenai/molmoweb2_2B_stage1",
+      "url": "https://huggingface.co/allenai/molmoweb2_2B_stage1",
+      "source": "HF org — Ai2",
+      "tier": "primary",
+      "entity": "ai2/molmoweb/2B_stage1/new_model",
+      "eventType": "new_model",
+      "vendor": "ai2",
+      "family": "molmoweb",
+      "version": "2B_stage1",
+      "openWeights": true,
+      "modality": [
+        "text"
+      ],
+      "classifier": "model",
+      "scoreReasons": [
+        "primary_source +3",
+        "event_new_model +4",
+        "open_weights +2"
+      ],
+      "corroborators": [],
+      "materialFacts": [
+        "open_weights"
+      ],
+      "qualityScore": 25.0,
+      "relevanceScore": 25.2,
+      "whyRelevant": "This model provides insights into LLM architecture and performance, relevant for understanding mechanistic interpretability and enhancing inference efficiency in production environments.",
+      "candidateId": "rde708d4a07ce063",
+      "topics": [
+        "llms"
+      ]
+    },
+    {
+      "channel": "releases",
+      "queuedAt": "2026-12-16T17:02:10+00:00",
+      "score": 9.0,
+      "itemId": "hf:allenai/molmoweb2_2B",
+      "title": "allenai/molmoweb2_2B",
+      "url": "https://huggingface.co/allenai/molmoweb2_2B",
+      "source": "HF org — Ai2",
+      "tier": "primary",
+      "entity": "ai2/molmoweb/2B/new_model",
+      "eventType": "new_model",
+      "vendor": "ai2",
+      "family": "molmoweb",
+      "version": "2B",
+      "openWeights": true,
+      "modality": [
+        "text"
+      ],
+      "classifier": "model",
+      "scoreReasons": [
+        "primary_source +3",
+        "event_new_model +4",
+        "open_weights +2"
+      ],
+      "corroborators": [],
+      "materialFacts": [
+        "open_weights"
+      ],
+      "qualityScore": 25.0,
+      "relevanceScore": 25.2,
+      "whyRelevant": "This model provides open weights for exploring LLM internals and enhancing mechanistic interpretability, relevant for security and inference efficiency research.",
+      "candidateId": "re20120cae5a0ac5",
       "topics": [
         "llms"
       ]
