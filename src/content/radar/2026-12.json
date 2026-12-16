@@ -804,8 +804,8 @@
         "llms"
       ],
       "qualityScore": 25.0,
-      "relevanceScore": 23.2,
-      "whyRelevant": "This release provides insights into LLM architecture and performance, relevant for understanding mechanistic interpretability and deploying models effectively.",
+      "relevanceScore": 25.2,
+      "whyRelevant": "This update may impact the understanding of LLM behavior and performance, relevant for those studying model deployment and interpretability.",
       "seenAt": "2026-12-14T17:01:30+00:00",
       "status": "radar"
     },
@@ -912,6 +912,21 @@
       "relevanceScore": 25.2,
       "whyRelevant": "This model provides open weights for exploring LLM internals and enhancing mechanistic interpretability, relevant for security and inference efficiency research.",
       "seenAt": "2026-12-16T17:02:10+00:00",
+      "status": "radar"
+    },
+    {
+      "id": "rb4cba2614375337",
+      "url": "https://huggingface.co/allenai/SamudrACE2-CM4",
+      "title": "allenai/SamudrACE2-CM4",
+      "source": "HF org — Ai2",
+      "section": "release",
+      "topics": [
+        "llms"
+      ],
+      "qualityScore": 25.0,
+      "relevanceScore": 25.2,
+      "whyRelevant": "This model release provides insights into LLM architecture and performance, relevant for understanding mechanistic interpretability and deploying models effectively.",
+      "seenAt": "2026-12-16T23:01:29+00:00",
       "status": "radar"
     }
   ]

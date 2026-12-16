@@ -309,7 +309,7 @@
     {
       "channel": "releases",
       "queuedAt": "2026-12-14T17:01:30+00:00",
-      "score": 8.0,
+      "score": 6.0,
       "itemId": "91010b31ad4c9414",
       "title": "GPT-6.3 Astra in ChatGPT, Codex, and the API",
       "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
@@ -579,6 +579,42 @@
       "relevanceScore": 25.2,
       "whyRelevant": "This model provides open weights for exploring LLM internals and enhancing mechanistic interpretability, relevant for security and inference efficiency research.",
       "candidateId": "re20120cae5a0ac5",
+      "topics": [
+        "llms"
+      ]
+    },
+    {
+      "channel": "releases",
+      "queuedAt": "2026-12-16T23:01:29+00:00",
+      "score": 9.0,
+      "itemId": "hf:allenai/SamudrACE2-CM4",
+      "title": "allenai/SamudrACE2-CM4",
+      "url": "https://huggingface.co/allenai/SamudrACE2-CM4",
+      "source": "HF org — Ai2",
+      "tier": "primary",
+      "entity": "ai2/SamudrACE/2-CM4/new_model",
+      "eventType": "new_model",
+      "vendor": "ai2",
+      "family": "SamudrACE",
+      "version": "2-CM4",
+      "openWeights": true,
+      "modality": [
+        "text"
+      ],
+      "classifier": "model",
+      "scoreReasons": [
+        "primary_source +3",
+        "event_new_model +4",
+        "open_weights +2"
+      ],
+      "corroborators": [],
+      "materialFacts": [
+        "open_weights"
+      ],
+      "qualityScore": 25.0,
+      "relevanceScore": 25.2,
+      "whyRelevant": "This model release provides insights into LLM architecture and performance, relevant for understanding mechanistic interpretability and deploying models effectively.",
+      "candidateId": "rb4cba2614375337",
       "topics": [
         "llms"
       ]
