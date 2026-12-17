@@ -607,6 +607,22 @@
       "publishedAt": "2026-12-17T05:01:52+00:00",
       "qualityScore": 25.0,
       "relevanceScore": 25.2
+    },
+    {
+      "slug": "ai2-releases-molmoweb2-2b-for-visual-web-browsing",
+      "section": "release",
+      "channel": "releases",
+      "publishedAt": "2026-12-17T11:01:37+00:00",
+      "qualityScore": 25.0,
+      "relevanceScore": 25.2
+    },
+    {
+      "slug": "samudrace2-cm4-a-new-climate-emulator-from-ai2",
+      "section": "release",
+      "channel": "releases",
+      "publishedAt": "2026-12-17T11:01:41+00:00",
+      "qualityScore": 25.0,
+      "relevanceScore": 25.2
     }
   ]
 }

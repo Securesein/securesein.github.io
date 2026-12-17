@@ -444,18 +444,18 @@
     },
     {
       "channel": "releases",
-      "queuedAt": "2026-12-16T17:02:10+00:00",
-      "score": 9.0,
-      "itemId": "hf:allenai/molmoweb2_2B",
-      "title": "allenai/molmoweb2_2B",
-      "url": "https://huggingface.co/allenai/molmoweb2_2B",
-      "source": "HF org — Ai2",
+      "queuedAt": "2026-12-17T11:01:25+00:00",
+      "score": 10.0,
+      "itemId": "hf:nvidia/DenseReward",
+      "title": "nvidia/DenseReward",
+      "url": "https://huggingface.co/nvidia/DenseReward",
+      "source": "HF org — NVIDIA (Nemotron)",
       "tier": "primary",
-      "entity": "ai2/molmoweb/2B/new_model",
+      "entity": "nvidia/DenseReward/1.0/new_model",
       "eventType": "new_model",
-      "vendor": "ai2",
-      "family": "molmoweb",
-      "version": "2B",
+      "vendor": "nvidia",
+      "family": "DenseReward",
+      "version": "1.0",
       "openWeights": true,
       "modality": [
         "text"
@@ -464,35 +464,71 @@
       "scoreReasons": [
         "primary_source +3",
         "event_new_model +4",
-        "open_weights +2"
+        "open_weights +2",
+        "tier1_vendor +1"
       ],
       "corroborators": [],
       "materialFacts": [
         "open_weights"
       ],
       "qualityScore": 25.0,
-      "relevanceScore": 25.2,
-      "whyRelevant": "This model provides open weights for exploring LLM internals and enhancing mechanistic interpretability, relevant for security and inference efficiency research.",
-      "candidateId": "re20120cae5a0ac5",
+      "relevanceScore": 21.2,
+      "whyRelevant": "DenseReward provides insights into reward mechanisms in LLMs, relevant for understanding internal workings and enhancing reasoning efficiency in model deployment.",
+      "candidateId": "ra9cd242bb184079",
+      "topics": [
+        "llms"
+      ],
+      "attempts": 1
+    },
+    {
+      "channel": "releases",
+      "queuedAt": "2026-12-17T11:01:28+00:00",
+      "score": 8.0,
+      "itemId": "hf:google/gmr-v4",
+      "title": "google/gmr-v4",
+      "url": "https://huggingface.co/google/gmr-v4",
+      "source": "HF org — Google (Gemma)",
+      "tier": "primary",
+      "entity": "google/gmr/v4/new_model",
+      "eventType": "new_model",
+      "vendor": "google",
+      "family": "gmr",
+      "version": "v4",
+      "openWeights": false,
+      "modality": [
+        "text"
+      ],
+      "classifier": "model",
+      "scoreReasons": [
+        "primary_source +3",
+        "event_new_model +4",
+        "tier1_vendor +1"
+      ],
+      "corroborators": [],
+      "materialFacts": [],
+      "qualityScore": 25.0,
+      "relevanceScore": 21.2,
+      "whyRelevant": "This item provides insights into the architecture and performance of LLMs, relevant for understanding mechanistic interpretability and deployment in production.",
+      "candidateId": "rbbaaf71e7df13e7",
       "topics": [
         "llms"
       ]
     },
     {
       "channel": "releases",
-      "queuedAt": "2026-12-16T23:01:29+00:00",
-      "score": 9.0,
-      "itemId": "hf:allenai/SamudrACE2-CM4",
-      "title": "allenai/SamudrACE2-CM4",
-      "url": "https://huggingface.co/allenai/SamudrACE2-CM4",
-      "source": "HF org — Ai2",
+      "queuedAt": "2026-12-17T11:01:30+00:00",
+      "score": 8.0,
+      "itemId": "hf:google/glr-v4",
+      "title": "google/glr-v4",
+      "url": "https://huggingface.co/google/glr-v4",
+      "source": "HF org — Google (Gemma)",
       "tier": "primary",
-      "entity": "ai2/SamudrACE/2-CM4/new_model",
+      "entity": "google/glr/v4/new_model",
       "eventType": "new_model",
-      "vendor": "ai2",
-      "family": "SamudrACE",
-      "version": "2-CM4",
-      "openWeights": true,
+      "vendor": "google",
+      "family": "glr",
+      "version": "v4",
+      "openWeights": false,
       "modality": [
         "text"
       ],
@@ -500,16 +536,48 @@
       "scoreReasons": [
         "primary_source +3",
         "event_new_model +4",
-        "open_weights +2"
+        "tier1_vendor +1"
       ],
       "corroborators": [],
-      "materialFacts": [
-        "open_weights"
-      ],
+      "materialFacts": [],
       "qualityScore": 25.0,
-      "relevanceScore": 25.2,
-      "whyRelevant": "This model release provides insights into LLM architecture and performance, relevant for understanding mechanistic interpretability and deploying models effectively.",
-      "candidateId": "rb4cba2614375337",
+      "relevanceScore": 21.2,
+      "whyRelevant": "This release provides insights into LLM architecture and performance, relevant for understanding mechanistic interpretability and enhancing inference efficiency in production environments.",
+      "candidateId": "rf098c77e5546665",
+      "topics": [
+        "llms"
+      ]
+    },
+    {
+      "channel": "releases",
+      "queuedAt": "2026-12-17T11:01:32+00:00",
+      "score": 8.0,
+      "itemId": "hf:google/gnm-expression-mapper-v4",
+      "title": "google/gnm-expression-mapper-v4",
+      "url": "https://huggingface.co/google/gnm-expression-mapper-v4",
+      "source": "HF org — Google (Gemma)",
+      "tier": "primary",
+      "entity": "google/gnm-expression-mapper/v4/new_model",
+      "eventType": "new_model",
+      "vendor": "google",
+      "family": "gnm-expression-mapper",
+      "version": "v4",
+      "openWeights": false,
+      "modality": [
+        "text"
+      ],
+      "classifier": "model",
+      "scoreReasons": [
+        "primary_source +3",
+        "event_new_model +4",
+        "tier1_vendor +1"
+      ],
+      "corroborators": [],
+      "materialFacts": [],
+      "qualityScore": 25.0,
+      "relevanceScore": 21.2,
+      "whyRelevant": "This item provides insights into LLM expression mapping, which can enhance understanding of internal mechanisms and improve reasoning efficiency in model deployment.",
+      "candidateId": "r4eb52722b71ef47",
       "topics": [
         "llms"
       ]

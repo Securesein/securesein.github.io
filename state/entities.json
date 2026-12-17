@@ -378,6 +378,20 @@
       "facts": [
         "open_weights"
       ]
+    },
+    "ai2/molmoweb/2B/new_model": {
+      "slug": "ai2-releases-molmoweb2-2b-for-visual-web-browsing",
+      "coveredAt": "2026-12-17T11:01:37+00:00",
+      "facts": [
+        "open_weights"
+      ]
+    },
+    "ai2/SamudrACE/2-CM4/new_model": {
+      "slug": "samudrace2-cm4-a-new-climate-emulator-from-ai2",
+      "coveredAt": "2026-12-17T11:01:41+00:00",
+      "facts": [
+        "open_weights"
+      ]
     }
   }
 }
