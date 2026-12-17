@@ -591,6 +591,22 @@
       "publishedAt": "2026-12-16T17:02:13+00:00",
       "qualityScore": 25.0,
       "relevanceScore": 21.2
+    },
+    {
+      "slug": "cohere-s-north-mini-code-1-0-dspark-model-released",
+      "section": "release",
+      "channel": "releases",
+      "publishedAt": "2026-12-17T05:01:48+00:00",
+      "qualityScore": 25.0,
+      "relevanceScore": 21.2
+    },
+    {
+      "slug": "ai2-releases-molmoweb2-2b-stage-1-sft-checkpoint",
+      "section": "release",
+      "channel": "releases",
+      "publishedAt": "2026-12-17T05:01:52+00:00",
+      "qualityScore": 25.0,
+      "relevanceScore": 25.2
     }
   ]
 }

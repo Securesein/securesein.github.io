@@ -792,7 +792,8 @@
       "relevanceScore": 21.2,
       "whyRelevant": "This release provides insights into LLM architecture and performance, relevant for understanding mechanistic interpretability and deploying models effectively.",
       "seenAt": "2026-12-11T23:01:29+00:00",
-      "status": "radar"
+      "status": "promoted",
+      "promotedTo": "cohere-s-north-mini-code-1-0-dspark-model-released"
     },
     {
       "id": "r3930e8dede7666d",
@@ -897,7 +898,8 @@
       "relevanceScore": 25.2,
       "whyRelevant": "This model provides insights into LLM architecture and performance, relevant for understanding mechanistic interpretability and enhancing inference efficiency in production environments.",
       "seenAt": "2026-12-16T17:02:07+00:00",
-      "status": "radar"
+      "status": "promoted",
+      "promotedTo": "ai2-releases-molmoweb2-2b-stage-1-sft-checkpoint"
     },
     {
       "id": "re20120cae5a0ac5",
