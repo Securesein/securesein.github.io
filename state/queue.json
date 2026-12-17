@@ -656,6 +656,43 @@
       "topics": [
         "llms"
       ]
+    },
+    {
+      "channel": "releases",
+      "queuedAt": "2026-12-17T23:01:32+00:00",
+      "score": 10.0,
+      "itemId": "c39209bd22b23fec",
+      "title": "Mistral 5. Nano and Flash",
+      "url": "https://mistral.ai/news/mistral-5/",
+      "source": "Mistral — News",
+      "tier": "primary",
+      "entity": "mistral/Mistral 5/Nano and Flash/new_model",
+      "eventType": "new_model",
+      "vendor": "mistral",
+      "family": "Mistral 5",
+      "version": "Nano and Flash",
+      "openWeights": true,
+      "modality": [
+        "text"
+      ],
+      "classifier": "model",
+      "scoreReasons": [
+        "primary_source +3",
+        "event_new_model +4",
+        "open_weights +2",
+        "tier1_vendor +1"
+      ],
+      "corroborators": [],
+      "materialFacts": [
+        "open_weights"
+      ],
+      "qualityScore": 0.0,
+      "relevanceScore": 21.2,
+      "whyRelevant": "Mistral 5's architecture and deployment insights can enhance understanding of LLM internals and improve efficiency in reasoning and inference for production models.",
+      "candidateId": "rd2c5683a0005f25",
+      "topics": [
+        "llms"
+      ]
     }
   ]
 }
