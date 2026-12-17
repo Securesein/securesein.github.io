@@ -2,39 +2,6 @@
   "items": [
     {
       "channel": "releases",
-      "queuedAt": "2026-12-10T11:01:15+00:00",
-      "score": 7.0,
-      "itemId": "hf:tencent/WeMM-Embedding-Omni-35B-A3B",
-      "title": "tencent/WeMM-Embedding-Omni-35B-A3B",
-      "url": "https://huggingface.co/tencent/WeMM-Embedding-Omni-35B-A3B",
-      "source": "HF org — Tencent (Hunyuan)",
-      "tier": "primary",
-      "entity": "tencent/WeMM-Embedding/Omni-35B-A3B/new_model",
-      "eventType": "new_model",
-      "vendor": "tencent",
-      "family": "WeMM-Embedding",
-      "version": "Omni-35B-A3B",
-      "openWeights": false,
-      "modality": [
-        "text"
-      ],
-      "classifier": "model",
-      "scoreReasons": [
-        "primary_source +3",
-        "event_new_model +4"
-      ],
-      "corroborators": [],
-      "materialFacts": [],
-      "qualityScore": 25.0,
-      "relevanceScore": 21.2,
-      "whyRelevant": "This model provides insights into embedding techniques and architecture that can enhance understanding of LLM internals and improve inference efficiency.",
-      "candidateId": "r03daebddb3627fd",
-      "topics": [
-        "llms"
-      ]
-    },
-    {
-      "channel": "releases",
       "queuedAt": "2026-12-11T05:01:30+00:00",
       "score": 8.0,
       "itemId": "hf:microsoft/moge-2-vitb-normal",
@@ -578,6 +545,114 @@
       "relevanceScore": 21.2,
       "whyRelevant": "This item provides insights into LLM expression mapping, which can enhance understanding of internal mechanisms and improve reasoning efficiency in model deployment.",
       "candidateId": "r4eb52722b71ef47",
+      "topics": [
+        "llms"
+      ]
+    },
+    {
+      "channel": "releases",
+      "queuedAt": "2026-12-17T17:01:33+00:00",
+      "score": 10.0,
+      "itemId": "hf:mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "source": "HF org — Mistral",
+      "tier": "primary",
+      "entity": "mistral/NemoChonk/Nano-95B-A7B-Preview/new_model",
+      "eventType": "new_model",
+      "vendor": "mistral",
+      "family": "NemoChonk",
+      "version": "Nano-95B-A7B-Preview",
+      "openWeights": true,
+      "modality": [
+        "text"
+      ],
+      "classifier": "model",
+      "scoreReasons": [
+        "primary_source +3",
+        "event_new_model +4",
+        "open_weights +2",
+        "tier1_vendor +1"
+      ],
+      "corroborators": [],
+      "materialFacts": [
+        "open_weights"
+      ],
+      "qualityScore": 25.0,
+      "relevanceScore": 21.2,
+      "whyRelevant": "This release provides insights into LLM architecture and performance, relevant for understanding mechanistic interpretability and deploying models effectively.",
+      "candidateId": "r77660f68045e7fe",
+      "topics": [
+        "llms"
+      ]
+    },
+    {
+      "channel": "releases",
+      "queuedAt": "2026-12-17T17:01:36+00:00",
+      "score": 10.0,
+      "itemId": "hf:mistralai/NemoChonk-Flash-422B-A24B-Preview",
+      "title": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+      "source": "HF org — Mistral",
+      "tier": "primary",
+      "entity": "mistral/NemoChonk/Flash-422B-A24B-Preview/new_model",
+      "eventType": "new_model",
+      "vendor": "mistral",
+      "family": "NemoChonk",
+      "version": "Flash-422B-A24B-Preview",
+      "openWeights": true,
+      "modality": [
+        "text"
+      ],
+      "classifier": "model",
+      "scoreReasons": [
+        "primary_source +3",
+        "event_new_model +4",
+        "open_weights +2",
+        "tier1_vendor +1"
+      ],
+      "corroborators": [],
+      "materialFacts": [
+        "open_weights"
+      ],
+      "qualityScore": 25.0,
+      "relevanceScore": 21.2,
+      "whyRelevant": "This release provides insights into LLM architecture and performance, relevant for understanding mechanistic interpretability and deploying models effectively in production.",
+      "candidateId": "r7d29c0fd077e1fb",
+      "topics": [
+        "llms"
+      ]
+    },
+    {
+      "channel": "releases",
+      "queuedAt": "2026-12-17T17:01:39+00:00",
+      "score": 8.0,
+      "itemId": "hf:google/gnm-v4",
+      "title": "google/gnm-v4",
+      "url": "https://huggingface.co/google/gnm-v4",
+      "source": "HF org — Google (Gemma)",
+      "tier": "primary",
+      "entity": "google/gnm/v4/new_model",
+      "eventType": "new_model",
+      "vendor": "google",
+      "family": "gnm",
+      "version": "v4",
+      "openWeights": false,
+      "modality": [
+        "text"
+      ],
+      "classifier": "model",
+      "scoreReasons": [
+        "primary_source +3",
+        "event_new_model +4",
+        "tier1_vendor +1"
+      ],
+      "corroborators": [],
+      "materialFacts": [],
+      "qualityScore": 25.0,
+      "relevanceScore": 21.2,
+      "whyRelevant": "This release provides insights into LLM architecture and performance, relevant for understanding mechanistic interpretability and enhancing inference efficiency in production settings.",
+      "candidateId": "rd48483a7d8d6275",
       "topics": [
         "llms"
       ]

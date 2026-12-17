@@ -992,6 +992,51 @@
       "whyRelevant": "This item provides insights into LLM expression mapping, which can enhance understanding of internal mechanisms and improve reasoning efficiency in model deployment.",
       "seenAt": "2026-12-17T11:01:32+00:00",
       "status": "radar"
+    },
+    {
+      "id": "r77660f68045e7fe",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "source": "HF org — Mistral",
+      "section": "release",
+      "topics": [
+        "llms"
+      ],
+      "qualityScore": 25.0,
+      "relevanceScore": 21.2,
+      "whyRelevant": "This release provides insights into LLM architecture and performance, relevant for understanding mechanistic interpretability and deploying models effectively.",
+      "seenAt": "2026-12-17T17:01:33+00:00",
+      "status": "radar"
+    },
+    {
+      "id": "r7d29c0fd077e1fb",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+      "title": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
+      "source": "HF org — Mistral",
+      "section": "release",
+      "topics": [
+        "llms"
+      ],
+      "qualityScore": 25.0,
+      "relevanceScore": 21.2,
+      "whyRelevant": "This release provides insights into LLM architecture and performance, relevant for understanding mechanistic interpretability and deploying models effectively in production.",
+      "seenAt": "2026-12-17T17:01:36+00:00",
+      "status": "radar"
+    },
+    {
+      "id": "rd48483a7d8d6275",
+      "url": "https://huggingface.co/google/gnm-v4",
+      "title": "google/gnm-v4",
+      "source": "HF org — Google (Gemma)",
+      "section": "release",
+      "topics": [
+        "llms"
+      ],
+      "qualityScore": 25.0,
+      "relevanceScore": 21.2,
+      "whyRelevant": "This release provides insights into LLM architecture and performance, relevant for understanding mechanistic interpretability and enhancing inference efficiency in production settings.",
+      "seenAt": "2026-12-17T17:01:39+00:00",
+      "status": "radar"
     }
   ]
 }
