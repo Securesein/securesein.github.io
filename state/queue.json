@@ -2,108 +2,6 @@
   "items": [
     {
       "channel": "releases",
-      "queuedAt": "2026-12-11T05:01:37+00:00",
-      "score": 8.0,
-      "itemId": "hf:microsoft/moge-2-vitl",
-      "title": "microsoft/moge-2-vitl",
-      "url": "https://huggingface.co/microsoft/moge-2-vitl",
-      "source": "HF org — Microsoft (Phi)",
-      "tier": "primary",
-      "entity": "microsoft/moge/2-vitl/new_model",
-      "eventType": "new_model",
-      "vendor": "microsoft",
-      "family": "moge",
-      "version": "2-vitl",
-      "openWeights": false,
-      "modality": [
-        "text"
-      ],
-      "classifier": "model",
-      "scoreReasons": [
-        "primary_source +3",
-        "event_new_model +4",
-        "tier1_vendor +1"
-      ],
-      "corroborators": [],
-      "materialFacts": [],
-      "qualityScore": 25.0,
-      "relevanceScore": 21.2,
-      "whyRelevant": "This model provides insights into LLM architecture and deployment, relevant for understanding mechanistic interpretability and enhancing inference efficiency in production settings.",
-      "candidateId": "r87e162773f8b48a",
-      "topics": [
-        "llms"
-      ]
-    },
-    {
-      "channel": "releases",
-      "queuedAt": "2026-12-11T05:01:39+00:00",
-      "score": 8.0,
-      "itemId": "hf:microsoft/moge-3-vitg",
-      "title": "microsoft/moge-3-vitg",
-      "url": "https://huggingface.co/microsoft/moge-3-vitg",
-      "source": "HF org — Microsoft (Phi)",
-      "tier": "primary",
-      "entity": "microsoft/moge/3-vitg/new_model",
-      "eventType": "new_model",
-      "vendor": "microsoft",
-      "family": "moge",
-      "version": "3-vitg",
-      "openWeights": false,
-      "modality": [
-        "text"
-      ],
-      "classifier": "model",
-      "scoreReasons": [
-        "primary_source +3",
-        "event_new_model +4",
-        "tier1_vendor +1"
-      ],
-      "corroborators": [],
-      "materialFacts": [],
-      "qualityScore": 25.0,
-      "relevanceScore": 21.2,
-      "whyRelevant": "This model provides insights into LLM architecture and performance, relevant for understanding mechanistic interpretability and enhancing inference efficiency in production settings.",
-      "candidateId": "r2ee3849061e3d7e",
-      "topics": [
-        "llms"
-      ]
-    },
-    {
-      "channel": "releases",
-      "queuedAt": "2026-12-11T05:01:41+00:00",
-      "score": 8.0,
-      "itemId": "hf:microsoft/moge-3-vitl",
-      "title": "microsoft/moge-3-vitl",
-      "url": "https://huggingface.co/microsoft/moge-3-vitl",
-      "source": "HF org — Microsoft (Phi)",
-      "tier": "primary",
-      "entity": "microsoft/moge/3-vitl/new_model",
-      "eventType": "new_model",
-      "vendor": "microsoft",
-      "family": "moge",
-      "version": "3-vitl",
-      "openWeights": false,
-      "modality": [
-        "text"
-      ],
-      "classifier": "model",
-      "scoreReasons": [
-        "primary_source +3",
-        "event_new_model +4",
-        "tier1_vendor +1"
-      ],
-      "corroborators": [],
-      "materialFacts": [],
-      "qualityScore": 25.0,
-      "relevanceScore": 21.2,
-      "whyRelevant": "This model provides insights into LLM architecture and performance, relevant for understanding mechanistic interpretability and enhancing inference efficiency in production settings.",
-      "candidateId": "r4cf0470229e1e88",
-      "topics": [
-        "llms"
-      ]
-    },
-    {
-      "channel": "releases",
       "queuedAt": "2026-12-11T23:01:25+00:00",
       "score": 8.0,
       "itemId": "https://openai.com/index/introducing-gpt-6-3-astra",
@@ -656,6 +554,39 @@
       "relevanceScore": 21.2,
       "whyRelevant": "Mistral 5's architecture and deployment insights can enhance understanding of LLM internals and improve efficiency in reasoning and inference for production models.",
       "candidateId": "rd2c5683a0005f25",
+      "topics": [
+        "llms"
+      ]
+    },
+    {
+      "channel": "releases",
+      "queuedAt": "2026-12-18T11:01:22+00:00",
+      "score": 7.0,
+      "itemId": "hf:tencent/Qwen4-35B-A3B-DSpine2-b8",
+      "title": "tencent/Qwen4-35B-A3B-DSpine2-b8",
+      "url": "https://huggingface.co/tencent/Qwen4-35B-A3B-DSpine2-b8",
+      "source": "HF org — Tencent (Hunyuan)",
+      "tier": "primary",
+      "entity": "tencent/Qwen/4-35B-A3B-DSpine2-b8/new_model",
+      "eventType": "new_model",
+      "vendor": "tencent",
+      "family": "Qwen",
+      "version": "4-35B-A3B-DSpine2-b8",
+      "openWeights": false,
+      "modality": [
+        "text"
+      ],
+      "classifier": "model",
+      "scoreReasons": [
+        "primary_source +3",
+        "event_new_model +4"
+      ],
+      "corroborators": [],
+      "materialFacts": [],
+      "qualityScore": 0.0,
+      "relevanceScore": 21.2,
+      "whyRelevant": "This model's architecture and open weights provide insights into LLM mechanisms, aiding research in interpretability, security, and efficient inference.",
+      "candidateId": "r169abad4ad09b05",
       "topics": [
         "llms"
       ]
