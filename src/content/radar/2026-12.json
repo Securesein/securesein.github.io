@@ -1067,6 +1067,22 @@
       "whyRelevant": "This model's architecture and open weights provide insights into LLM mechanisms, aiding research in interpretability, security, and efficient inference.",
       "seenAt": "2026-12-18T11:01:22+00:00",
       "status": "radar"
+    },
+    {
+      "id": "r59a3bc9939b05d6",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "source": "OpenAI — News",
+      "section": "release",
+      "topics": [
+        "llms",
+        "multimodal"
+      ],
+      "qualityScore": 35.0,
+      "relevanceScore": 37.1,
+      "whyRelevant": "This release highlights advancements in LLMs and multimodal capabilities, relevant for understanding internal mechanisms and improving inference efficiency in production environments.",
+      "seenAt": "2026-12-18T17:01:24+00:00",
+      "status": "radar"
     }
   ]
 }
