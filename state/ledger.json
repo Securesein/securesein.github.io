@@ -623,6 +623,14 @@
       "publishedAt": "2026-12-17T11:01:41+00:00",
       "qualityScore": 25.0,
       "relevanceScore": 25.2
+    },
+    {
+      "slug": "mistral-releases-nemochonk-nano-95b-a7b-preview",
+      "section": "release",
+      "channel": "releases",
+      "publishedAt": "2026-12-18T23:01:45+00:00",
+      "qualityScore": 25.0,
+      "relevanceScore": 21.2
     }
   ]
 }

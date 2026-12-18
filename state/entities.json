@@ -392,6 +392,13 @@
       "facts": [
         "open_weights"
       ]
+    },
+    "mistral/NemoChonk/Nano-95B-A7B-Preview/new_model": {
+      "slug": "mistral-releases-nemochonk-nano-95b-a7b-preview",
+      "coveredAt": "2026-12-18T23:01:45+00:00",
+      "facts": [
+        "open_weights"
+      ]
     }
   }
 }

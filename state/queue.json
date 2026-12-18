@@ -309,7 +309,7 @@
       "topics": [
         "llms"
       ],
-      "attempts": 1
+      "attempts": 2
     },
     {
       "channel": "releases",
@@ -409,43 +409,6 @@
       "relevanceScore": 21.2,
       "whyRelevant": "This item provides insights into LLM expression mapping, which can enhance understanding of internal mechanisms and improve reasoning efficiency in model deployment.",
       "candidateId": "r4eb52722b71ef47",
-      "topics": [
-        "llms"
-      ]
-    },
-    {
-      "channel": "releases",
-      "queuedAt": "2026-12-17T17:01:33+00:00",
-      "score": 10.0,
-      "itemId": "hf:mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "source": "HF org — Mistral",
-      "tier": "primary",
-      "entity": "mistral/NemoChonk/Nano-95B-A7B-Preview/new_model",
-      "eventType": "new_model",
-      "vendor": "mistral",
-      "family": "NemoChonk",
-      "version": "Nano-95B-A7B-Preview",
-      "openWeights": true,
-      "modality": [
-        "text"
-      ],
-      "classifier": "model",
-      "scoreReasons": [
-        "primary_source +3",
-        "event_new_model +4",
-        "open_weights +2",
-        "tier1_vendor +1"
-      ],
-      "corroborators": [],
-      "materialFacts": [
-        "open_weights"
-      ],
-      "qualityScore": 25.0,
-      "relevanceScore": 21.2,
-      "whyRelevant": "This release provides insights into LLM architecture and performance, relevant for understanding mechanistic interpretability and deploying models effectively.",
-      "candidateId": "r77660f68045e7fe",
       "topics": [
         "llms"
       ]
@@ -624,6 +587,42 @@
       "topics": [
         "llms",
         "multimodal"
+      ]
+    },
+    {
+      "channel": "releases",
+      "queuedAt": "2026-12-18T23:01:36+00:00",
+      "score": 6.0,
+      "itemId": "https://developers.googleblog.com/thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversational-analytics-with-tunix-on-tpus/",
+      "title": "Thinking Less, Answering Faster: RL Fine-Tuning Gemma 4 for BigQuery Conversational Analytics with Tunix on TPUs",
+      "url": "https://developers.googleblog.com/thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversational-analytics-with-tunix-on-tpus/",
+      "source": "Google Developers Blog",
+      "tier": "primary",
+      "entity": "google/Gemma/4/capability_update",
+      "eventType": "capability_update",
+      "vendor": "google",
+      "family": "Gemma",
+      "version": "4",
+      "openWeights": false,
+      "modality": [
+        "text"
+      ],
+      "classifier": "model",
+      "scoreReasons": [
+        "primary_source +3",
+        "event_capability_update +2",
+        "tier1_vendor +1"
+      ],
+      "corroborators": [],
+      "materialFacts": [],
+      "qualityScore": 100.0,
+      "relevanceScore": 70.0,
+      "whyRelevant": "This item discusses reinforcement learning techniques that could enhance reasoning efficiency and inference speed in LLMs, relevant for deploying models in production.",
+      "candidateId": "r398ce5a274aa186",
+      "topics": [
+        "reinforcement-learning",
+        "reasoning",
+        "deep-learning"
       ]
     }
   ]

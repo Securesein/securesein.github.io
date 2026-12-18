@@ -1006,7 +1006,8 @@
       "relevanceScore": 21.2,
       "whyRelevant": "This release provides insights into LLM architecture and performance, relevant for understanding mechanistic interpretability and deploying models effectively.",
       "seenAt": "2026-12-17T17:01:33+00:00",
-      "status": "radar"
+      "status": "promoted",
+      "promotedTo": "mistral-releases-nemochonk-nano-95b-a7b-preview"
     },
     {
       "id": "r7d29c0fd077e1fb",
@@ -1082,6 +1083,23 @@
       "relevanceScore": 37.1,
       "whyRelevant": "This release highlights advancements in LLMs and multimodal capabilities, relevant for understanding internal mechanisms and improving inference efficiency in production environments.",
       "seenAt": "2026-12-18T17:01:24+00:00",
+      "status": "radar"
+    },
+    {
+      "id": "r398ce5a274aa186",
+      "url": "https://developers.googleblog.com/thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversational-analytics-with-tunix-on-tpus/",
+      "title": "Thinking Less, Answering Faster: RL Fine-Tuning Gemma 4 for BigQuery Conversational Analytics with Tunix on TPUs",
+      "source": "Google Developers Blog",
+      "section": "release",
+      "topics": [
+        "reinforcement-learning",
+        "reasoning",
+        "deep-learning"
+      ],
+      "qualityScore": 100.0,
+      "relevanceScore": 70.0,
+      "whyRelevant": "This item discusses reinforcement learning techniques that could enhance reasoning efficiency and inference speed in LLMs, relevant for deploying models in production.",
+      "seenAt": "2026-12-18T23:01:36+00:00",
       "status": "radar"
     }
   ]
