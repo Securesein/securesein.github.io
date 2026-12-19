@@ -2,74 +2,6 @@
   "items": [
     {
       "channel": "releases",
-      "queuedAt": "2026-12-11T23:01:25+00:00",
-      "score": 8.0,
-      "itemId": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "title": "Introducing GPT‑6.3 Astra",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "source": "OpenAI — News",
-      "tier": "primary",
-      "entity": "openai/GPT/6.3 Astra/new_model",
-      "eventType": "new_model",
-      "vendor": "openai",
-      "family": "GPT",
-      "version": "6.3 Astra",
-      "openWeights": false,
-      "modality": [
-        "text"
-      ],
-      "classifier": "model",
-      "scoreReasons": [
-        "primary_source +3",
-        "event_new_model +4",
-        "tier1_vendor +1"
-      ],
-      "corroborators": [],
-      "materialFacts": [],
-      "qualityScore": 25.0,
-      "relevanceScore": 21.2,
-      "whyRelevant": "GPT-6.3 Astra's advancements in LLM architecture may provide insights into mechanistic interpretability and enhance reasoning efficiency for deploying models in production.",
-      "candidateId": "rc530ccf1893932c",
-      "topics": [
-        "llms"
-      ]
-    },
-    {
-      "channel": "releases",
-      "queuedAt": "2026-12-11T23:01:27+00:00",
-      "score": 8.0,
-      "itemId": "hf:nvidia/NV-KERMT-70M-v2-1",
-      "title": "nvidia/NV-KERMT-70M-v2-1",
-      "url": "https://huggingface.co/nvidia/NV-KERMT-70M-v2-1",
-      "source": "HF org — NVIDIA (Nemotron)",
-      "tier": "primary",
-      "entity": "nvidia/NV-KERMT/v2-1/new_model",
-      "eventType": "new_model",
-      "vendor": "nvidia",
-      "family": "NV-KERMT",
-      "version": "v2-1",
-      "openWeights": false,
-      "modality": [
-        "text"
-      ],
-      "classifier": "model",
-      "scoreReasons": [
-        "primary_source +3",
-        "event_new_model +4",
-        "tier1_vendor +1"
-      ],
-      "corroborators": [],
-      "materialFacts": [],
-      "qualityScore": 25.0,
-      "relevanceScore": 21.2,
-      "whyRelevant": "This model provides insights into LLM architecture and performance, relevant for understanding mechanistic interpretability and optimizing inference efficiency in production settings.",
-      "candidateId": "r876d17ff25c9632",
-      "topics": [
-        "llms"
-      ]
-    },
-    {
-      "channel": "releases",
       "queuedAt": "2026-12-14T17:01:30+00:00",
       "score": 6.0,
       "itemId": "91010b31ad4c9414",
@@ -623,6 +555,110 @@
         "reinforcement-learning",
         "reasoning",
         "deep-learning"
+      ]
+    },
+    {
+      "channel": "releases",
+      "queuedAt": "2026-12-19T05:01:22+00:00",
+      "score": 7.0,
+      "itemId": "https://openai.com/business/customer-stories/qodo",
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "source": "OpenAI — News",
+      "tier": "primary",
+      "entity": "openai/GPT/5.6/version_bump",
+      "eventType": "version_bump",
+      "vendor": "openai",
+      "family": "GPT",
+      "version": "5.6",
+      "openWeights": false,
+      "modality": [
+        "text"
+      ],
+      "classifier": "model",
+      "scoreReasons": [
+        "primary_source +3",
+        "event_version_bump_major +3",
+        "tier1_vendor +1"
+      ],
+      "corroborators": [],
+      "materialFacts": [],
+      "qualityScore": 25.0,
+      "relevanceScore": 21.2,
+      "whyRelevant": "This item highlights efficiency improvements in LLMs, relevant for understanding internal mechanisms and optimizing model deployment in production environments.",
+      "candidateId": "rcafa28babd98a68",
+      "topics": [
+        "llms"
+      ]
+    },
+    {
+      "channel": "releases",
+      "queuedAt": "2026-12-19T05:01:26+00:00",
+      "score": 8.0,
+      "itemId": "hf:nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "source": "HF org — NVIDIA (Nemotron)",
+      "tier": "primary",
+      "entity": "nvidia/Nemotron-Labs-Cascade/3-30B-A3B/new_model",
+      "eventType": "new_model",
+      "vendor": "nvidia",
+      "family": "Nemotron-Labs-Cascade",
+      "version": "3-30B-A3B",
+      "openWeights": false,
+      "modality": [
+        "text"
+      ],
+      "classifier": "model",
+      "scoreReasons": [
+        "primary_source +3",
+        "event_new_model +4",
+        "tier1_vendor +1"
+      ],
+      "corroborators": [],
+      "materialFacts": [],
+      "qualityScore": 25.0,
+      "relevanceScore": 21.2,
+      "whyRelevant": "This model's architecture and open weights provide insights into LLM mechanisms, aiding research in interpretability, security, and efficient inference.",
+      "candidateId": "re0615c63fafda4e",
+      "topics": [
+        "llms"
+      ]
+    },
+    {
+      "channel": "releases",
+      "queuedAt": "2026-12-19T05:01:29+00:00",
+      "score": 9.0,
+      "itemId": "hf:allenai/Olmo-Research-Preview-72B-A4B-Base",
+      "title": "allenai/Olmo-Research-Preview-72B-A4B-Base",
+      "url": "https://huggingface.co/allenai/Olmo-Research-Preview-72B-A4B-Base",
+      "source": "HF org — Ai2",
+      "tier": "primary",
+      "entity": "ai2/Olmo/Research-Preview-72B-A4B-Base/new_model",
+      "eventType": "new_model",
+      "vendor": "ai2",
+      "family": "Olmo",
+      "version": "Research-Preview-72B-A4B-Base",
+      "openWeights": true,
+      "modality": [
+        "text"
+      ],
+      "classifier": "model",
+      "scoreReasons": [
+        "primary_source +3",
+        "event_new_model +4",
+        "open_weights +2"
+      ],
+      "corroborators": [],
+      "materialFacts": [
+        "open_weights"
+      ],
+      "qualityScore": 25.0,
+      "relevanceScore": 21.2,
+      "whyRelevant": "This model provides insights into LLM architecture and performance, relevant for understanding mechanistic interpretability and deploying models effectively in production.",
+      "candidateId": "r1b8636ce1c95f81",
+      "topics": [
+        "llms"
       ]
     }
   ]

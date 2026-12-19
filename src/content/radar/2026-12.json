@@ -1101,6 +1101,51 @@
       "whyRelevant": "This item discusses reinforcement learning techniques that could enhance reasoning efficiency and inference speed in LLMs, relevant for deploying models in production.",
       "seenAt": "2026-12-18T23:01:36+00:00",
       "status": "radar"
+    },
+    {
+      "id": "rcafa28babd98a68",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "source": "OpenAI — News",
+      "section": "release",
+      "topics": [
+        "llms"
+      ],
+      "qualityScore": 25.0,
+      "relevanceScore": 21.2,
+      "whyRelevant": "This item highlights efficiency improvements in LLMs, relevant for understanding internal mechanisms and optimizing model deployment in production environments.",
+      "seenAt": "2026-12-19T05:01:22+00:00",
+      "status": "radar"
+    },
+    {
+      "id": "re0615c63fafda4e",
+      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "source": "HF org — NVIDIA (Nemotron)",
+      "section": "release",
+      "topics": [
+        "llms"
+      ],
+      "qualityScore": 25.0,
+      "relevanceScore": 21.2,
+      "whyRelevant": "This model's architecture and open weights provide insights into LLM mechanisms, aiding research in interpretability, security, and efficient inference.",
+      "seenAt": "2026-12-19T05:01:26+00:00",
+      "status": "radar"
+    },
+    {
+      "id": "r1b8636ce1c95f81",
+      "url": "https://huggingface.co/allenai/Olmo-Research-Preview-72B-A4B-Base",
+      "title": "allenai/Olmo-Research-Preview-72B-A4B-Base",
+      "source": "HF org — Ai2",
+      "section": "release",
+      "topics": [
+        "llms"
+      ],
+      "qualityScore": 25.0,
+      "relevanceScore": 21.2,
+      "whyRelevant": "This model provides insights into LLM architecture and performance, relevant for understanding mechanistic interpretability and deploying models effectively in production.",
+      "seenAt": "2026-12-19T05:01:29+00:00",
+      "status": "radar"
     }
   ]
 }
