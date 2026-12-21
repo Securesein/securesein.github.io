@@ -1146,6 +1146,54 @@
       "whyRelevant": "This model provides insights into LLM architecture and performance, relevant for understanding mechanistic interpretability and deploying models effectively in production.",
       "seenAt": "2026-12-19T05:01:29+00:00",
       "status": "radar"
+    },
+    {
+      "id": "r7bcfd617ed679f3",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "source": "OpenAI — News",
+      "section": "release",
+      "topics": [
+        "llms"
+      ],
+      "qualityScore": 45.0,
+      "relevanceScore": 21.2,
+      "whyRelevant": "This release discusses advancements in LLM security and deployment, relevant for understanding internal mechanisms and enhancing inference efficiency in production environments.",
+      "seenAt": "2026-12-21T23:01:48+00:00",
+      "status": "radar"
+    },
+    {
+      "id": "r32182145a01503f",
+      "url": "https://docs.claude.com/en/release-notes/overview#december-21-2026",
+      "title": "We’ve launched Claude Opus 5.6 ( claude-opus-5-6 ), built for long-running agentic coding and knowledge work. It costs $4 USD per MTok of input and $20 USD per MTok of output. The ",
+      "source": "Anthropic — Claude docs release notes",
+      "section": "release",
+      "topics": [
+        "llms",
+        "agents"
+      ],
+      "qualityScore": 50.0,
+      "relevanceScore": 55.6,
+      "whyRelevant": "This feature enhances user understanding of LLM reasoning processes, which is relevant for those interested in mechanistic interpretability and internal workings of models.",
+      "seenAt": "2026-12-21T23:01:51+00:00",
+      "status": "radar"
+    },
+    {
+      "id": "r9dd6f24c06806fa",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-opus-5-6-govcloud/",
+      "title": "Claude Sonnet 5.6 and Claude Opus 5.6 are now available on Amazon Bedrock in AWS GovCloud (US)",
+      "source": "AWS — What's New",
+      "section": "release",
+      "topics": [
+        "llms",
+        "multimodal",
+        "agents"
+      ],
+      "qualityScore": 25.0,
+      "relevanceScore": 63.2,
+      "whyRelevant": "This release provides access to new LLMs that may enhance understanding of model behavior and security in production environments.",
+      "seenAt": "2026-12-21T23:02:07+00:00",
+      "status": "radar"
     }
   ]
 }
