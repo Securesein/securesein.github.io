@@ -1256,6 +1256,52 @@
       "whyRelevant": "This release may provide insights into LLM security and operational efficiency, relevant for understanding internal mechanisms and deploying models effectively.",
       "seenAt": "2026-12-22T17:01:31+00:00",
       "status": "radar"
+    },
+    {
+      "id": "r485b3725f878d0a",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "source": "OpenAI — News",
+      "section": "release",
+      "topics": [
+        "llms",
+        "reasoning"
+      ],
+      "qualityScore": 25.0,
+      "relevanceScore": 56.6,
+      "whyRelevant": "This release highlights advancements in LLM reasoning, relevant for understanding internal mechanisms and improving inference efficiency in financial applications.",
+      "seenAt": "2026-12-22T23:02:10+00:00",
+      "status": "radar"
+    },
+    {
+      "id": "r908d961de72e2f0",
+      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4",
+      "title": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4",
+      "source": "HF org — NVIDIA (Nemotron)",
+      "section": "release",
+      "topics": [
+        "llms"
+      ],
+      "qualityScore": 25.0,
+      "relevanceScore": 21.2,
+      "whyRelevant": "This model provides insights into LLM architecture and performance, relevant for understanding mechanistic interpretability and deploying models effectively in production.",
+      "seenAt": "2026-12-22T23:02:13+00:00",
+      "status": "radar"
+    },
+    {
+      "id": "r9afc349b6623a3b",
+      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+      "title": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+      "source": "HF org — NVIDIA (Nemotron)",
+      "section": "release",
+      "topics": [
+        "llms"
+      ],
+      "qualityScore": 25.0,
+      "relevanceScore": 21.2,
+      "whyRelevant": "This model provides insights into LLM architecture and performance, relevant for understanding mechanistic interpretability and deploying efficient inference in production.",
+      "seenAt": "2026-12-22T23:02:17+00:00",
+      "status": "radar"
     }
   ]
 }

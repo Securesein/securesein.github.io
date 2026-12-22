@@ -2,40 +2,6 @@
   "items": [
     {
       "channel": "releases",
-      "queuedAt": "2026-12-15T17:01:38+00:00",
-      "score": 8.0,
-      "itemId": "hf:nvidia/Qwen4-35B-NVFP4",
-      "title": "nvidia/Qwen4-35B-NVFP4",
-      "url": "https://huggingface.co/nvidia/Qwen4-35B-NVFP4",
-      "source": "HF org — NVIDIA (Nemotron)",
-      "tier": "primary",
-      "entity": "nvidia/Qwen/4-35B-NVFP4/new_model",
-      "eventType": "new_model",
-      "vendor": "nvidia",
-      "family": "Qwen",
-      "version": "4-35B-NVFP4",
-      "openWeights": false,
-      "modality": [
-        "text"
-      ],
-      "classifier": "model",
-      "scoreReasons": [
-        "primary_source +3",
-        "event_new_model +4",
-        "tier1_vendor +1"
-      ],
-      "corroborators": [],
-      "materialFacts": [],
-      "qualityScore": 25.0,
-      "relevanceScore": 24.2,
-      "whyRelevant": "This model's open weights and architecture provide insights into LLM internals, aiding research in mechanistic interpretability and efficient reasoning.",
-      "candidateId": "rb3a58723aef02f7",
-      "topics": [
-        "llms"
-      ]
-    },
-    {
-      "channel": "releases",
       "queuedAt": "2026-12-15T23:01:36+00:00",
       "score": 8.0,
       "itemId": "hf:nvidia/Amazon-FMR-Ergo-NVFP4",
@@ -808,6 +774,109 @@
       "relevanceScore": 21.2,
       "whyRelevant": "This release may provide insights into LLM security and operational efficiency, relevant for understanding internal mechanisms and deploying models effectively.",
       "candidateId": "rd597491e4963d62",
+      "topics": [
+        "llms"
+      ]
+    },
+    {
+      "channel": "releases",
+      "queuedAt": "2026-12-22T23:02:10+00:00",
+      "score": 7.0,
+      "itemId": "https://openai.com/index/chatgpt-financial-services-updates",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "source": "OpenAI — News",
+      "tier": "primary",
+      "entity": "openai/ChatGPT/6.3 Astra/version_bump",
+      "eventType": "version_bump",
+      "vendor": "openai",
+      "family": "ChatGPT",
+      "version": "6.3 Astra",
+      "openWeights": false,
+      "modality": [
+        "text"
+      ],
+      "classifier": "model",
+      "scoreReasons": [
+        "primary_source +3",
+        "event_version_bump_major +3",
+        "tier1_vendor +1"
+      ],
+      "corroborators": [],
+      "materialFacts": [],
+      "qualityScore": 25.0,
+      "relevanceScore": 56.6,
+      "whyRelevant": "This release highlights advancements in LLM reasoning, relevant for understanding internal mechanisms and improving inference efficiency in financial applications.",
+      "candidateId": "r485b3725f878d0a",
+      "topics": [
+        "llms",
+        "reasoning"
+      ]
+    },
+    {
+      "channel": "releases",
+      "queuedAt": "2026-12-22T23:02:13+00:00",
+      "score": 8.0,
+      "itemId": "hf:nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4",
+      "title": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4",
+      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4",
+      "source": "HF org — NVIDIA (Nemotron)",
+      "tier": "primary",
+      "entity": "nvidia/Nemotron/2.0/new_model",
+      "eventType": "new_model",
+      "vendor": "nvidia",
+      "family": "Nemotron",
+      "version": "2.0",
+      "openWeights": false,
+      "modality": [
+        "text"
+      ],
+      "classifier": "model",
+      "scoreReasons": [
+        "primary_source +3",
+        "event_new_model +4",
+        "tier1_vendor +1"
+      ],
+      "corroborators": [],
+      "materialFacts": [],
+      "qualityScore": 25.0,
+      "relevanceScore": 21.2,
+      "whyRelevant": "This model provides insights into LLM architecture and performance, relevant for understanding mechanistic interpretability and deploying models effectively in production.",
+      "candidateId": "r908d961de72e2f0",
+      "topics": [
+        "llms"
+      ]
+    },
+    {
+      "channel": "releases",
+      "queuedAt": "2026-12-22T23:02:17+00:00",
+      "score": 8.0,
+      "itemId": "hf:nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+      "title": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+      "source": "HF org — NVIDIA (Nemotron)",
+      "tier": "primary",
+      "entity": "nvidia/Nemotron/Dory2.0-4B-BF16/new_model",
+      "eventType": "new_model",
+      "vendor": "nvidia",
+      "family": "Nemotron",
+      "version": "Dory2.0-4B-BF16",
+      "openWeights": false,
+      "modality": [
+        "text"
+      ],
+      "classifier": "model",
+      "scoreReasons": [
+        "primary_source +3",
+        "event_new_model +4",
+        "tier1_vendor +1"
+      ],
+      "corroborators": [],
+      "materialFacts": [],
+      "qualityScore": 25.0,
+      "relevanceScore": 21.2,
+      "whyRelevant": "This model provides insights into LLM architecture and performance, relevant for understanding mechanistic interpretability and deploying efficient inference in production.",
+      "candidateId": "r9afc349b6623a3b",
       "topics": [
         "llms"
       ]
