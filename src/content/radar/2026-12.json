@@ -1194,6 +1194,53 @@
       "whyRelevant": "This release provides access to new LLMs that may enhance understanding of model behavior and security in production environments.",
       "seenAt": "2026-12-21T23:02:07+00:00",
       "status": "radar"
+    },
+    {
+      "id": "r8d12fe1fc95325c",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "source": "OpenAI — News",
+      "section": "release",
+      "topics": [
+        "llms"
+      ],
+      "qualityScore": 25.0,
+      "relevanceScore": 21.2,
+      "whyRelevant": "This item highlights efficiency improvements in LLMs, relevant for understanding internal mechanisms and optimizing reasoning processes in production environments.",
+      "seenAt": "2026-12-22T05:01:18+00:00",
+      "status": "radar"
+    },
+    {
+      "id": "rce39d643ccf0fa9",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-daybreak-red-cyber-6-2-amazon-bedrock/",
+      "title": "Daybreak Red: GPT-6.2 Cyber from OpenAI is now available on Amazon Bedrock",
+      "source": "AWS — What's New",
+      "section": "release",
+      "topics": [
+        "llms",
+        "inference",
+        "ai-safety"
+      ],
+      "qualityScore": 75.0,
+      "relevanceScore": 80.0,
+      "whyRelevant": "This release may provide insights into LLM architecture and security features relevant for understanding mechanistic interpretability and deploying models effectively.",
+      "seenAt": "2026-12-22T05:01:21+00:00",
+      "status": "radar"
+    },
+    {
+      "id": "r941a75c837fdbe4",
+      "url": "https://huggingface.co/nvidia/Qwen4-35B-A3B-FP4-Local",
+      "title": "nvidia/Qwen4-35B-A3B-FP4-Local",
+      "source": "HF org — NVIDIA (Nemotron)",
+      "section": "release",
+      "topics": [
+        "llms"
+      ],
+      "qualityScore": 25.0,
+      "relevanceScore": 21.2,
+      "whyRelevant": "This model provides insights into local inference and deployment strategies for LLMs, relevant for understanding their internal workings and security.",
+      "seenAt": "2026-12-22T05:01:24+00:00",
+      "status": "radar"
     }
   ]
 }
