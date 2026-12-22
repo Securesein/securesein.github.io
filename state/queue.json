@@ -2,39 +2,6 @@
   "items": [
     {
       "channel": "releases",
-      "queuedAt": "2026-12-15T11:01:21+00:00",
-      "score": 7.0,
-      "itemId": "hf:tencent/LIVoice-Simul-4B",
-      "title": "tencent/LIVoice-Simul-4B",
-      "url": "https://huggingface.co/tencent/LIVoice-Simul-4B",
-      "source": "HF org — Tencent (Hunyuan)",
-      "tier": "primary",
-      "entity": "tencent/LIVoice/4B/new_model",
-      "eventType": "new_model",
-      "vendor": "tencent",
-      "family": "LIVoice",
-      "version": "4B",
-      "openWeights": false,
-      "modality": [
-        "text"
-      ],
-      "classifier": "model",
-      "scoreReasons": [
-        "primary_source +3",
-        "event_new_model +4"
-      ],
-      "corroborators": [],
-      "materialFacts": [],
-      "qualityScore": 25.0,
-      "relevanceScore": 24.2,
-      "whyRelevant": "This model provides insights into LLM architecture and deployment, relevant for understanding mechanistic interpretability and enhancing inference efficiency in production settings.",
-      "candidateId": "rd4d3ae752ba5282",
-      "topics": [
-        "llms"
-      ]
-    },
-    {
-      "channel": "releases",
       "queuedAt": "2026-12-15T17:01:38+00:00",
       "score": 8.0,
       "itemId": "hf:nvidia/Qwen4-35B-NVFP4",
@@ -807,6 +774,40 @@
       "relevanceScore": 21.2,
       "whyRelevant": "This model provides insights into local inference and deployment strategies for LLMs, relevant for understanding their internal workings and security.",
       "candidateId": "r941a75c837fdbe4",
+      "topics": [
+        "llms"
+      ]
+    },
+    {
+      "channel": "releases",
+      "queuedAt": "2026-12-22T17:01:31+00:00",
+      "score": 7.0,
+      "itemId": "03d84aa2e329d5c1",
+      "title": "GPT-6.2 Cyber in the Responses API",
+      "url": "https://developers.openai.com/api/docs/models/gpt-6.2-cyber",
+      "source": "OpenAI — Release notes",
+      "tier": "primary",
+      "entity": "openai/GPT/6.2/version_bump",
+      "eventType": "version_bump",
+      "vendor": "openai",
+      "family": "GPT",
+      "version": "6.2",
+      "openWeights": false,
+      "modality": [
+        "text"
+      ],
+      "classifier": "model",
+      "scoreReasons": [
+        "primary_source +3",
+        "event_version_bump_major +3",
+        "tier1_vendor +1"
+      ],
+      "corroborators": [],
+      "materialFacts": [],
+      "qualityScore": 25.0,
+      "relevanceScore": 21.2,
+      "whyRelevant": "This release may provide insights into LLM security and operational efficiency, relevant for understanding internal mechanisms and deploying models effectively.",
+      "candidateId": "rd597491e4963d62",
       "topics": [
         "llms"
       ]

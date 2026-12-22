@@ -1241,6 +1241,21 @@
       "whyRelevant": "This model provides insights into local inference and deployment strategies for LLMs, relevant for understanding their internal workings and security.",
       "seenAt": "2026-12-22T05:01:24+00:00",
       "status": "radar"
+    },
+    {
+      "id": "rd597491e4963d62",
+      "url": "https://developers.openai.com/api/docs/models/gpt-6.2-cyber",
+      "title": "GPT-6.2 Cyber in the Responses API",
+      "source": "OpenAI — Release notes",
+      "section": "release",
+      "topics": [
+        "llms"
+      ],
+      "qualityScore": 25.0,
+      "relevanceScore": 21.2,
+      "whyRelevant": "This release may provide insights into LLM security and operational efficiency, relevant for understanding internal mechanisms and deploying models effectively.",
+      "seenAt": "2026-12-22T17:01:31+00:00",
+      "status": "radar"
     }
   ]
 }
