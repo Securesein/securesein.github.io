@@ -399,6 +399,13 @@
       "facts": [
         "open_weights"
       ]
+    },
+    "mistral/NemoChonk/Flash-422B-A24B-Preview/new_model": {
+      "slug": "mistral-releases-nemochonk-flash-422b-a24b-preview-for-advanced-ai-workloads",
+      "coveredAt": "2026-12-23T23:01:26+00:00",
+      "facts": [
+        "open_weights"
+      ]
     }
   }
 }

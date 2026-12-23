@@ -631,6 +631,14 @@
       "publishedAt": "2026-12-18T23:01:45+00:00",
       "qualityScore": 25.0,
       "relevanceScore": 21.2
+    },
+    {
+      "slug": "mistral-releases-nemochonk-flash-422b-a24b-preview-for-advanced-ai-workloads",
+      "section": "release",
+      "channel": "releases",
+      "publishedAt": "2026-12-23T23:01:26+00:00",
+      "qualityScore": 25.0,
+      "relevanceScore": 21.2
     }
   ]
 }

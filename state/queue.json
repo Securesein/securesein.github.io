@@ -2,44 +2,6 @@
   "items": [
     {
       "channel": "releases",
-      "queuedAt": "2026-12-17T11:01:25+00:00",
-      "score": 10.0,
-      "itemId": "hf:nvidia/DenseReward",
-      "title": "nvidia/DenseReward",
-      "url": "https://huggingface.co/nvidia/DenseReward",
-      "source": "HF org — NVIDIA (Nemotron)",
-      "tier": "primary",
-      "entity": "nvidia/DenseReward/1.0/new_model",
-      "eventType": "new_model",
-      "vendor": "nvidia",
-      "family": "DenseReward",
-      "version": "1.0",
-      "openWeights": true,
-      "modality": [
-        "text"
-      ],
-      "classifier": "model",
-      "scoreReasons": [
-        "primary_source +3",
-        "event_new_model +4",
-        "open_weights +2",
-        "tier1_vendor +1"
-      ],
-      "corroborators": [],
-      "materialFacts": [
-        "open_weights"
-      ],
-      "qualityScore": 25.0,
-      "relevanceScore": 21.2,
-      "whyRelevant": "DenseReward provides insights into reward mechanisms in LLMs, relevant for understanding internal workings and enhancing reasoning efficiency in model deployment.",
-      "candidateId": "ra9cd242bb184079",
-      "topics": [
-        "llms"
-      ],
-      "attempts": 2
-    },
-    {
-      "channel": "releases",
       "queuedAt": "2026-12-17T11:01:28+00:00",
       "score": 8.0,
       "itemId": "hf:google/gmr-v4",
@@ -136,43 +98,6 @@
       "relevanceScore": 21.2,
       "whyRelevant": "This item provides insights into LLM expression mapping, which can enhance understanding of internal mechanisms and improve reasoning efficiency in model deployment.",
       "candidateId": "r4eb52722b71ef47",
-      "topics": [
-        "llms"
-      ]
-    },
-    {
-      "channel": "releases",
-      "queuedAt": "2026-12-17T17:01:36+00:00",
-      "score": 10.0,
-      "itemId": "hf:mistralai/NemoChonk-Flash-422B-A24B-Preview",
-      "title": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
-      "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
-      "source": "HF org — Mistral",
-      "tier": "primary",
-      "entity": "mistral/NemoChonk/Flash-422B-A24B-Preview/new_model",
-      "eventType": "new_model",
-      "vendor": "mistral",
-      "family": "NemoChonk",
-      "version": "Flash-422B-A24B-Preview",
-      "openWeights": true,
-      "modality": [
-        "text"
-      ],
-      "classifier": "model",
-      "scoreReasons": [
-        "primary_source +3",
-        "event_new_model +4",
-        "open_weights +2",
-        "tier1_vendor +1"
-      ],
-      "corroborators": [],
-      "materialFacts": [
-        "open_weights"
-      ],
-      "qualityScore": 25.0,
-      "relevanceScore": 21.2,
-      "whyRelevant": "This release provides insights into LLM architecture and performance, relevant for understanding mechanistic interpretability and deploying models effectively in production.",
-      "candidateId": "r7d29c0fd077e1fb",
       "topics": [
         "llms"
       ]

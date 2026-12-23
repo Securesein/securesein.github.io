@@ -1022,7 +1022,8 @@
       "relevanceScore": 21.2,
       "whyRelevant": "This release provides insights into LLM architecture and performance, relevant for understanding mechanistic interpretability and deploying models effectively in production.",
       "seenAt": "2026-12-17T17:01:36+00:00",
-      "status": "radar"
+      "status": "promoted",
+      "promotedTo": "mistral-releases-nemochonk-flash-422b-a24b-preview-for-advanced-ai-workloads"
     },
     {
       "id": "rd48483a7d8d6275",
