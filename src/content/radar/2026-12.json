@@ -1172,9 +1172,9 @@
         "llms",
         "agents"
       ],
-      "qualityScore": 50.0,
-      "relevanceScore": 55.6,
-      "whyRelevant": "This feature enhances user understanding of LLM reasoning processes, which is relevant for those interested in mechanistic interpretability and internal workings of models.",
+      "qualityScore": 55.0,
+      "relevanceScore": 21.2,
+      "whyRelevant": "This item highlights a specific failure mode in LLMs that could impact their interpretability and reliability in production environments.",
       "seenAt": "2026-12-21T23:01:51+00:00",
       "status": "radar"
     },
