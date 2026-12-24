@@ -961,7 +961,8 @@
       "relevanceScore": 21.2,
       "whyRelevant": "This item provides insights into the architecture and performance of LLMs, relevant for understanding mechanistic interpretability and deployment in production.",
       "seenAt": "2026-12-17T11:01:28+00:00",
-      "status": "radar"
+      "status": "promoted",
+      "promotedTo": "google-releases-gmr-v4-for-advanced-3d-facial-reconstruction"
     },
     {
       "id": "rf098c77e5546665",
@@ -1053,7 +1054,8 @@
       "relevanceScore": 21.2,
       "whyRelevant": "Mistral 5's architecture and deployment insights can enhance understanding of LLM internals and improve efficiency in reasoning and inference for production models.",
       "seenAt": "2026-12-17T23:01:32+00:00",
-      "status": "radar"
+      "status": "promoted",
+      "promotedTo": "mistral-ai-unveils-ultra-efficient-nemochonks-models"
     },
     {
       "id": "r169abad4ad09b05",

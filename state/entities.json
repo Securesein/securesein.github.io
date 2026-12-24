@@ -406,6 +406,18 @@
       "facts": [
         "open_weights"
       ]
+    },
+    "mistral/Mistral 5/Nano and Flash/new_model": {
+      "slug": "mistral-ai-unveils-ultra-efficient-nemochonks-models",
+      "coveredAt": "2026-12-24T11:01:21+00:00",
+      "facts": [
+        "open_weights"
+      ]
+    },
+    "google/gmr/v4/new_model": {
+      "slug": "google-releases-gmr-v4-for-advanced-3d-facial-reconstruction",
+      "coveredAt": "2026-12-24T11:01:32+00:00",
+      "facts": []
     }
   }
 }

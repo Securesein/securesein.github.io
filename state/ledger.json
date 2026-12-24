@@ -639,6 +639,22 @@
       "publishedAt": "2026-12-23T23:01:26+00:00",
       "qualityScore": 25.0,
       "relevanceScore": 21.2
+    },
+    {
+      "slug": "mistral-ai-unveils-ultra-efficient-nemochonks-models",
+      "section": "release",
+      "channel": "releases",
+      "publishedAt": "2026-12-24T11:01:21+00:00",
+      "qualityScore": 0.0,
+      "relevanceScore": 21.2
+    },
+    {
+      "slug": "google-releases-gmr-v4-for-advanced-3d-facial-reconstruction",
+      "section": "release",
+      "channel": "releases",
+      "publishedAt": "2026-12-24T11:01:32+00:00",
+      "qualityScore": 25.0,
+      "relevanceScore": 21.2
     }
   ]
 }
