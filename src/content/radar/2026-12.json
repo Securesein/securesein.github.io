@@ -1039,7 +1039,8 @@
       "relevanceScore": 21.2,
       "whyRelevant": "This release provides insights into LLM architecture and performance, relevant for understanding mechanistic interpretability and enhancing inference efficiency in production settings.",
       "seenAt": "2026-12-17T17:01:39+00:00",
-      "status": "radar"
+      "status": "promoted",
+      "promotedTo": "google-releases-gnm-v4-a-new-era-in-3d-human-modeling"
     },
     {
       "id": "rd2c5683a0005f25",
@@ -1133,7 +1134,8 @@
       "relevanceScore": 21.2,
       "whyRelevant": "This model's architecture and open weights provide insights into LLM mechanisms, aiding research in interpretability, security, and efficient inference.",
       "seenAt": "2026-12-19T05:01:26+00:00",
-      "status": "radar"
+      "status": "promoted",
+      "promotedTo": "nvidia-launches-nemotron-labs-cascade-3-a-new-30b-moe-model"
     },
     {
       "id": "r1b8636ce1c95f81",

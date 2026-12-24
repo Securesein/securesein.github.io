@@ -655,6 +655,22 @@
       "publishedAt": "2026-12-24T11:01:32+00:00",
       "qualityScore": 25.0,
       "relevanceScore": 21.2
+    },
+    {
+      "slug": "google-releases-gnm-v4-a-new-era-in-3d-human-modeling",
+      "section": "release",
+      "channel": "releases",
+      "publishedAt": "2026-12-24T17:01:29+00:00",
+      "qualityScore": 25.0,
+      "relevanceScore": 21.2
+    },
+    {
+      "slug": "nvidia-launches-nemotron-labs-cascade-3-a-new-30b-moe-model",
+      "section": "release",
+      "channel": "releases",
+      "publishedAt": "2026-12-24T17:01:33+00:00",
+      "qualityScore": 25.0,
+      "relevanceScore": 21.2
     }
   ]
 }

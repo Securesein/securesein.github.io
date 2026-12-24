@@ -418,6 +418,16 @@
       "slug": "google-releases-gmr-v4-for-advanced-3d-facial-reconstruction",
       "coveredAt": "2026-12-24T11:01:32+00:00",
       "facts": []
+    },
+    "google/gnm/v4/new_model": {
+      "slug": "google-releases-gnm-v4-a-new-era-in-3d-human-modeling",
+      "coveredAt": "2026-12-24T17:01:29+00:00",
+      "facts": []
+    },
+    "nvidia/Nemotron-Labs-Cascade/3-30B-A3B/new_model": {
+      "slug": "nvidia-launches-nemotron-labs-cascade-3-a-new-30b-moe-model",
+      "coveredAt": "2026-12-24T17:01:33+00:00",
+      "facts": []
     }
   }
 }
