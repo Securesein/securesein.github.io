@@ -2,41 +2,6 @@
   "items": [
     {
       "channel": "releases",
-      "queuedAt": "2026-12-18T17:01:24+00:00",
-      "score": 7.0,
-      "itemId": "https://openai.com/index/introducing-gpt-live-1-2",
-      "title": "Introducing GPT-Live-1.2 with full-duplex video",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2",
-      "source": "OpenAI — News",
-      "tier": "primary",
-      "entity": "openai/GPT-Live/1.2/version_bump",
-      "eventType": "version_bump",
-      "vendor": "openai",
-      "family": "GPT-Live",
-      "version": "1.2",
-      "openWeights": false,
-      "modality": [
-        "text"
-      ],
-      "classifier": "model",
-      "scoreReasons": [
-        "primary_source +3",
-        "event_version_bump_major +3",
-        "tier1_vendor +1"
-      ],
-      "corroborators": [],
-      "materialFacts": [],
-      "qualityScore": 35.0,
-      "relevanceScore": 37.1,
-      "whyRelevant": "This release highlights advancements in LLMs and multimodal capabilities, relevant for understanding internal mechanisms and improving inference efficiency in production environments.",
-      "candidateId": "r59a3bc9939b05d6",
-      "topics": [
-        "llms",
-        "multimodal"
-      ]
-    },
-    {
-      "channel": "releases",
       "queuedAt": "2026-12-18T23:01:36+00:00",
       "score": 6.0,
       "itemId": "https://developers.googleblog.com/thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversational-analytics-with-tunix-on-tpus/",
