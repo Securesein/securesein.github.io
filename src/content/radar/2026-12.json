@@ -1322,6 +1322,21 @@
       "whyRelevant": "This model's open weights and architecture provide insights into LLM mechanisms, aiding research in interpretability, security, and efficient inference.",
       "seenAt": "2026-12-24T05:01:30+00:00",
       "status": "radar"
+    },
+    {
+      "id": "r6c5cce2b925445f",
+      "url": "https://huggingface.co/tencent/DeepSeek-V4.1-Flash-1214-DSpine2-b8",
+      "title": "tencent/DeepSeek-V4.1-Flash-1214-DSpine2-b8",
+      "source": "HF org — Tencent (Hunyuan)",
+      "section": "release",
+      "topics": [
+        "llms"
+      ],
+      "qualityScore": 25.0,
+      "relevanceScore": 21.2,
+      "whyRelevant": "This release may provide insights into LLM architecture and deployment strategies relevant for understanding mechanistic interpretability and production serving.",
+      "seenAt": "2026-12-25T17:01:43+00:00",
+      "status": "radar"
     }
   ]
 }
