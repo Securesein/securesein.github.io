@@ -428,6 +428,11 @@
       "slug": "nvidia-launches-nemotron-labs-cascade-3-a-new-30b-moe-model",
       "coveredAt": "2026-12-24T17:01:33+00:00",
       "facts": []
+    },
+    "openai/GPT/6.2/new_model": {
+      "slug": "openai-launches-gpt-6-2-cyber-for-advanced-cybersecurity-tasks",
+      "coveredAt": "2026-12-26T05:02:00+00:00",
+      "facts": []
     }
   }
 }

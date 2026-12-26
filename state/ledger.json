@@ -671,6 +671,14 @@
       "publishedAt": "2026-12-24T17:01:33+00:00",
       "qualityScore": 25.0,
       "relevanceScore": 21.2
+    },
+    {
+      "slug": "openai-launches-gpt-6-2-cyber-for-advanced-cybersecurity-tasks",
+      "section": "release",
+      "channel": "releases",
+      "publishedAt": "2026-12-26T05:02:00+00:00",
+      "qualityScore": 45.0,
+      "relevanceScore": 21.2
     }
   ]
 }
