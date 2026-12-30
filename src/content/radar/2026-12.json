@@ -1353,6 +1353,22 @@
       "whyRelevant": "This model's open weights and architecture provide insights into LLM mechanisms, aiding research in interpretability, security, and efficient inference.",
       "seenAt": "2026-12-30T05:01:30+00:00",
       "status": "radar"
+    },
+    {
+      "id": "r524658ab331b0ef",
+      "url": "https://huggingface.co/microsoft/MoGe-4D",
+      "title": "microsoft/MoGe-4D",
+      "source": "HF org — Microsoft (Phi)",
+      "section": "release",
+      "topics": [
+        "llms"
+      ],
+      "qualityScore": 25.0,
+      "relevanceScore": 21.2,
+      "whyRelevant": "MoGe-4D's open-weight model provides insights into LLM mechanisms, aiding research on interpretability, security, and efficient reasoning in production environments.",
+      "seenAt": "2026-12-30T23:01:30+00:00",
+      "status": "promoted",
+      "promotedTo": "microsoft-releases-moge-4d-for-advanced-4d-reconstruction"
     }
   ]
 }

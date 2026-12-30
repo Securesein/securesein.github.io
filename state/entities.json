@@ -433,6 +433,11 @@
       "slug": "openai-launches-gpt-6-2-cyber-for-advanced-cybersecurity-tasks",
       "coveredAt": "2026-12-26T05:02:00+00:00",
       "facts": []
+    },
+    "microsoft/MoGe/4D/new_model": {
+      "slug": "microsoft-releases-moge-4d-for-advanced-4d-reconstruction",
+      "coveredAt": "2026-12-30T23:01:34+00:00",
+      "facts": []
     }
   }
 }
