@@ -687,6 +687,22 @@
       "publishedAt": "2026-12-30T23:01:34+00:00",
       "qualityScore": 25.0,
       "relevanceScore": 21.2
+    },
+    {
+      "slug": "tencent-releases-joi-c1-avatar-for-real-time-streaming-avatars",
+      "section": "release",
+      "channel": "releases",
+      "publishedAt": "2026-12-31T17:01:28+00:00",
+      "qualityScore": 25.0,
+      "relevanceScore": 21.2
+    },
+    {
+      "slug": "tencent-releases-deepseek-v4-1-flash-1214-with-dspine2-model",
+      "section": "release",
+      "channel": "releases",
+      "publishedAt": "2026-12-31T17:01:33+00:00",
+      "qualityScore": 25.0,
+      "relevanceScore": 21.2
     }
   ]
 }

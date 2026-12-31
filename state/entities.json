@@ -438,6 +438,16 @@
       "slug": "microsoft-releases-moge-4d-for-advanced-4d-reconstruction",
       "coveredAt": "2026-12-30T23:01:34+00:00",
       "facts": []
+    },
+    "tencent/Joi-C1/Avatar/new_model": {
+      "slug": "tencent-releases-joi-c1-avatar-for-real-time-streaming-avatars",
+      "coveredAt": "2026-12-31T17:01:28+00:00",
+      "facts": []
+    },
+    "tencent/DeepSeek/V4.1/version_bump": {
+      "slug": "tencent-releases-deepseek-v4-1-flash-1214-with-dspine2-model",
+      "coveredAt": "2026-12-31T17:01:33+00:00",
+      "facts": []
     }
   }
 }
