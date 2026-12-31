@@ -448,6 +448,11 @@
       "slug": "tencent-releases-deepseek-v4-1-flash-1214-with-dspine2-model",
       "coveredAt": "2026-12-31T17:01:33+00:00",
       "facts": []
+    },
+    "xai/Grok/5/new_model": {
+      "slug": "spacex-launches-grok-5-beta-a-new-frontier-model-for-engineering-and-knowledge-work",
+      "coveredAt": "2026-12-31T23:01:28+00:00",
+      "facts": []
     }
   }
 }

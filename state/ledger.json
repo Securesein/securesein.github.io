@@ -703,6 +703,14 @@
       "publishedAt": "2026-12-31T17:01:33+00:00",
       "qualityScore": 25.0,
       "relevanceScore": 21.2
+    },
+    {
+      "slug": "spacex-launches-grok-5-beta-a-new-frontier-model-for-engineering-and-knowledge-work",
+      "section": "release",
+      "channel": "releases",
+      "publishedAt": "2026-12-31T23:01:28+00:00",
+      "qualityScore": 0.0,
+      "relevanceScore": 21.2
     }
   ]
 }

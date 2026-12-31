@@ -1371,6 +1371,22 @@
       "seenAt": "2026-12-30T23:01:30+00:00",
       "status": "promoted",
       "promotedTo": "microsoft-releases-moge-4d-for-advanced-4d-reconstruction"
+    },
+    {
+      "id": "r585d92e3b8d1590",
+      "url": "https://x.ai/news/grok-5",
+      "title": "Introducing Grok 5",
+      "source": "xAI — News",
+      "section": "release",
+      "topics": [
+        "llms"
+      ],
+      "qualityScore": 0.0,
+      "relevanceScore": 21.2,
+      "whyRelevant": "Grok 5's advancements in LLM architecture may provide insights into mechanistic interpretability and efficiency in reasoning and inference for deploying models.",
+      "seenAt": "2026-12-31T23:01:24+00:00",
+      "status": "promoted",
+      "promotedTo": "spacex-launches-grok-5-beta-a-new-frontier-model-for-engineering-and-knowledge-work"
     }
   ]
 }
