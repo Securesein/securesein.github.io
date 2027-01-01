@@ -453,6 +453,14 @@
       "slug": "spacex-launches-grok-5-beta-a-new-frontier-model-for-engineering-and-knowledge-work",
       "coveredAt": "2026-12-31T23:01:28+00:00",
       "facts": []
+    },
+    "moonshot/Kimi/K3.2 Flash/availability": {
+      "slug": "kimi-k3-2-flash-model-now-available-on-amazon-bedrock",
+      "coveredAt": "2027-01-01T05:01:58+00:00",
+      "facts": [
+        "ga_date",
+        "open_weights"
+      ]
     }
   }
 }

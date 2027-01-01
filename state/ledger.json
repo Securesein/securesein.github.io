@@ -711,6 +711,14 @@
       "publishedAt": "2026-12-31T23:01:28+00:00",
       "qualityScore": 0.0,
       "relevanceScore": 21.2
+    },
+    {
+      "slug": "kimi-k3-2-flash-model-now-available-on-amazon-bedrock",
+      "section": "release",
+      "channel": "releases",
+      "publishedAt": "2027-01-01T05:01:58+00:00",
+      "qualityScore": 65.0,
+      "relevanceScore": 63.2
     }
   ]
 }

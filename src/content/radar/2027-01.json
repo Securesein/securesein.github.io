@@ -1,0 +1,23 @@
+{
+  "month": "2027-01",
+  "items": [
+    {
+      "id": "rf4ad02c797228d5",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/kimi-k3-2-flash-available-amazon-bedrock/",
+      "title": "Kimi K3.2 Flash now available on Amazon Bedrock",
+      "source": "AWS — What's New",
+      "section": "release",
+      "topics": [
+        "multimodal",
+        "llms",
+        "reasoning"
+      ],
+      "qualityScore": 65.0,
+      "relevanceScore": 63.2,
+      "whyRelevant": "The Kimi K3.2 Flash's multimodal capabilities may enhance understanding of LLM reasoning and inference efficiency in practical applications.",
+      "seenAt": "2027-01-01T05:01:54+00:00",
+      "status": "promoted",
+      "promotedTo": "kimi-k3-2-flash-model-now-available-on-amazon-bedrock"
+    }
+  ]
+}
